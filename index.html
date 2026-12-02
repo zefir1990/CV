@@ -1,0 +1,1024 @@
+<meta charset="UTF-8">
+<title>Илья Прохоров - Frontend Developer React</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-body: #f8fafc;
+    --bg-container: #ffffff;
+    --text-main: #475569;
+    --text-heading: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --link-color: #2563eb;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-body: #0f172a;
+      --bg-container: #1e293b;
+      --text-main: #94a3b8;
+      --text-heading: #f1f5f9;
+      --text-muted: #64748b;
+      --border-color: #334155;
+      --link-color: #60a5fa;
+      --shadow: 0 10px 15px -3px rgb(0 0 0 / 0.4);
+    }
+  }
+  body { background-color: var(--bg-body); margin: 0; padding: 40px 0; color: var(--text-main); font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.6; transition: background-color 0.3s, color 0.3s; }
+  .cv-container { width: 660px; margin: 0 auto; background: var(--bg-container); padding: 40px 40px 40px 40px; border-radius: 12px; box-shadow: var(--shadow); border: 1px solid var(--border-color); transition: background-color 0.3s, border-color 0.3s; }
+  h2 { color: var(--text-heading); font-size: 24px; font-weight: 700; margin-top: 0; margin-bottom: 20px; border-bottom: 2px solid var(--border-color); padding-bottom: 10px; }
+  h3 { color: var(--text-heading); font-size: 18px; font-weight: 600; margin-top: 30px; margin-bottom: 12px; }
+  a { color: var(--link-color); text-decoration: none; font-weight: 500; overflow-wrap: break-word; word-break: break-all; }
+  a:hover { text-decoration: underline; }
+  b, strong { color: var(--text-heading); font-weight: 600; }
+  .contact-info { margin-bottom: 20px; }
+  .section-divider { border: 0; border-top: 1px solid var(--border-color); margin: 30px 0; }
+  .job-item, .project-item { margin-bottom: 24px; }
+  .date-text { color: var(--text-muted); font-size: 13px; }
+  img { border-radius: 8px; border: 1px solid var(--border-color); }
+  .project-images { display: flex; flex-wrap: wrap; gap: 8px; }
+  .project-images img { width: 100%; height: auto; margin-bottom: 8px; }
+  @page { size: A4; margin: 10mm; }
+  @media print {
+    :root { --bg-body: #ffffff; --bg-container: #ffffff; --text-main: #475569; --text-heading: #1e293b; --text-muted: #64748b; --border-color: #e2e8f0; --link-color: #2563eb; --shadow: none; }
+    body { background-color: #ffffff; padding: 0; }
+    .cv-container { width: auto; border: none; border-radius: 0; box-shadow: none; padding: 0; }
+    .project-item { break-before: page; break-inside: avoid; height: 277mm; margin-bottom: 0; display: flex; flex-direction: column; font-size: 13px; line-height: 1.5; }
+    .project-item-first { height: 256mm; }
+    .project-item h3 { margin-top: 0; margin-bottom: 8px; }
+    .project-images { flex: 1 1 auto; min-height: 0; align-items: stretch; flex-wrap: nowrap; }
+    .project-images img { flex: 1 1 0; min-width: 0; height: 100% !important; width: 100%; max-width: 100%; object-fit: contain; object-position: center; border: none; margin: 0; }
+    .project-details { flex: 0 0 auto; }
+    .section-start { break-before: page; }
+    .cv-container > h2 + .project-item { break-before: auto; }
+  }
+</style>
+<div class="cv-container">
+<h2>Илья Прохоров - Frontend Developer React</h2>
+<table style="border-collapse: collapse; width: 100%; table-layout: fixed;">
+<tr>
+<td colspan="2" style="vertical-align: top; padding-bottom: 10px;">
+LinkedIn: <a href="https://linkedin.com/in/zefir1990">https://linkedin.com/in/zefir1990</a><br />
+GitHub: <a href="https://github.com/zefir1990">https://github.com/zefir1990</a><br />
+Docker Hub: <a href="https://hub.docker.com/u/demensdeum">https://hub.docker.com/u/demensdeum</a><br />
+StackOverflow: <a href="https://stackoverflow.com/users/1105441/demens-deum">https://stackoverflow.com/users/1105441/demens-deum</a><br />
+Телеграм: <a href="https://t.me/zefir1990">https://t.me/zefir1990</a><br />
+WhatsApp: <a href="https://wa.me/995599006492">https://wa.me/995599006492</a><br />
+Email: <a href="ilia.prokhorov42@gmail.com">ilia.prokhorov42@gmail.com</a><br />
+Блог: <a href="https://zefir1990.space">https://zefir1990.space</a><br />
+Номер телефона: <a href=" +7-927-6873363"> +7-927-6873363</a><br />
+Kwork: <a href=" https://kwork.ru/user/zefir1990"> https://kwork.ru/user/zefir1990</a><br />
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top; padding-bottom: 10px;">
+<h3>Языки</h3>
+Русский - родной<br />
+Английский - C2<br />
+</td>
+</tr>
+</table>
+<hr class="section-divider" />
+<table>
+<tr>
+<td colspan="2" style="padding-bottom: 10px;">
+<h3> Образование</h3>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top; padding-bottom: 10px;">
+<b>Самарский национальный исследовательский университет имени академика С.П. Королева</b><br />
+Конструирование и производство радиоэлектронных средств - Бакалавр<br />
+Сентябрь 2012 г. - Сентябрь 2017 г.<br />
+<br>
+</td>
+<td style="vertical-align: top; padding-left: 40px; padding-bottom: 10px;">
+<b>Принстонский университет</b><br />
+Алгоритмы и структуры данных - Дополнительное образование<br />
+Июнь 2019 г. - Сентябрь 2019 г.<br />
+<br>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top; padding-bottom: 10px;">
+<b>МФТИ</b><br />
+Data Science (Python) - Дополнительное образование<br />
+Март 2020 г. - Сентябрь 2020 г.<br />
+<br>
+</td>
+<td style="vertical-align: top; padding-left: 40px; padding-bottom: 10px;">
+<b>OTUS</b><br />
+Flutter Mobile Developer - Дополнительное образование<br />
+Март 2022 г. - Июнь 2022 г.<br />
+<br>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top; padding-bottom: 10px;">
+<b>OTUS</b><br />
+iOS Professional - Дополнительное образование<br />
+Январь 2022 г. - Март 2022 г.<br />
+<br>
+</td>
+<td style="vertical-align: top; padding-left: 40px; padding-bottom: 10px;">
+<b>javascript.info</b><br />
+React Developer - Дополнительное образование<br />
+Август 2021 г. - Сентябрь 2021 г.<br />
+<br>
+</td>
+</tr>
+</table>
+<hr class="section-divider" />
+<h3 class="section-start">Обо мне</h3>
+<div class="job-item">Инженер-программист, специализируюсь на современной продуктовой разработке: интеграция искусственного интеллекта и функций на основе LLM, full-stack веб-сервисы на TypeScript и Node.js, кроссплатформенные приложения на Flutter и Dart, React и React Native, нативная разработка для iOS, Android, macOS, Windows и Linux. Веду продукт от архитектуры и реализации до релиза и долгосрочной поддержки, быстро осваиваю новые инструменты под задачи бизнеса.  
+  
+Благодаря родителям-студентам технического ВУЗа познакомился с программированием на языке BASIC в возрасте пяти лет на советском клоне компьютера ZX Spectrum. Программировать и создавать свои проекты начал еще будучи в школе, первый сайт был создан мной на HTML 4 и языке Perl в 2001 году, в возрасте 11 лет и выложен в интернет. Далее занимался веб-разработкой на HTML 4 + PHP + MySQL, созданием проектов на Macromedia/Adobe Flash. В старших классах начал программировать на C/C++, Java для мобильных телефонов (J2ME). Начав работать мастером по ремонту ПК, параллельно учился разработке на Java для Android, выпустив первый проект в Google Market (Google Play) я перешел на должность инженера-программиста в компанию Mercury Development, занимался разработкой для Apple iOS, OS X (macOS) и кроссплатформенной разработкой для других платформ.  
+  
+Создаю проекты с нуля, вывожу их на рынок и занимаюсь поддержкой как внутренних, так и клиентских решений. Являюсь автором как минимум трёх VPN-клиентов. Помимо продуктовой разработки, в моем опыте есть системная работа с железом: программирование драйверов для macOS, кросс-платформенная разработка для мобильных и настольных систем, а также различные архитектуры процессоров (x86, x86-64, ARM, PowerPC, Motorola 68000, Z80, MSP-430), включая низкоуровневое и встраиваемое программирование. В числе клиентов: Decathlon, Fitbit, Doctis.</div>
+<hr class="section-divider" />
+<h3>Опыт работы</h3>
+<div class="job-item">
+<b>ИП Илья Прохоров</b><br>
+<strong>Период работы</strong><br />
+<span class="date-text">Май 2023 г. - Сейчас</span><br />
+Full Stack Разработчик & CEO<br />
+Я сосредоточился на повышении конфиденциальности пользователей Shiva VPN, переработав протоколы шифрования и устранив критические проблемы со стабильностью в Windows, macOS и Linux. Также я разработал клиентские приложения VPN для OKVPN и HS1VPN. Я сыграл ведущую роль в разработке приложения Virtual SIM с нуля, используя React-Native и Kotlin для обеспечения бесперебойной работы как на iOS, так и на Android. Кроме того, я интегрировал CoreML в средство очистки хранилища для автоматизации обнаружения файлов и использовал современный стек Swift/SwiftUI для модернизации приложения для чтения Wordex с целью повышения производительности.<br />
+</div>
+<div class="job-item">
+<b>Вебинар Технологии</b><br>
+<strong>Период работы</strong><br />
+<span class="date-text">Февраль 2023 г. - Май 2023 г.</span><br />
+Старший iOS разработчик<br />
+Я помог улучшить приложение WEBINAR.RU, выявив и исправив критические ошибки в его гибридной среде Objective-C и Swift. Моей первоочередной задачей было обеспечить бесперебойную работу приложения для тысяч пользователей. Внешние обстоятельства подтолкнули меня к регистрации в качестве индивидуального предпринимателя, и этот шаг позволил мне продолжать работать за рубежом с международными клиентами.<br />
+</div>
+<div class="job-item">
+<b>Decathlon</b><br>
+<strong>Период работы</strong><br />
+<span class="date-text">Март 2020 г. - Февраль 2023 г.</span><br />
+Ведущий iOS разработчик<br />
+В качестве ведущего/старшего разработчика мобильного приложения Decathlon Russia я занимался архитектурой клиентского приложения и координацией работы международных бэкенд-команд и отдела контроля качества. После ухода ключевого сотрудника я восполнил пробел, поддерживая Java-бэкенд и руководя техническим подбором специалиста на замену. Мое руководство двумя крупными переходами на новые API обеспечило платформе ежедневную выручку в среднем в 4 200 000 руб.<br />
+</div>
+<div class="job-item">
+<b>GetTransfer</b><br>
+<strong>Период работы</strong><br />
+<span class="date-text">Ноябрь 2018 г. - Март 2020 г.</span><br />
+Ведущий iOS разработчик<br />
+В компаниях GetTransfer и Getrentacar я руководил разработкой iOS-приложений для сервисов аренды и бронирования автомобилей, курируя полную миграцию с Objective-C на Swift. Я управлял полным циклом разработки как приложений для водителей, так и клиентских приложений, включая создание отдела автоматизированного тестирования с нуля и наставничество над младшими разработчиками.<br />
+</div>
+<div class="job-item">
+<b>Haulmont</b><br>
+<strong>Период работы</strong><br />
+<span class="date-text">Июль 2014 г. - Октябрь 2018 г.</span><br />
+Старший iOS разработчик<br />
+В течение четырех лет я был ведущим архитектором платформы Sherlock Taxi, где я преобразовал устаревший код в высокомасштабируемый движок под собственной торговой маркой, используя собственную систему проектирования и паттерн Abstract Factory. Моя архитектурная работа легла в основу более десятка международных брендов, включая LeCab (Франция) и Airport Lynx (Великобритания), что позволило нам развертывать полностью брендированные приложения всего за несколько дней, а не недель. Помимо индустрии такси, я руководил разработкой сложных iOS-приложений для здравоохранения и корпоративного аудита, управляя всем процессом от первоначального проектирования до выпуска в App Store. Я горжусь тем, что умею сочетать быстрое решение проблем в условиях высокого давления - например, внедрение «мега-хаков» для соблюдения критических сроков - с долгосрочным видением, необходимым для создания устойчивого, лидирующего на рынке программного обеспечения.<br />
+</div>
+<div class="job-item">
+<b>Собитс</b><br>
+<strong>Период работы</strong><br />
+<span class="date-text">Август 2013 г. - Июль 2014 г.</span><br />
+Ведущий iOS разработчик<br />
+Я разработал специализированное приложение для iPad для городских властей, призванное оптимизировать управление документами. В работе использовалась сложная платформа, включающая Objective-C, CoreData и бэкенд WCF. Одним из ключевых моментов этой работы стало тесное сотрудничество с командой из Казани в их IT-центре для синхронизации мобильного интерфейса с базами данных IBM Informix и PostgreSQL. После года успешной разработки приложения я перешел к международным проектам, чтобы углубить свои знания в области разработки приложений для iOS.<br />
+</div>
+<div class="job-item">
+<b>Mercury Development</b><br>
+<strong>Период работы</strong><br />
+<span class="date-text">Июль 2011 г. - Август 2013 г.</span><br />
+Инженер-программист<br />
+Я специализировался на стабилизации проектов и модернизации устаревших приложений для macOS и iOS, часто вмешиваясь, чтобы спасти продукты в критически важные периоды выпуска. Моя работа варьировалась от разработки пользовательских системных драйверов и механизмов скрытого обновления до обеспечения бесперебойной миграции при крупных переходах на новые операционные системы. Предоставляя надежные кроссплатформенные решения для таких клиентов, как MiMedia и SANmp, я помогал преодолеть разрыв между сложной серверной инфраструктурой и удобным пользовательским интерфейсом.<br />
+</div>
+<div class="job-item">
+<b>Вектор-тест</b><br>
+<strong>Период работы</strong><br />
+<span class="date-text">Сентябрь 2007 г. - Июль 2011 г.</span><br />
+Мастер по ремонту ПК<br />
+Специализировался на поддержании надежной сетевой инфраструктуры и решении критически важных аппаратных проблем посредством методичного поиска и устранения неисправностей и ремонта на уровне компонентов. Я успешно осуществил миграцию устаревших систем на современные сетевые архитектуры, выступая в качестве основного контактного лица по всем техническим вопросам, связанным с оборудованием и подключением.<br />
+</div>
+<h3>Технологический стек</h3>
+<strong>.:</strong> <a href="https://dotnet.microsoft.com/">.NET</a> (dotnet, C#) - 20 лет<br />
+<strong>3:</strong> <a href="https://github.com/MHSanaei/3x-ui">3x-ui</a> (X-UI) - 5 лет<br />
+<strong>7:</strong> <a href="https://www.7-zip.org/">7zip</a> (7-Zip) - 18 лет<br />
+<strong>9:</strong> <a href="https://en.wikipedia.org/w/index.php?search=99s">99s</a> - 10 лет<br />
+<strong>A:</strong> <a href="https://www.ableton.com/">Ableton</a> (Ableton Live) - 18 лет, <a href="https://en.wikipedia.org/wiki/Abstract_factory_pattern">Abstract Factory</a> (Abstract Factory Pattern) - 18 лет, <a href="https://github.com/ace-step/ACE-Step">ACE-Step-1.5</a> (ACE-Step) - технология фронтир, <a href="https://en.wikipedia.org/wiki/ACID">ACID</a> (ACID Pro) - 21 год, <a href="https://en.wikipedia.org/wiki/ActionScript">ActionScript</a> (AS3) - 22 года, <a href="https://en.wikipedia.org/wiki/ActiveX">ActiveX</a> - 25 лет, <a href="https://actix.rs/">Actix Web</a> (Actix) - 4 года, <a href="https://en.wikipedia.org/wiki/Adobe_Flash">Adobe Flash</a> (Macromedia Flash, Flash) - 23 года, <a href="https://www.adobe.com/products/photoshop.html">Adobe Photoshop</a> (Photoshop) - 18 лет, <a href="https://en.wikipedia.org/wiki/Galois/Counter_Mode">AES-GCM</a> (Galois/Counter Mode) - 19 лет, <a href="https://github.com/AFNetworking/AFNetworking">AFNetworking</a> - 11 лет, <a href="https://github.com/search?q=agentic+project+management&type=repositories">Agentic Project Management (APM)</a> - 3 года, <a href="https://en.wikipedia.org/wiki/Scrum_(software_development)">Agile / Scrum</a> - 14 лет, <a href="https://en.wikipedia.org/wiki/Artificial_intelligence">AI</a> (Artificial Intelligence) - 4 года, <a href="https://en.wikipedia.org/wiki/Intelligent_agent">AI Agents</a> (Agentic AI) - 2 года, <a href="https://en.wikipedia.org/wiki/Automated_reasoning">AI Reasoning</a> (Automated Reasoning) - 5 лет, <a href="https://github.com/lyogavin/airllm">AirLLM</a> - 2 года, <a href="https://github.com/lyogavin/airllm">airllm-openai-server</a> - технология фронтир, <a href="https://en.wikipedia.org/wiki/Ajax_(programming)">Ajax</a> - 21 год, <a href="https://alacritty.org/">Alacritty</a> - 9 лет, <a href="https://github.com/Alamofire/Alamofire">Alamofire</a> - 11 лет, <a href="https://en.wikipedia.org/wiki/ALT_Linux">ALT Linux</a> (ALT) - 5 лет, <a href="https://en.wikipedia.org/wiki/Android_(operating_system)">Android</a> - 18 лет, <a href="https://developer.android.com/studio">Android Studio</a> - 11 лет, <a href="https://angular.dev/">Angular</a> - 7 лет, <a href="https://www.ansible.com/">Ansible</a> - 4 года, <a href="https://docs.anthropic.com/">Anthropic API</a> (Claude API) - 3 года, <a href="https://httpd.apache.org/">Apache</a> (Apache HTTP Server) - 25 лет, <a href="https://airflow.apache.org/">Apache Airflow</a> (Airflow) - 6 лет, <a href="https://flink.apache.org/">Apache Flink</a> (Flink) - 6 лет, <a href="https://iceberg.apache.org/">Apache Iceberg</a> (Iceberg) - 3 года, <a href="https://spark.apache.org/">Apache Spark</a> (Spark) - 8 лет, <a href="https://en.wikipedia.org/wiki/Apple_File_System">APFS</a> (Apple File System) - 9 лет, <a href="https://www.apollographql.com/">Apollo</a> (Apollo GraphQL) - 7 лет, <a href="https://www.apollographql.com/docs/react/">Apollo Client</a> (Apollo GraphQL Client) - 4 года, <a href="https://apphud.com/">Apphud</a> - 3 года, <a href="https://support.apple.com/apple-configurator">Apple Configurator 2</a> (Apple Configurator) - 11 лет, <a href="https://developer.apple.com/maps/">Apple Maps</a> - 12 лет, <a href="https://developer.apple.com/apple-pay/">Apple Pay Payment (SKStore)</a> (StoreKit) - 10 лет, <a href="https://developer.apple.com/apple-pay/">Apple Pay QR Codes</a> (Apple Pay QR) - 3 года, <a href="https://developer.apple.com/documentation/security/keychain_services">Apple Secure Storage / Keychain</a> - 12 лет, <a href="https://developer.apple.com/sign-in-with-apple/">Apple SignIn</a> (Sign in with Apple) - 11 лет, <a href="https://en.wikipedia.org/wiki/AppleScript">AppleScript</a> - 21 год, <a href="https://www.appsflyer.com/">Appsflyer</a> - 2 года, <a href="https://en.wikipedia.org/wiki/APT_(software)">APT</a> (Advanced Package Tool) - 20 лет, <a href="https://archlinux.org/">Arch Linux</a> (Arch) - 24 года, <a href="https://en.wikipedia.org/wiki/Software_architecture">Architecture Design</a> (Software Architecture) - 20 лет, <a href="https://argo-cd.readthedocs.io/">Argo CD</a> (ArgoCD) - 3 года, <a href="https://developer.apple.com/augmented-reality/">ARKit</a> - 3 года, <a href="https://asahilinux.org/">Asahi Linux</a> (Asahi) - 5 лет, <a href="https://dotnet.microsoft.com/apps/aspnet">ASP.NET</a> - 13 лет, <a href="https://en.wikipedia.org/wiki/Assembly_language">Assembly (x86/ARM/Z80/68k)</a> - 19 лет, <a href="https://astro.build/">Astro</a> (Astro.build) - 2 года, <a href="https://en.wikipedia.org/wiki/Atom_(text_editor)">Atom</a> (Atom Editor) - 8 лет, <a href="https://www.audacityteam.org/">Audacity</a> - 18 лет, <a href="https://aur.archlinux.org/">AUR</a> (Arch User Repository) - 21 год, <a href="https://en.wikipedia.org/wiki/Automatic_software_update">Auto-update</a> (Automatic Update) - 23 года, <a href="https://microsoft.github.io/autogen/">AutoGen</a> (Microsoft AutoGen) - 2 года, <a href="https://www.autoitscript.com/">AutoIt</a> - 18 лет, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a> (Auto Layout) - 12 лет, <a href="https://en.wikipedia.org/wiki/Test_automation">Automated Testing</a> (Test Automation) - 19 лет, <a href="https://avaloniaui.net/">Avalonia</a> - 4 года, <a href="https://aws.amazon.com/">AWS</a> (Amazon Web Services) - 6 лет, <a href="https://aws.amazon.com/cdk/">AWS CDK</a> (Cloud Development Kit) - 4 года, <a href="https://github.com/tokio-rs/axum">Axum</a> - 3 года, <a href="https://azure.microsoft.com/en-us/products/data-factory">Azura Data Factory</a> (Azure Data Factory) - 4 года, <a href="https://azure.microsoft.com/">Azure</a> (Microsoft Azure) - 6 лет<br />
+<strong>B:</strong> <a href="https://backstage.io/">Backstage</a> (Spotify Backstage) - 3 года, <a href="https://en.wikipedia.org/wiki/BASIC">BASIC</a> - 29 лет, <a href="https://bazel.build/">Bazel</a> - 15 лет, <a href="https://en.wikipedia.org/wiki/Behavior-driven_development">BDD</a> (Behavior-Driven Development) - 11 лет, <a href="https://www.crummy.com/software/BeautifulSoup/">BeautifulSoup</a> (Beautiful Soup) - 3 года, <a href="https://en.wikipedia.org/wiki/Biometrics">Biometric Authentication</a> (Biometrics) - 10 лет, <a href="https://bitcoin.org/">Bitcoin</a> - 14 лет, <a href="https://www.blender.org/">Blender</a> - 18 лет, <a href="https://getbootstrap.com/">Bootstrap</a> - 14 лет, <a href="https://www.bugzilla.org/">Bugzilla</a> - 15 лет, <a href="https://bun.sh/">Bun</a> - 4 года, <a href="https://github.com/mathialo/bython">Bython</a> - 6 лет<br />
+<strong>C:</strong> <a href="https://en.wikipedia.org/wiki/C%2B%2B">C/C++</a> - 21 год, <a href="https://learn.microsoft.com/dotnet/csharp/">C#</a> (CSharp) - 16 лет, <a href="https://www.cakewalk.com/">Cakewalk Pro Audio</a> (Cakewalk) - 23 года, <a href="https://camunda.com/">Camunda 7</a> (Camunda) - 4 года, <a href="https://cassandra.apache.org/">Cassandra</a> (Apache Cassandra) - 4 года, <a href="https://github.com/tpoechtrager/cctools-port">cctools-port</a> - 11 лет, <a href="https://www.cerebras.ai/">Cerebras</a> - 2 года, <a href="https://en.wikipedia.org/wiki/ChaCha20-Poly1305">ChaCha20-Poly1305</a> (ChaCha20) - 13 лет, <a href="https://www.chaijs.com/">Chai</a> - 8 лет, <a href="https://github.com/ChaiScript/ChaiScript">ChaiScript</a> - 10 лет, <a href="https://chatgpt.com/">ChatGPT</a> - 4 года, <a href="https://www.chisel-lang.org/">Chisel</a> - 14 лет, <a href="https://chocolatey.org/">Chocolatey</a> (Choco) - 15 лет, <a href="https://www.trychroma.com/">ChromaDB</a> (Chroma) - 2 года, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a> (Continuous Integration/Continuous Delivery) - 15 лет, <a href="https://cilium.io/">Cilium</a> - 3 года, <a href="https://www.citusdata.com/">Citus</a> (Citus Data) - 2 года, <a href="https://clang.llvm.org/">Clang</a> (LLVM Clang) - 18 лет, <a href="https://claude.ai/">Claude</a> (Anthropic Claude) - 3 года, <a href="https://www.anthropic.com/claude-code">Claude Code</a> (Anthropic Claude Code) - технология фронтир, <a href="https://github.com/musistudio/claude-code-router">claude-code-router</a> - технология фронтир, <a href="https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html">Clean Architecture</a> (Uncle Bob Clean Architecture) - 14 лет, <a href="https://en.wikipedia.org/wiki/Clean_Code">Clean Code</a> - 14 лет, <a href="https://en.wikipedia.org/wiki/Command-line_interface">CLI</a> (Command Line Interface) - 25 лет, <a href="https://clickhouse.com/">Clickhouse</a> - 4 года, <a href="https://clickup.com/">ClickUp</a> - 7 лет, <a href="https://cloud.ru/">Cloud.ru Foundation Models</a> - 2 года, <a href="https://workers.cloudflare.com/">Cloudflare Workers</a> (Workers) - 3 года, <a href="https://cmake.org/">Cmake</a> - 18 лет, <a href="https://cocoapods.org/">CocoaPods</a> (Pods) - 12 лет, <a href="https://developer.apple.com/documentation/combine">Combine (Apple)</a> (Combine) - 7 лет, <a href="https://www.comfy.org/">ComfyUI</a> - 3 года, <a href="https://en.wikipedia.org/wiki/Computer_science">Computer Science: Algorithms, Theory, and Machines</a> (CS) - 6 лет, <a href="https://www.atlassian.com/software/confluence">Confluence</a> - 8 лет, <a href="https://developer.hashicorp.com/consul">Consul</a> (HashiCorp Consul) - 5 лет, <a href="https://react.dev/learn/passing-data-deeply-with-context">Context API</a> (React Context API) - 7 лет, <a href="https://github.com/upstash/context7">Context7</a> - технология фронтир, <a href="https://www.continue.dev/">Continue</a> (Continue.dev) - 3 года, <a href="https://en.wikipedia.org/w/index.php?search=Cordis">Cordis</a> - технология фронтир, <a href="https://developer.apple.com/documentation/coredata">CoreData</a> (Core Data) - 15 лет, <a href="https://developer.apple.com/machine-learning/core-ml/">CoreML</a> (Core ML) - 6 лет, <a href="https://nodejs.org/api/corepack.html">Corepack</a> - 5 лет, <a href="https://www.crewai.com/">CrewAI</a> (Crew AI) - 2 года, <a href="https://github.com/jhuckaby/Cronicle">Cronicle</a> - 3 года, <a href="https://en.wikipedia.org/wiki/Cryptocurrency">Crypto Payment</a> - 2 года, <a href="https://en.wikipedia.org/wiki/CSS">CSS</a> - 25 лет, <a href="https://en.wikipedia.org/wiki/CSS">CSS3</a> - 5 лет, <a href="https://developer.nvidia.com/cuda-toolkit">CUDA</a> (Compute Unified Device Architecture) - 10 лет, <a href="https://cursor.com/">Cursor</a> (Cursor IDE) - 3 года, <a href="https://www.cypress.io/">Cypress</a> - 5 лет, <a href="https://cython.org/">Cython</a> - 10 лет<br />
+<strong>D:</strong> <a href="https://dagster.io/">Dagster</a> - 2 года, <a href="https://www.darlinghq.org/">Darling</a> - 4 года, <a href="https://dart.dev/">Dart</a> - 6 лет, <a href="https://en.wikipedia.org/wiki/Data_lake">Data Lake</a> - 5 лет, <a href="https://www.datadoghq.com/">Datadog</a> - 4 года, <a href="https://www.getdbt.com/">dbt</a> (data build tool) - 3 года, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a> (Domain-Driven Design) - 10 лет, <a href="https://debezium.io/">Debezium</a> - 3 года, <a href="https://en.wikipedia.org/wiki/Debugging">Debugging</a> - 21 год, <a href="https://www.deepseek.com/">DeepSeek</a> (DeepSeek AI) - 2 года, <a href="https://www.deepseek.com/">DeepSeek Harness</a> - технология фронтир, <a href="https://en.wikipedia.org/wiki/DeepSeek">DeepSeek-V3</a> - 2 года, <a href="https://en.wikipedia.org/wiki/Decentralized_finance">DeFi</a> (Decentralized Finance) - 7 лет, <a href="https://www.embarcadero.com/products/delphi">Delphi</a> - 20 лет, <a href="https://deno.com/">Deno</a> (Deno Runtime) - 4 года, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a> (UI Design System) - 12 лет, <a href="https://en.wikipedia.org/wiki/DevOps">DevOps</a> - 15 лет, <a href="https://dnf.readthedocs.io/">dnf</a> - 14 лет, <a href="https://www.docker.com/">Docker</a> (Docker Engine) - 10 лет, <a href="https://docs.docker.com/compose/">Docker Compose</a> - 12 лет, <a href="https://www.docker.com/products/docker-desktop/">Docker Desktop</a> - 10 лет, <a href="https://docs.docker.com/engine/swarm/">Docker Swarm</a> (Swarm) - 6 лет, <a href="https://orm.drizzle.team/">Drizzle ORM</a> (Drizzle) - 2 года, <a href="https://en.wikipedia.org/wiki/Don%27t_repeat_yourself">DRY</a> (Don't Repeat Yourself) - 14 лет, <a href="https://github.com/search?q=ds-cc-proxy&type=repositories">ds-cc-proxy</a> - технология фронтир, <a href="https://dspy.ai/">DSPy</a> - 2 года, <a href="https://en.wikipedia.org/wiki/DTrace">dtrace</a> - 18 лет, <a href="https://duckdb.org/">DuckDB</a> - 2 года, <a href="https://aws.amazon.com/dynamodb/">DynamoDB</a> (Amazon DynamoDB) - 5 лет<br />
+<strong>E:</strong> <a href="https://docs.expo.dev/build/introduction/">EAS Build</a> (Expo EAS Build) - 10 лет, <a href="https://www.eclipse.org/">Eclipse</a> (Eclipse IDE) - 19 лет, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a> - 6 лет, <a href="https://elixir-lang.org/">Elixir</a> - 10 лет, <a href="https://www.elastic.co/elastic-stack">ELK</a> (Elastic Stack) - 7 лет, <a href="https://elm-lang.org/">Elm</a> - 8 лет, <a href="https://en.wikipedia.org/wiki/End-to-end_encryption">End-to-End Encryption</a> (E2EE) - 20 лет, <a href="https://www.erlang.org/">Erlang</a> - 16 лет, <a href="https://eslint.org/">eslint</a> - 4 года, <a href="https://docs.ethers.org/">ethers.js</a> (ethers) - 4 года, <a href="https://expo.dev/">Expo (Expo SDK)</a> - 3 года, <a href="https://docs.expo.dev/push-notifications/overview/">Expo Notifications</a> (Expo Push Notifications) - 4 года, <a href="https://docs.expo.dev/versions/latest/sdk/securestore/">Expo Secure Store</a> - 4 года, <a href="https://expressjs.com/">Express</a> (Express.js) - 8 лет, <a href="https://en.wikipedia.org/wiki/Ext4">ext4</a> (Fourth Extended Filesystem) - 18 лет<br />
+<strong>F:</strong> <a href="https://github.com/search?q=fairydust&type=repositories">fairydust</a> - технология фронтир, <a href="https://fastapi.tiangolo.com/">FastAPI</a> - 8 лет, <a href="https://fastify.dev/">Fastify</a> - 4 года, <a href="https://fastlane.tools/">Fastlane</a> - 9 лет, <a href="https://fedoraproject.org/">Fedora</a> - 23 года, <a href="https://asahilinux.org/fedora/">Fedora Asahi Remix</a> (Asahi Remix) - 3 года, <a href="https://github.com/demensdeum/ferral">ferral</a> - 2 года, <a href="https://ffmpeg.org/">FFmpeg</a> - 20 лет, <a href="https://www.figma.com/">Figma</a> - 10 лет, <a href="https://support.apple.com/guide/mac-help/mh11785/mac">FileVault</a> (FileVault 2) - 23 года, <a href="https://developer.apple.com/documentation/findersync">Finder Extension</a> (Finder Sync Extension) - 12 лет, <a href="https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)">Fine-tuning</a> - 3 года, <a href="https://firebase.google.com/">Firebase (Auth / Firestore / Crashlytics / Analytics / Crashlytics / Messaging / Remote Config)</a> - 10 лет, <a href="https://flask.palletsprojects.com/">Flask</a> - 5 лет, <a href="https://flutter.dev/">Flutter</a> - 6 лет, <a href="https://github.com/black-forest-labs/flux">FLUX</a> (FLUX.1) - 2 года, <a href="https://fluxcd.io/">Flux CD</a> (Flux) - 3 года, <a href="https://github.com/lllyasviel/Fooocus">Fooocus (Stable Diffusion XL)</a> (Fooocus) - 3 года, <a href="https://www.freebsd.org/">FreeBDS</a> (FreeBSD) - 21 год, <a href="https://github.com/search?q=FreeLLMAPI&type=repositories">FreeLLMAPI</a> - 1 год, <a href="https://feature-sliced.design/">FSD</a> (Feature-Sliced Design) - 9 лет, <a href="https://en.wikipedia.org/wiki/File_Transfer_Protocol">FTP</a> (File Transfer Protocol) - 18 лет, <a href="https://en.wikipedia.org/wiki/Functional_programming">Functional Programming</a> (FP) - 14 лет<br />
+<strong>G:</strong> <a href="https://gamemaker.io/">Game Maker</a> (GameMaker) - 23 года, <a href="https://gcc.gnu.org/">GCC</a> (GNU Compiler Collection) - 18 лет, <a href="https://cloud.google.com/">GCP</a> (Google Cloud Platform) - 16 лет, <a href="https://sourceware.org/gdb/">GDB</a> (GNU Debugger) - 18 лет, <a href="https://en.wikipedia.org/wiki/General_Data_Protection_Regulation">GDPR</a> (General Data Protection Regulation) - 12 лет, <a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/">GDScript</a> - 8 лет, <a href="https://ai.google.dev/gemma">Gemma 3</a> (Gemma) - технология фронтир, <a href="https://www.geofabrik.de/">Geofabrik</a> - 3 года, <a href="https://en.wikipedia.org/wiki/GeoJSON">geojsonl</a> (GeoJSON Lines) - 3 года, <a href="https://ghidra-sre.org/">Ghidra</a> - 11 лет, <a href="https://ghostty.org/">Ghostty</a> - 2 года, <a href="https://giga.chat/">GigaChat</a> - 3 года, <a href="https://github.com/ai-forever/gigachat-ai-sdk-provider">gigachat-ai-sdk-provider</a> - технология фронтир, <a href="https://github.com/ai-forever/gigachat-js">gigachat-js</a> - технология фронтир, <a href="https://www.gimp.org/">GIMP</a> (GNU Image Manipulation Program) - 19 лет, <a href="https://github.com/demensdeum/Gingerita">Gingerita</a> - 2 года, <a href="https://git-scm.com/">git</a> - 15 лет, <a href="https://git-scm.com/">Git/GitHub/GitLab</a> - 18 лет, <a href="https://github.com/features/actions">GitHub Actions</a> - 7 лет, <a href="https://docs.gitlab.com/ee/ci/">GitLab CI</a> (GitLab CI/CD) - 7 лет, <a href="https://en.wikipedia.org/wiki/GlTF">GLB</a> (glTF Binary) - 18 лет, <a href="https://github.com/THUDM/ChatGLM">GLM</a> - 2 года, <a href="https://en.wikipedia.org/wiki/OpenGL_Shading_Language">GLSL / HLSL (Shaders)</a> - 15 лет, <a href="https://www.gnome.org/">GNOME</a> (GNU Network Object Model Environment) - 19 лет, <a href="https://go.dev/">Go (Golang)</a> - 7 лет, <a href="https://godotengine.org/">Godot</a> (Godot Engine) - 11 лет, <a href="https://aistudio.google.com/">Google AI Studio</a> (AI Studio) - 3 года, <a href="https://analytics.google.com/">Google Analytics</a> (GA) - 2 года, <a href="https://docs.google.com/">Google Docs</a> - 18 лет, <a href="https://ai.google.dev/">Google Gemini API</a> (Gemini API) - 3 года, <a href="https://developers.google.com/maps">Google Maps</a> - 12 лет, <a href="https://developers.google.com/pay/api">Google Pay Payment</a> (Google Pay, GPay) - 2 года, <a href="https://developers.google.com/identity">Google SignIn</a> (Google Sign-In) - 11 лет, <a href="https://openai.com/gpt-4">GPT-4</a> - 3 года, <a href="https://github.com/ai-forever/gpt2giga">gpt2giga</a> - технология фронтир, <a href="https://gradle.org/">Gradle</a> - 11 лет, <a href="https://grafana.com/">Grafana</a> - 5 лет, <a href="https://graphql.org/">GraphQL</a> - 8 лет, <a href="https://graylog.org/">Graylog</a> - 10 лет, <a href="https://en.wikipedia.org/wiki/Grep">grep</a> (Global Regular Expression Print) - 18 лет, <a href="https://groovy-lang.org/">Groovy</a> (Apache Groovy) - 16 лет, <a href="https://groq.com/">Groq</a> - 2 года, <a href="https://grpc.io/">gRPC</a> - 12 лет, <a href="https://www.gnu.org/software/grub/">GRUB</a> (GRand Unified Bootloader) - 24 года, <a href="https://en.wikipedia.org/wiki/GlTF">GTLF</a> (glTF) - 18 лет, <a href="https://www.virtualbox.org/manual/ch04.html">Guest Additions</a> (VirtualBox Guest Additions) - 19 лет<br />
+<strong>H:</strong> <a href="https://en.wikipedia.org/wiki/Hackintosh">Hackintosh</a> - 17 лет, <a href="https://www.haiku-os.org/">Haiku OS</a> (Haiku) - 17 лет, <a href="https://happ.info/">Happ</a> (Happ Proxy Utility) - 3 года, <a href="https://www.haproxy.org/">Haproxy</a> - 5 лет, <a href="https://goharbor.io/">Harbor</a> - 5 лет, <a href="https://hardhat.org/">hardhat</a> - 4 года, <a href="https://developer.hashicorp.com/vault">Hashicorp Vault</a> (Vault) - 5 лет, <a href="https://hasura.io/">Hasura SDK</a> (Hasura) - 4 года, <a href="https://helm.sh/">Helm</a> (Helm Charts) - 6 лет, <a href="https://en.wikipedia.org/wiki/TempleOS">HolyC</a> - 5 лет, <a href="https://brew.sh/">Homebrew</a> (Brew) - 17 лет, <a href="https://hono.dev/">Hono</a> - 2 года, <a href="https://react.dev/reference/react">Hooks</a> (React Hooks) - 8 лет, <a href="https://en.wikipedia.org/wiki/HTML">HTML4</a> - 25 лет, <a href="https://en.wikipedia.org/wiki/HTML5">HTML5</a> - 18 лет, <a href="https://htmx.org/">HTMX</a> - 2 года, <a href="https://en.wikipedia.org/wiki/HTTP/2">HTTP/2</a> - 8 лет, <a href="https://huggingface.co/docs/transformers">Hugging Face Transformers</a> (Transformers) - 4 года, <a href="https://v2.hysteria.network/">Hysteria2</a> (Hysteria) - 3 года<br />
+<strong>I:</strong> <a href="https://en.wikipedia.org/wiki/Infrastructure_as_code">IaC</a> (Infrastructure as Code) - 11 лет, <a href="https://www.ibm.com/products/informix">IBM Informix</a> (Informix) - 13 лет, <a href="https://en.wikipedia.org/wiki/ICQ">ICQ</a> - 24 года, <a href="https://hex-rays.com/ida-pro/">IDA Pro</a> (IDA) - 21 год, <a href="https://imagemagick.org/">ImageMagick</a> - 20 лет, <a href="https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol">IMAP</a> (Internet Message Access Protocol) - 18 лет, <a href="https://incy.app/">Incy</a> (INCY) - 2 года, <a href="https://en.wikipedia.org/wiki/Installation_(computer_programs)">Installer</a> (Setup Program) - 25 лет, <a href="https://www.jetbrains.com/idea/">IntelliJ IDEA</a> (IntelliJ) - 8 лет, <a href="https://www.apple.com/ios/">iOS</a> (iPhone OS) - 19 лет, <a href="https://www.apple.com/ipados/">iPadOS</a> (iPad OS) - 7 лет, <a href="https://en.wikipedia.org/wiki/IP_address">IPv4/IPv6</a> (IPv4, IPv6) - 24 года, <a href="https://istio.io/">Istio</a> (Istio Service Mesh) - 5 лет<br />
+<strong>J:</strong> <a href="https://www.java.com/">Java</a> - 20 лет, <a href="https://dev.java/">Java Core</a> (Core Java) - 19 лет, <a href="https://developer.mozilla.org/en-US/docs/Web/%4AavaScript">JavaScript</a> (JS) - 25 лет, <a href="https://www.jenkins.io/">Jenkins</a> - 13 лет, <a href="https://jestjs.io/">Jest</a> - 6 лет, <a href="https://developer.android.com/jetpack/compose">Jetpack Compose</a> - 5 лет, <a href="https://en.wikipedia.org/w/index.php?search=Jev">Jev</a> - технология фронтир, <a href="https://jotai.org/">Jotai</a> - 4 года, <a href="https://www.json.org/">JSON</a> (JavaScript Object Notation) - 14 лет, <a href="https://junit.org/">JUnit</a> - 11 лет<br />
+<strong>K:</strong> <a href="https://k6.io/">K6</a> (Grafana k6) - 4 года, <a href="https://kafka.apache.org/">Kafka</a> (Apache Kafka) - 4 года, <a href="https://kde.org/plasma-desktop/">KDE Plasma</a> (KDE) - 18 лет, <a href="https://keda.sh/">KEDA</a> (Kubernetes Event-driven Autoscaling) - 4 года, <a href="https://kimi.moonshot.cn/">Kimi</a> - 3 года, <a href="https://en.wikipedia.org/wiki/KISS_principle">KISS</a> (Keep It Simple, Stupid) - 15 лет, <a href="https://sw.kovidgoyal.net/kitty/">Kitty</a> (kitty terminal) - 9 лет, <a href="https://kotlinlang.org/">Kotlin</a> - 8 лет, <a href="https://kotlinlang.org/docs/multiplatform.html">Kotlin Multiplatform (KMP)</a> - 6 лет, <a href="https://kotlinlang.org/docs/native-overview.html">Kotlin Native</a> - 6 лет, <a href="https://kubernetes.io/">Kubernetes</a> (k8s) - 10 лет, <a href="https://kustomize.io/">Kustomize</a> - 4 года<br />
+<strong>L:</strong> <a href="https://en.wikipedia.org/wiki/Software_design_pattern">Паттерны GoF</a> (Gang of Four Patterns, GoF Patterns) - 14 лет, <a href="https://www.langchain.com/">LangChain</a> (LC) - 3 года, <a href="https://langfuse.com/">Langfuse</a> - 2 года, <a href="https://www.langchain.com/langgraph">LangGraph</a> - 2 года, <a href="https://docs.smith.langchain.com/">LangSmith</a> - 2 года, <a href="https://en.wikipedia.org/wiki/Programming_language_design">Language Design</a> (Programming Language Design) - 19 лет, <a href="https://laravel.com/">Laravel</a> - 10 лет, <a href="https://www.libreoffice.org/">LibreOffice</a> - 18 лет, <a href="https://www.libressl.org/">LibreSSL</a> - 12 лет, <a href="https://github.com/georgmartius/vid.stab">libvidstab</a> (VidStab) - 11 лет, <a href="https://github.com/canonical/lightdm">LightDM</a> - 16 лет, <a href="https://learn.microsoft.com/dotnet/csharp/linq/">LINQ</a> (Language Integrated Query) - 5 лет, <a href="https://www.kernel.org/">Linux</a> (GNU/Linux) - 21 год, <a href="https://www.llama.com/">Llama 3.1</a> (Llama) - 2 года, <a href="https://www.llamaindex.ai/">LlamaIndex</a> (GPT Index) - 3 года, <a href="https://lldb.llvm.org/">LLDB</a> - 18 лет, <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a> (Large Language Model) - 8 лет, <a href="https://lmstudio.ai/">LM Studio</a> - 3 года, <a href="https://grafana.com/oss/loki/">Loki</a> (Grafana Loki) - 5 лет, <a href="https://en.wikipedia.org/wiki/Low-rank_adaptation">LoRA / QLoRA</a> (Low-Rank Adaptation) - 3 года, <a href="https://github.com/Lightricks/LTX-Video">LTX-2.3</a> (LTX Video) - технология фронтир, <a href="https://www.lua.org/">Lua</a> - 18 лет, <a href="https://lumalabs.ai/">Luma</a> (Luma AI) - 2 года<br />
+<strong>M:</strong> <a href="https://github.com/AsahiLinux/m1n1">m1n1</a> - 5 лет, <a href="https://www.apple.com/macos/">macOS</a> (OS X, Mac OS X) - 21 год, <a href="https://www.macports.org/">MacPorts</a> - 24 года, <a href="https://www.gnu.org/software/make/">make</a> (GNU Make) - 18 лет, <a href="https://docs.mangopay.com/">MangoPay SDK</a> (MangoPay) - 4 года, <a href="https://www.mapbox.com/">Mapbox</a> - 12 лет, <a href="https://maplibre.org/">MapLibre GL JS</a> (MapLibre) - 3 года, <a href="https://modelcontextprotocol.io/">MCP</a> (Model Context Protocol) - 2 года, <a href="https://www.mercurial-scm.org/">Mercurial (hg)</a> - 15 лет, <a href="https://developer.apple.com/metal/">Metal</a> (Apple Metal) - 12 лет, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a> (Microservices) - 10 лет, <a href="http://midletpascal.sourceforge.net/">Midlet Pascal</a> (MIDletPascal) - 21 год, <a href="https://milvus.io/">Milvus</a> - 2 года, <a href="https://www.mingw-w64.org/">MinGW</a> (Minimalist GNU for Windows) - 19 лет, <a href="https://min.io/">MinioS3</a> (MinIO) - 5 лет, <a href="https://en.wikipedia.org/wiki/Minix">Minix</a> - 18 лет, <a href="https://mise.jdx.dev/">Mise</a> (mise-en-place) - 2 года, <a href="https://mistral.ai/">Mistral</a> (Mistral AI) - 3 года, <a href="https://mlflow.org/">MLflow</a> - 5 лет, <a href="https://ml-explore.github.io/mlx/">MLX</a> (Apple MLX) - 3 года, <a href="https://mochajs.org/">Mocha</a> - 7 лет, <a href="https://developer.mozilla.org/en-US/docs/Web/%4AavaScript/Guide/Modules">Modules</a> (ES Modules) - 7 лет, <a href="https://github.com/ansible/molecule">Molecule</a> - 4 года, <a href="https://www.mongodb.com/">MongoDB</a> - 6 лет, <a href="https://en.wikipedia.org/wiki/MP3">mp3</a> - 18 лет, <a href="https://en.wikipedia.org/wiki/Microsoft_Comic_Chat">MS Chat</a> (Microsoft Chat) - 25 лет, <a href="https://en.wikipedia.org/w/index.php?search=Music+2000">Music 2000</a> - 18 лет, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller">MVC</a> (Model-View-Controller) - 15 лет, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter">MVP</a> (Model-View-Presenter) - 14 лет, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a> (Model-View-ViewModel) - 13 лет, <a href="https://mypy-lang.org/">mypy</a> - 6 лет, <a href="https://www.mysql.com/">MySQL</a> - 21 год<br />
+<strong>N:</strong> <a href="https://en.wikipedia.org/wiki/Network-attached_storage">NAS</a> (Network-Attached Storage) - 21 год, <a href="https://www.nasm.us/">nasm</a> (Netwide Assembler) - 10 лет, <a href="https://docs.nats.io/nats-concepts/jetstream">NATS JetStream</a> (JetStream) - 4 года, <a href="https://nats.io/">NATS.io</a> (NATS) - 5 лет, <a href="https://neo4j.com/">Neo4j</a> - 6 лет, <a href="https://nestjs.com/">NestJS</a> (Nest.js) - 4 года, <a href="https://netbeans.apache.org/">Netbeans</a> - 18 лет, <a href="https://nextjs.org/">Next.js</a> (NextJS) - 8 лет, <a href="https://nginx.org/">Nginx</a> - 15 лет, <a href="https://nhibernate.info/">nhibernate</a> - 15 лет, <a href="https://github.com/nim-lang/nimble">nimble</a> - 12 лет, <a href="https://nodejs.org/">Node.js</a> (Node, NodeJS) - 11 лет, <a href="https://en.wikipedia.org/wiki/NoSQL">NoSQL</a> (Not Only SQL) - 13 лет, <a href="https://developer.apple.com/documentation/usernotifications">Notifications Center</a> (Notification Center) - 15 лет, <a href="https://www.npmjs.com/">npm</a> (Node Package Manager) - 16 лет, <a href="https://docs.npmjs.com/cli/commands/npx">npx</a> (Node Package Execute) - 9 лет, <a href="https://numpy.org/">numpy</a> - 11 лет, <a href="https://nuxt.com/">NuxtJS</a> (Nuxt, Nuxt.js) - 5 лет, <a href="https://www.neuxpower.com/">NXPowerLite</a> - 18 лет<br />
+<strong>O:</strong> <a href="https://openid.net/connect/">OAuth 2.0 / OIDC</a> (OpenID Connect) - 11 лет, <a href="https://en.wikipedia.org/wiki/Object_Pascal">Object Pascal</a> - 21 год, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C (ObjC)</a> - 15 лет, <a href="https://ollama.com/">ollama</a> - 3 года, <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">OOP</a> (Object-Oriented Programming) - 21 год, <a href="https://www.openpolicyagent.org/">Open Policy Agent (OPA)</a> (Open Policy Agent) - 3 года, <a href="https://platform.openai.com/">OpenAI API</a> (GPT API) - 3 года, <a href="https://www.openal.org/">OpenAL</a> - 24 года, <a href="https://www.openapis.org/">OpenAPI</a> (OpenAPI Specification) - 10 лет, <a href="https://www.openbsd.org/">OpenBSD</a> - 18 лет, <a href="https://opencode.ai/">OpenCode</a> - 1 год, <a href="https://opencv.org/">OpenCV</a> - 20 лет, <a href="https://www.opengl.org/">OpenGL / OpenGL ES</a> - 15 лет, <a href="https://openrouter.ai/">OpenRouter</a> - 3 года, <a href="https://opensea.io/">OpenSea</a> - 4 года, <a href="https://opensearch.org/">OpenSearch</a> (Amazon OpenSearch) - 4 года, <a href="https://www.openssl.org/">OpenSSL</a> - 16 лет, <a href="https://www.openstreetmap.org/">OpenStreetMap</a> (OSM) - 6 лет, <a href="https://opentelemetry.io/">Opentelemetry</a> - 10 лет, <a href="https://openvpn.net/">OpenVPN</a> - 14 лет, <a href="https://osmcode.org/osmium-tool/">Osmium</a> - 3 года, <a href="https://github.com/tpoechtrager/osxcross">OSXCross</a> - 15 лет, <a href="https://owasp.org/">OWASP</a> (Open Worldwide Application Security Project, Open Web Application Security Project) - 15 лет<br />
+<strong>P:</strong> <a href="https://archlinux.org/pacman/">pacman</a> - 24 года, <a href="https://www.panda3d.org/">Panda3D</a> - 14 лет, <a href="https://pandas.pydata.org/">pandas</a> - 11 лет, <a href="https://github.com/Morganamilo/paru">paru</a> - 6 лет, <a href="https://en.wikipedia.org/wiki/Pascal_(programming_language)">Pascal</a> - 21 год, <a href="https://huggingface.co/docs/peft">PEFT</a> (Parameter-Efficient Fine-Tuning) - 3 года, <a href="https://www.perl.org/">Perl</a> - 25 лет, <a href="https://github.com/pgvector/pgvector">pgvector</a> (Postgres Vector) - 3 года, <a href="http://ph7.symisc.net/">PH7</a> - 4 года, <a href="https://github.com/phan/phan">phan</a> - 4 года, <a href="https://phaser.io/">Phaser</a> (Phaser.js) - 9 лет, <a href="https://www.php.net/">PHP</a> (PHP: Hypertext Preprocessor) - 25 лет, <a href="https://www.pinecone.io/">Pinecone</a> - 3 года, <a href="https://pinokio.co/">Pinokio</a> - 3 года, <a href="https://pip.pypa.io/">pip</a> - 18 лет, <a href="https://playwright.dev/">Playwright</a> - 4 года, <a href="https://pnpm.io/">pnpm</a> - 10 лет, <a href="https://pola.rs/">Polars</a> - 3 года, <a href="https://en.wikipedia.org/wiki/Post_Office_Protocol">POP3</a> (Post Office Protocol 3) - 18 лет, <a href="https://www.postgresql.org/">PostgreSQL</a> (Postgres) - 21 год, <a href="https://www.postman.com/">Postman</a> - 6 лет, <a href="https://microsoft.com/powershell">PowerShell</a> (pwsh) - 18 лет, <a href="https://github.com/google/pprof">Pprof</a> - 6 лет, <a href="https://en.wikipedia.org/wiki/The_Pragmatic_Programmer">Pragmatic Programmer</a> (The Pragmatic Programmer) - 14 лет, <a href="https://www.prisma.io/">Prisma</a> (Prisma ORM) - 3 года, <a href="https://prometheus.io/">Prometheus</a> - 4 года, <a href="https://en.wikipedia.org/wiki/Prompt_engineering">Prompt Engineering</a> - 3 года, <a href="https://protobuf.dev/">Protobuf</a> (Protocol Buffers) - 10 лет, <a href="https://en.wikipedia.org/wiki/Ptrace">ptrace</a> - 18 лет, <a href="https://www.pulumi.com/">Pulumi</a> - 3 года, <a href="https://pypi.org/">PyPI</a> (Python Package Index) - 23 года, <a href="https://docs.pytest.org/">PyTest</a> - 8 лет, <a href="https://www.python.org/">Python</a> - 21 год, <a href="https://pytorch.org/">Pytorch</a> - 11 лет<br />
+<strong>Q:</strong> <a href="https://qdrant.tech/">Qdrant</a> - 2 года, <a href="https://www.qemu.org/">QEMU</a> - 18 лет, <a href="https://en.wikipedia.org/wiki/QIP_(software)">QIP</a> - 20 лет, <a href="https://www.qt.io/">Qt</a> (Qt Framework) - 14 лет, <a href="https://quarkus.io/">Quarkus</a> - 3 года, <a href="https://en.wikipedia.org/wiki/QUIC">QUIC</a> - 8 лет, <a href="https://qwen.ai/">Qwen Coder</a> - 2 года, <a href="https://qwen.ai/">Qwen3</a> - технология фронтир, <a href="https://qwik.dev/">Qwik</a> - 2 года<br />
+<strong>R:</strong> <a href="https://www.r-project.org/">R</a> - 11 лет, <a href="https://www.rabbitmq.com/">RabbitMQ</a> - 8 лет, <a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation">RAG</a> (Retrieval-Augmented Generation) - 3 года, <a href="https://github.com/demensdeum/RaidenVideoRipper">RaidenVideoRipper</a> - 2 года, <a href="https://www.rarlab.com/">rar</a> - 18 лет, <a href="https://react.dev/">React</a> (React.js) - 10 лет, <a href="https://reactnative.dev/">React Native</a> (RN) - 9 лет, <a href="https://docs.swmansion.com/react-native-reanimated/">React Native Reanimated</a> (Reanimated) - 4 года, <a href="https://shopify.github.io/react-native-skia/">React Native Skia</a> (Skia) - 4 года, <a href="https://reactnavigation.org/">React Navigation</a> - 4 года, <a href="https://readyplayer.me/">Ready Player Me</a> - 2 года, <a href="https://github.com/XTLS/REALITY">REALITY</a> (XTLS REALITY) - 3 года, <a href="https://realm.io/">Realm</a> (Realm Database) - 10 лет, <a href="https://redis.io/">Redis</a> (Remote Dictionary Server) - 4 года, <a href="https://www.redox-os.org/">RedoxOS</a> - 10 лет, <a href="https://redpanda.com/">Redpanda</a> - 2 года, <a href="https://redux.js.org/">Redux</a> - 10 лет, <a href="https://remix.run/">Remix</a> (Remix.run) - 3 года, <a href="https://en.wikipedia.org/wiki/REST">REST API</a> (RESTful API) - 16 лет, <a href="https://square.github.io/retrofit/">Retrofit/OkHttp</a> - 8 лет, <a href="https://developer.android.com/training/data-storage/room">Room (Android DB)</a> (Room) - 8 лет, <a href="https://reactrouter.com/">Router</a> (React Router) - 11 лет, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a> (Remote Procedure Call) - 5 лет, <a href="https://en.wikipedia.org/wiki/Optimal_asymmetric_encryption_padding">RSA-OAEP</a> (Optimal Asymmetric Encryption Padding) - 15 лет, <a href="https://www.ruby-lang.org/">Ruby</a> - 21 год, <a href="https://rubyonrails.org/">Ruby on Rails</a> (Rails) - 14 лет, <a href="https://runwayml.com/">Runway</a> (Runway ML) - 2 года, <a href="https://www.rust-lang.org/">Rust</a> - 8 лет, <a href="https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI">RVC</a> (Retrieval-based Voice Conversion) - 3 года, <a href="https://github.com/ReactiveX/RxSwift">RxSwift</a> - 10 лет<br />
+<strong>S:</strong> <a href="https://en.wikipedia.org/wiki/Software_as_a_service">SaaS</a> (Software as a Service) - 15 лет, <a href="https://www.studionetworksolutions.com/sanmp/">SANmp Network Solutions</a> - 18 лет, <a href="https://www.scala-lang.org/">Scala</a> - 14 лет, <a href="https://scikit-learn.org/">Scikit</a> (scikit-learn) - 11 лет, <a href="https://scoop.sh/">Scoop</a> - 13 лет, <a href="https://en.wikipedia.org/wiki/Secure_copy_protocol">scp</a> (Secure Copy Protocol) - 18 лет, <a href="https://www.libsdl.org/">SDL2</a> - 13 лет, <a href="https://github.com/libsdl-org/SDL_image">SDL2_image</a> (SDL_image) - 13 лет, <a href="https://github.com/libsdl-org/SDL_mixer">SDL2_mixer</a> (SDL_mixer) - 13 лет, <a href="https://github.com/SDWebImage/SDWebImage">SDWebImage</a> - 6 лет, <a href="https://stability.ai/stable-image">SDXL</a> (Stable Diffusion XL) - 3 года, <a href="https://en.wikipedia.org/wiki/Computer_security">Security</a> - 26 лет, <a href="https://en.wikipedia.org/wiki/Security-Enhanced_Linux">SELinux</a> (Security-Enhanced Linux) - 11 лет, <a href="https://learn.microsoft.com/semantic-kernel/">Semantic Kernel</a> (SK) - 3 года, <a href="https://www.sencha.com/products/extjs/">Sencha (ExtJS)</a> - 15 лет, <a href="https://sentry.io/">Sentry</a> - 7 лет, <a href="https://github.com/search?q=SFAP&type=repositories">SFAP</a> - 3 года, <a href="https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol">SFTP</a> (SSH File Transfer Protocol) - 18 лет, <a href="https://github.com/Stephane-D/SGDK">sgdk</a> (Sega Genesis Development Kit) - 11 лет, <a href="https://sgl-project.github.io/">SGLang</a> - 1 год, <a href="https://ui.shadcn.com/">shadcn/ui</a> (shadcn) - 2 года, <a href="https://www.gnu.org/software/bash/">Shell Scripting (Bash/Zsh)</a> - 20 лет, <a href="https://www.sigstore.dev/">Sigstore</a> - 2 года, <a href="https://sing-box.sagernet.org/">sing-box</a> (SingBox) - 4 года, <a href="https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol">SMTP</a> (Simple Mail Transfer Protocol) - 23 года, <a href="https://www.snowflake.com/">Snowflake</a> - 5 лет, <a href="https://en.wikipedia.org/wiki/Service-oriented_architecture">SOA</a> (Service-Oriented Architecture) - 13 лет, <a href="https://en.wikipedia.org/wiki/SOAP">SOAP</a> (Simple Object Access Protocol) - 15 лет, <a href="https://socket.io/">Socket.io</a> - 8 лет, <a href="https://en.wikipedia.org/wiki/SOCKS">SOCKS5</a> (SOCKS) - 22 года, <a href="https://en.wikipedia.org/w/index.php?search=SolarOS">SolarOS</a> - 17 лет, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a> (SOLID Principles) - 12 лет, <a href="https://soliditylang.org/">Solidity</a> - 4 года, <a href="https://www.solidjs.com/">SolidJS</a> (Solid) - 3 года, <a href="https://www.magix.com/us/music/sound-forge/">Soundforge</a> (Sound Forge) - 20 лет, <a href="https://spring.io/">Spring</a> (Spring Framework) - 14 лет, <a href="https://en.wikipedia.org/wiki/SQL">SQL</a> (Structured Query Language) - 21 год, <a href="https://www.sqlite.org/">SQLite</a> - 13 лет, <a href="https://en.wikipedia.org/wiki/Secure_Shell">SSH</a> (Secure Shell) - 18 лет, <a href="https://en.wikipedia.org/wiki/Transport_Layer_Security">SSL</a> (Secure Sockets Layer) - 18 лет, <a href="https://store.steampowered.com/">Steam</a> (Steam Client) - 23 года, <a href="https://storybook.js.org/">Storybook</a> - 4 года, <a href="https://supabase.com/">Supabase</a> - 2 года, <a href="https://github.com/ladjs/supertest">Super Test</a> (supertest) - 8 лет, <a href="https://github.com/SurrealEngine/SurrealEngine">Surreal Engine</a> - 2 года, <a href="https://surrealdb.com/">SurrealDB</a> (Surreal) - 2 года, <a href="https://svelte.dev/">Svelte</a> - 3 года, <a href="https://svelte.dev/docs/kit">SvelteKit</a> (Svelte Kit) - 2 года, <a href="https://subversion.apache.org/">svn</a> (Subversion) - 15 лет, <a href="https://swagger.io/">Swagger</a> - 10 лет, <a href="https://www.swift.org/">Swift</a> - 10 лет, <a href="https://www.swift.org/">Swift 6</a> - 2 года, <a href="https://www.swift.org/documentation/concurrency/">Swift 6 Concurrency</a> - 2 года, <a href="https://www.swift.org/package-manager/">Swift Package Manager (SPM)</a> - 7 лет, <a href="https://realm.github.io/SwiftLint/">swiftlint</a> - 7 лет, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a> - 7 лет, <a href="https://symfony.com/">Symfony</a> - 10 лет, <a href="https://azure.microsoft.com/en-us/products/synapse-analytics">Synapse</a> (Azure Synapse Analytics) - 5 лет, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a> - 14 лет<br />
+<strong>T:</strong> <a href="https://tailwindcss.com/">Tailwind CSS</a> (Tailwind) - 4 года, <a href="https://tanstack.com/query">TanStack Query</a> (React Query) - 4 года, <a href="https://www.gnu.org/software/tar/">tar</a> - 18 лет, <a href="https://tauri.app/">Tauri</a> - 5 лет, <a href="https://en.wikipedia.org/wiki/Transmission_Control_Protocol">TCP</a> (Transmission Control Protocol) - 22 года, <a href="https://www.jetbrains.com/teamcity/">Teamcity</a> - 12 лет, <a href="https://core.telegram.org/bots/webapps">Telegram Apps (Miniapps)</a> (Telegram Mini Apps) - 3 года, <a href="https://docs.telethon.dev/">Telegram Bot API (Telethon)</a> - 5 лет, <a href="https://en.wikipedia.org/wiki/TempleOS">TempleOS</a> - 6 лет, <a href="https://www.tensorflow.org/">Tensorflow</a> - 8 лет, <a href="https://www.terraform.io/">Terraform</a> (HashiCorp Terraform) - 6 лет, <a href="https://developer.apple.com/testflight/">Testflight</a> - 13 лет, <a href="https://github.com/search?q=tev1&type=repositories">tev1</a> - технология фронтир, <a href="https://threejs.org/">ThreeJS/WebGL</a> (Three.js) - 10 лет, <a href="https://support.apple.com/guide/mac-help/mh35860/mac">Time Machine</a> - 19 лет, <a href="https://www.timescale.com/">TimescaleDB</a> (Timescale) - 4 года, <a href="https://github.com/gfodor/tiny-js">Tiny-JS</a> - 13 лет, <a href="https://github.com/mapbox/tippecanoe">tippecanoe</a> - 3 года, <a href="https://en.wikipedia.org/wiki/The_Open_Group_Architecture_Framework">TOGAF</a> (The Open Group Architecture Framework) - 8 лет, <a href="https://en.wikipedia.org/wiki/Tokenization_(lexical_analysis)">Tokenization</a> (Tokeniser) - 15 лет, <a href="https://tokio.rs/">Tokio (Rust Async Runtime)</a> (Tokio) - 7 лет, <a href="https://ton.org/">TON</a> (The Open Network) - 4 года, <a href="https://traefik.io/">Traefik</a> - 5 лет, <a href="https://en.wikipedia.org/wiki/Encryption">Traffic Encryption</a> (VPN Encryption) - 22 года, <a href="https://trivy.dev/">Trivy</a> - 3 года, <a href="https://trpc.io/">tRPC</a> - 3 года, <a href="https://en.wikipedia.org/wiki/Lightbend">TypeSafe</a> - 15 лет, <a href="https://www.typescriptlang.org/">TypeScript</a> (TS) - 8 лет<br />
+<strong>U:</strong> <a href="https://www.denx.de/wiki/U-Boot">U-Boot</a> (Das U-Boot) - 24 года, <a href="https://ubuntu.com/">Ubuntu</a> - 22 года, <a href="https://ubuntu.com/server">Ubuntu Server</a> - 20 лет, <a href="https://en.wikipedia.org/wiki/User_Datagram_Protocol">UDP</a> (User Datagram Protocol) - 22 года, <a href="https://en.wikipedia.org/wiki/UEFI">UEFI</a> (Unified Extensible Firmware Interface) - 20 лет, <a href="https://en.wikipedia.org/wiki/UHARC">uharc</a> - 18 лет, <a href="https://developer.apple.com/documentation/uikit">UIKit</a> - 15 лет, <a href="https://en.wikipedia.org/wiki/Unified_Modeling_Language">UML</a> (Unified Modeling Language) - 15 лет, <a href="https://unity.com/">Unity</a> - 11 лет, <a href="https://www.rarlab.com/">unrar</a> - 18 лет, <a href="https://docs.unrealengine.com/blueprints/">Unreal Blueprints</a> (Blueprints) - 10 лет, <a href="https://www.unrealengine.com/">Unreal Engine</a> (UE) - 10 лет<br />
+<strong>V:</strong> <a href="https://github.com/2dust/v2rayN">V2rayN</a> (V2RayN) - 7 лет, <a href="https://valkey.io/">Valkey</a> - 2 года, <a href="http://sun.hasenbraten.de/vasm/">vasm</a> - 9 лет, <a href="https://en.wikipedia.org/wiki/VBScript">VBScript</a> (VBS) - 25 лет, <a href="https://en.wikipedia.org/wiki/Vector_database">Vector Databases (RAG/Memory)</a> (Vector DB) - 3 года, <a href="https://sdk.vercel.ai/">Vercel AI SDK</a> (AI SDK) - 3 года, <a href="https://victoriametrics.com/">Victoria Metrix</a> (VictoriaMetrics) - 5 лет, <a href="https://www.objc.io/issues/13-architecture/viper/">VIPER</a> (View-Interactor-Presenter-Entity-Router) - 10 лет, <a href="https://www.virtualbox.org/">VirtualBox</a> (Oracle VirtualBox) - 19 лет, <a href="https://xtls.github.io/en/config/outbounds/vless.html#flow">Vision</a> (XTLS Vision) - 4 года, <a href="https://en.wikipedia.org/wiki/Visual_Basic_(classic)">Visual Basic 6</a> (VB6, Visual Basic) - 23 года, <a href="https://visualstudio.microsoft.com/">Visual Studio</a> (VS) - 22 года, <a href="https://code.visualstudio.com/">Visual Studio Code</a> (VS Code) - 5 лет, <a href="https://vite.dev/">Vite</a> - 6 лет, <a href="https://vitest.dev/">Vitest</a> - 3 года, <a href="https://xtls.github.io/en/config/outbounds/vless.html">VLESS</a> (V2Ray VLESS) - 6 лет, <a href="https://docs.vllm.ai/">vLLM</a> - 2 года, <a href="https://voideditor.com/">Void</a> - 3 года, <a href="https://xiph.org/vorbis/">vorbis</a> (Ogg Vorbis) - 18 лет, <a href="https://en.wikipedia.org/wiki/Virtual_private_network">VPN</a> (Virtual Private Network) - 23 года, <a href="https://www.vulkan.org/">Vulkan</a> - 3 года<br />
+<strong>W:</strong> <a href="https://wagmi.sh/">wagmi</a> - 4 года, <a href="https://wayland.freedesktop.org/">Wayland</a> (Wayland Protocol) - 14 лет, <a href="https://learn.microsoft.com/dotnet/framework/wcf/">WCF</a> (Windows Communication Foundation) - 13 лет, <a href="https://weaviate.io/">Weaviate</a> - 2 года, <a href="https://emscripten.org/">WebAssembly/Emscripten</a> (WASM) - 13 лет, <a href="https://webauthn.guide/">WebAuthn / Passkeys</a> (Passkeys) - 3 года, <a href="https://www.w3.org/TR/webgpu/">WebGPU</a> - 3 года, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a> (WebSockets) - 17 лет, <a href="https://www.jetbrains.com/webstorm/">Webstorm</a> - 10 лет, <a href="https://immersiveweb.dev/">WebXR / WebAR</a> - 6 лет, <a href="https://wezterm.org/">WezTerm</a> (Wez's Terminal Emulator) - 8 лет, <a href="https://www.microsoft.com/windows/">Windows</a> (Microsoft Windows) - 25 лет, <a href="https://windsurf.com/">Windsurf IDE</a> (Windsurf) - 2 года, <a href="https://www.winehq.org/">Wine</a> (Wine Is Not an Emulator) - 20 лет, <a href="https://www.wireguard.com/">WireGuard</a> - 8 лет, <a href="https://www.wireshark.org/">Wireshark</a> - 16 лет, <a href="https://wordpress.org/">Wordpress</a> - 12 лет, <a href="https://en.wikipedia.org/wiki/Web_Services_Description_Language">WSDL</a> (Web Services Description Language) - 15 лет, <a href="https://learn.microsoft.com/windows/wsl/">WSL</a> (Windows Subsystem for Linux) - 10 лет<br />
+<strong>X:</strong> <a href="https://developer.apple.com/xcode/">Xcode</a> - 15 лет, <a href="https://developer.apple.com/documentation/xctest">XCTest</a> - 12 лет, <a href="https://developer.apple.com/documentation/xctest/user_interface_tests">XCUITest</a> - 12 лет, <a href="https://xfce.org/">XFCE</a> - 20 лет, <a href="https://www.w3.org/XML/">XML</a> (Extensible Markup Language) - 15 лет, <a href="https://www.x.org/releases/current/doc/man/man1/xrandr.1.xhtml">xrandr</a> - 20 лет, <a href="https://github.com/XTLS/Xray-core">XRay</a> - 2 года, <a href="https://xubuntu.org/">Xubuntu</a> - 20 лет<br />
+<strong>Y:</strong> <a href="https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it">YAGNI</a> (You Aren't Gonna Need It) - 10 лет, <a href="https://yandex.cloud/">Yandex Cloud</a> - 8 лет, <a href="https://yandex.com/maps">Yandex Maps</a> - 12 лет, <a href="https://yandex.cloud/en/docs/tutorials/loadtesting/">Yandex-Tank</a> - 4 года, <a href="https://yarnpkg.com/">Yarn</a> - 10 лет<br />
+<strong>Z:</strong> <a href="https://z88dk.org/">z88dk</a> - 7 лет, <a href="https://www.zabbix.com/">Zabbix</a> - 5 лет, <a href="https://en.wikipedia.org/wiki/Burn_after_reading">Zero Persistence</a> (Ephemeral Messaging) - 15 лет, <a href="https://en.wikipedia.org/wiki/Zero_trust_architecture">Zero Trust</a> (Zero Trust Architecture) - 4 года, <a href="https://ziglang.org/">Zig</a> - 3 года, <a href="https://github.com/pmndrs/zustand">Zustand</a> - 4 года<br />
+<hr class="section-divider" />
+<h3>Награды</h3>
+<div class="job-item">
+<strong>Sherlock Taxi - European IT & Software Excellence Awards 2016</strong><br />
+<span class="date-text">Апрель 2016 г.</span><br />
+<a href="https://www.sherlocktaxi.com/blog/the-european-it-software-excellence-awards-2016/">https://www.sherlocktaxi.com/blog/the-european-it-software-excellence-awards-2016/</a>
+</div>
+<div class="job-item">
+<strong>StackOverflow - Gold Badge</strong><br />
+<span class="date-text">Апрель 2014 г.</span><br />
+<a href="https://stackoverflow.com/users/1105441/demens-deum">https://stackoverflow.com/users/1105441/demens-deum</a>
+</div>
+<hr class="section-divider" />
+<h2 class="section-start">Коммерческие проекты</h2>
+<div class="project-item project-item-first">
+<h3> HS1 VPN</h3>
+<div class="project-images">
+<img src="hs1.jpg" alt="HS1VPN" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Октябрь 2026 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+ HS1 VPN<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://flutter.dev/">Flutter</a>, <a href="https://react.dev/">React</a>, <a href="https://nodejs.org/">nodeJS</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.mongodb.com/">MongoDB</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://github.com/MHSanaei/3x-ui">3x-ui</a>, <a href="https://kotlinlang.org/">Kotlin</a>, <a href="https://www.java.com/">Java</a>, <a href="https://go.dev/">Go (Golang)</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.kernel.org/">Linux</a><br />
+<br />
+<strong>Описание</strong><br />
+HS1 VPN - это кроссплатформенный VPN-сервис, реализованный как полноценное решение, включающее клиентские приложения и серверную часть. Я разработал мобильные и настольные клиенты на Flutter, Kotlin и Java, используя Go и сетевой слой Android TUN для безопасного туннелирования и маршрутизации трафика на всех поддерживаемых платформах. Серверную часть я реализовал на Node.js и React с базой данных MongoDB и контейнеризацией в Docker. Платформа интегрирована с биллингом Digiseller и автоматизирует выдачу подписок и управление клиентами через 3x-ui, заменяя рутинные ручные операции повторяемым и прозрачным процессом. Основное внимание я уделял стабильности и безопасности соединений, единообразию работы на разных устройствах и упрощению повседневного администрирования сервиса.<br />
+<br />
+<strong>Ссылки</strong><br />
+HS1 VPN: <a href="https://city.dushanbe.store/">https://city.dushanbe.store/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3> OKVPN</h3>
+<div class="project-images">
+<img src="okvpn.jpg" alt="OKVPN" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Июль 2026 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+ OKVPN<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://flutter.dev/">Flutter</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://kotlinlang.org/">Kotlin</a>, <a href="https://sing-box.sagernet.org/">sing-box</a>, <a href="https://github.com/XTLS/Xray-core">xray</a>, <a href="https://en.wikipedia.org/wiki/C%2B%2B">C/C++</a>, <a href="https://dart.dev/">Dart</a>, <a href="https://www.microsoft.com/windows/">Windows</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://www.kernel.org/">Linux</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://kotlinlang.org/docs/native-overview.html">Kotlin Native</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+ Приложение OKVpn New Tunnel - это универсальная кроссплатформенная сетевая утилита, предназначенная для обеспечения безопасного и надежного соединения. Я разработал базовую инфраструктуру туннелирования, которая бесперебойно работает в операционных системах Windows, macOS, Linux, iOS и Android. Для достижения максимальной производительности и глубокой интеграции с системой основные программные компоненты были реализованы на нативных языках программирования, включая C/C++, Swift и Kotlin. Кроме того, я создал полноценное тестовое приложение с использованием фреймворка Flutter и языка Dart, чтобы проверить кроссплатформенную функциональность и взаимодействие с пользовательским интерфейсом. Такая унифицированная архитектура гарантирует стабильную работу VPN на высокой скорости во всех поддерживаемых мобильных и настольных средах.<br />
+<br />
+<strong>Ссылки</strong><br />
+OKVPN: <a href="okvpn.io">okvpn.io</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3> Evolution Labs Quiz App</h3>
+<div class="project-images">
+<img src="evolabs.jpg" alt="evolabs" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Май 2026 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+ Evolution Labs<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://react.dev/">React</a>, <a href="https://reactnative.dev/">React Native</a>, <a href="https://supabase.com/">Supabase</a>, <a href="https://www.typescriptlang.org/">TypeScript</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/%4AavaScript">JavaScript</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://nodejs.org/">Node.js</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a><br />
+<br />
+<strong>Описание</strong><br />
+ Evolution Lab - это кроссплатформенная экосистема, призванная помочь профессионалам развить уникальные человеческие навыки, востребованные в эпоху искусственного интеллекта: креативность, стратегическое мышление и эмоциональный интеллект. Вместо сухой теории платформа анализирует ваш исходный уровень и на его основе динамически формирует персонализированный план развития в формате игры. Я разработал веб-приложение с использованием React, а мобильные приложения для iOS и Android - на базе React Native. Такая архитектура позволила нам эффективно внедрить насыщенные и интерактивные образовательные траектории, которые воспринимаются скорее как игра, чем как традиционное обучающее приложение. По сути, мы создали этот инструмент для тех, кто понимает: будущее принадлежит людям, способным мыслить, чувствовать и созидать за пределами возможностей алгоритмов.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Shiva-VPN</h3>
+<div class="project-images">
+<img src="shivaVpn1.jpg" alt="shivaVpn1" />
+<img src="shivaVpn2.jpg" alt="shivaVpn2" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Октябрь 2025 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Shiva Security Corp<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://www.swift.org/">Swift</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.microsoft.com/windows/">Windows</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://www.kernel.org/">Linux</a>, <a href="https://en.wikipedia.org/wiki/Virtual_private_network">VPN</a>, <a href="https://en.wikipedia.org/wiki/Encryption">Traffic Encryption</a>, <a href="https://en.wikipedia.org/wiki/C%2B%2B">C/C++</a>, <a href="https://en.wikipedia.org/wiki/Transport_Layer_Security">SSL</a>, <a href="https://www.wireguard.com/">WireGuard</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Shiva VPN - это приложение для повышения онлайн-безопасности и конфиденциальности, которое даёт пользователям быстрый, приватный и простой способ работы в интернете, сохраняя личные данные в тайне. Я работал с клиентами для Windows, macOS и Linux и устранил критические функциональные ограничения, которые ранее мешали стабильной работе. Основной задачей была интеграция надёжной реализации туннеля, чтобы соединение оставалось стабильным на каждой платформе. Я внедрил протоколы шифрования трафика нового поколения, усилив как безопасность, так и устойчивость соединения. Также я пересмотрел существующий сетевой код и убрал узкие места, вызывавшие разрывы и снижение пропускной способности. В результате приложение стало предсказуемее в эксплуатации и готово к более широкому релизу на настольных платформах.<br />
+<br />
+<strong>Ссылки</strong><br />
+Shiva-VPN: <a href="https://shivavpn.io">https://shivavpn.io</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Virtual SIM: SMS Activate</h3>
+<div class="project-images">
+<img src="virtualSimSmsActivate1.jpg" alt="virtualSimSmsActivate1" />
+<img src="virtualSimSmsActivate2.jpg" alt="virtualSimSmsActivate2" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Август 2025 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Mansur-Kuziaev<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://reactnative.dev/">React Native</a>, <a href="https://www.typescriptlang.org/">TypeScript</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/%4AavaScript">JavaScript</a>, <a href="https://kotlinlang.org/">Kotlin</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Android_(operating_system)">Android</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.android.com/studio">Android Studio</a>, <a href="https://gradle.org/">Gradle</a>, <a href="https://square.github.io/retrofit/">Retrofit/OkHttp</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Мгновенные одноразовые номера: Получите временный номер за секунды для любой онлайн-активности - от приложений для обмена сообщениями до служб доставки. SMS без SIM-карты: Получайте текстовые сообщения прямо в приложении. Просто скопируйте номер, вставьте его туда, где он нужен, и дождитесь своего кода.  
+  
+Реализовал клиентское приложение на React-Native (TypeScript/JavaScript), нативные биндинги для iOS и Android, а также помогал с разработкой бэкенда на Kotlin. Провел релиз в AppStore и GooglePlay.<br />
+<br />
+<strong>Ссылки</strong><br />
+Apple AppStore: <a href="https://apps.apple.com/ge/app/virtual-sim-sms-activate/id6745871744">https://apps.apple.com/ge/app/virtual-sim-sms-activate/id6745871744</a><br />
+Google Play: <a href="https://play.google.com/store/apps/details?id=com.activate.sms.virtual.phone.number.verification&hl=en">https://play.google.com/store/apps/details?id=com.activate.sms.virtual.phone.number.verification&hl=en</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>AI storage cleaner | Clean up</h3>
+<div class="project-images">
+<img src="aiStorageCleaner1.jpg" alt="aiStorageCleaner1" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Май 2025 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Aleksandr Nesterov<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://www.swift.org/">Swift</a>, <a href="https://developer.apple.com/machine-learning/core-ml/">CoreML</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C (ObjC)</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Приложение помогает очищать устройство от дубликатов контактов, фотографий, видео и истории местоположений. Я спроектировал и интегрировал слой искусственного интеллекта на базе CoreML, который выявляет ненужные и повторяющиеся файлы и предлагает их к автоматическому удалению. Конвейер модели был построен так, чтобы снизить ручные усилия и при этом сохранить процесс очистки прозрачным и предсказуемым для пользователя. Я также выполнил точечные исправления и улучшил пользовательский интерфейс, сделав его визуально целостным и удобным для навигации. Работая в тесной связке с продуктовой стороной, я настроил логику обнаружения так, чтобы рекомендации соответствовали реальным сценариям использования. Эти изменения сократили время ручной очистки и сделали функцию умной очистки более полезной в повседневной работе.<br />
+<br />
+<strong>Ссылки</strong><br />
+Apple AppStore: <a href="https://apps.apple.com/gm/app/ai-storage-cleaner-clean-up/id1498889698">https://apps.apple.com/gm/app/ai-storage-cleaner-clean-up/id1498889698</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Speed reading: Book reader app</h3>
+<div class="project-images">
+<img src="wordex1.jpg" alt="wordex1" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Май 2025 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Aleksandr Nesterov<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://www.swift.org/">Swift</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Wordex - это лучшее решение для тех, кто хочет читать книги как можно быстрее прямо со своего iPhone или iPad.Средняя скорость чтения составляет 250 слов в минуту. При использовании Wordex вы начинаете со скоростью 350 слов. Это на 100 слов быстрее, чем сейчас!  
+  
+Устранил ключевые функциональные проблемы в приложении для скоростного чтения на iOS, значительно улучшив пользовательский опыт. Разрабатывал решения, используя полный набор нативных технологий iOS, включая Swift, Objective-C, UIKit, SwiftUI и CoreData.<br />
+<br />
+<strong>Ссылки</strong><br />
+Apple AppStore: <a href="https://apps.apple.com/us/app/speed-reading-book-reader-app/id1462633104">https://apps.apple.com/us/app/speed-reading-book-reader-app/id1462633104</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Webinar</h3>
+<div class="project-images">
+<img src="webinar.jpg" alt="webinar" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Май 2023 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Webinar<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Я работал над улучшением мобильного приложения Webinar - ключевого инструмента для качественных видеоконференций. В мои обязанности входила поддержка и оптимизация существующей кодовой базы на Objective-C и Swift. Я выявлял проблемы со стабильностью и перерабатывал хрупкие участки приложения, чтобы звонки и основные экраны работали надёжнее. Работа требовала тщательного тестирования, поскольку продукт используется большим числом людей для ежедневных встреч. Внесённые улучшения сделали приложение более надёжным и придали мне уверенности для нового карьерного шага в качестве независимого предпринимателя.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Decathlon Россия</h3>
+<div class="project-images">
+<img src="decathlon.jpg" alt="decathlon" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Февраль 2023 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Decathlon Россия<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://www.swift.org/">Swift</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://www.java.com/">Java</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://spring.io/">Spring</a>, <a href="https://www.postman.com/">Postman</a>, <a href="https://swagger.io/">Swagger</a>, <a href="https://git-scm.com/">Git/GitHub/GitLab</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+В рамках разработки приложения для магазина спортивных товаров Decathlon Russia мои обязанности включали проектирование архитектуры клиентского приложения, компоновку экранов, делегирование задач, помощь отделу тестирования и координацию работы с бэкенд-разработчиками из Франции и России. После ухода Java-разработчика бэкенда я взял на себя задачу поддержки, развития и внедрения новых функций для серверной части приложения. Я также проводил технические собеседования для успешного отбора специалиста на должность Java-разработчика бэкенда. Я также проводил технические собеседования, чтобы успешно отобрать специалиста на должность бэкенд-разработчика на Java. Было выпущено две версии приложения для разных серверных API, и приложение приносило в среднем 80 000 долларов дохода в день.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>GetTransfer</h3>
+<div class="project-images">
+<img src="gettransfer.jpg" alt="gettransfer" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Март 2020 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+GetTransfer<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://www.swift.org/">Swift</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html">Clean Architecture</a>, <a href="https://en.wikipedia.org/wiki/Test_automation">Automated Testing</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+В GetTransfer я прошел путь от глубокой технической работы до управления командой. Моей главной гордостью стала полная реновация кода: я перевел приложения на Swift, внедрил чистую архитектуру и выстроил процессы автоматизации тестирования с чистого листа. Это позволило нам выпустить качественные продукты как для пользователей, так и для водителей. Я активно вкладывался в команду - обучал коллег и нанимал новых специалистов. Когда индустрия туризма столкнулась с вызовами пандемии, я проявил гибкость и быстро адаптировался, перейдя в сферу электронной коммерции в Decathlon. Этот переход позволил мне применить накопленный опыт лидерства в новой динамичной среде.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Getrentacar</h3>
+<div class="project-images">
+<img src="getrentacar.jpg" alt="getrentacar" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Сентябрь 2019 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Getrentacar<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://www.swift.org/">Swift</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Software_architecture">Architecture Design</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Я работал над iOS-приложением для аренды автомобилей Getrentacar и создал функциональный прототип, демонстрирующий основной сценарий аренды от начала до конца. Я подготовил архитектуру приложения так, чтобы прототип мог вырасти в полноценный продукт без серьёзных переписываний. В ходе разработки я наставлял младшего Swift-разработчика, который впоследствии построил успешную карьеру в Ozon. Релиз был ограничен техническими сложностями на стороне бэкенда, находившимися вне зоны ответственности мобильной разработки. Несмотря на это, руководство высоко оценило результаты и профессиональный подход к работе. В результате я получил приглашение перейти внутри холдинга Keygroup на проект GetTransfer и взяться за новые задачи.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Sherlock Taxi</h3>
+<div class="project-images">
+<img src="sherlocktaxi.jpeg" alt="sherlocktaxi" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Октябрь 2018 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Haulmont<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://en.wikipedia.org/wiki/Software_design_pattern">Паттерны GoF</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+На протяжении 4 лет разрабатывал приложение для таски-парков Sherlock Taxi для iOS, на языке программирования Objective-C, с использованием UIKit, CoreData.
+Являясь по сути главным архитектором приложения, реализовал шаблонизатор с использованием дизайн-системы, позволяющее упростить брендирование приложения. Также для расширения функционала приложения, реализована система на основе паттерна абстрактная фабрика.
+Также привлек к проекту дизайнера который создал новое видение дизайна приложения, это задало вектор визуального представления, что привело к дальнейшему успеху приложения на рынке.
+На основе этого приложения командой Sherlock разрабатывали и выпускали iOS клиенты для таких компаний как Мостакси (Россия), LeCab (Франция), Airport Lynx (Англия), Taxi Electric (Нидерланды), BlackCab (Румыния), AlloTaxi (Ливан), myCar (Австралия), Drivr (Дания), Eurkar (Англия), Ma-Navette (Морокко)
+Благодаря успешной реализации этого масштабного проекта и созданию мощного технологического фундамента, я получил приглашение в Москву на позицию с двукратным ростом компенсации, что стало логичным подтверждением моей экспертности и вклада в индустрию.<br />
+<br />
+<strong>Ссылки</strong><br />
+Sherlock Taxi: <a href="https://www.sherlocktaxi.com">https://www.sherlocktaxi.com</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>myCar.green</h3>
+<div class="project-images">
+<img src="mycargreen.jpg" alt="mycarGreen" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Октябрь 2018 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+myCar.green<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+myCar.green - австралийская такси-компания, которой потребовалась собственная брендированная версия приложения Sherlock. Команда из пяти человек выполнила ещё один проект брендирования на общей платформе Sherlock. Я занимался адаптацией приложения под бренд клиента, включая визуальную идентичность, конфигурацию и подготовку релиза. Благодаря гибкой дизайн-системе брендирование было выполнено эффективно, без переработки основной функциональности. Приложение было подготовлено для App Store и передано клиенту. Этот проект показал, как платформу можно быстро переиспользовать для запуска новых такси-брендов.<br />
+<br />
+<strong>Ссылки</strong><br />
+Appadvice: <a href="https://appadvice.com/game/app/mycar-green/1416694527.amp">https://appadvice.com/game/app/mycar-green/1416694527.amp</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>DRIVR</h3>
+<div class="project-images">
+<img src="drivr.jpg" alt="DRIVR" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Август 2018 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+DRIVR<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+DRIVR - таксопарк, которому потребовалась собственная брендированная версия приложения Sherlock Taxi. Команда из двух человек выполнила брендирование и подготовила релиз в App Store. Я адаптировал приложение под визуальную идентичность и конфигурацию клиента, используя общую основу Sherlock. Работа включала финальную сборку, публикацию в магазине и проверку корректного поведения брендированного приложения. Поскольку архитектура уже была готова, брендирование и релиз заняли немного времени и не потребовали изменений ядра продукта.<br />
+<br />
+<strong>Ссылки</strong><br />
+AppStore: <a href="https://apps.apple.com/gb/app/drivr-book-a-ride/id679834950">https://apps.apple.com/gb/app/drivr-book-a-ride/id679834950</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Audimex</h3>
+<div class="project-images">
+<img src="audimex.jpg" alt="audimex" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Июнь 2017 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Audimex<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://www.sqlite.org/">SQLite</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Приложение для аудиторов, позволяет заполнять результаты аудита и подсчитывать автоматически скор для каждой проверки. По требованию клиента, вся логика выполняется на клиентской стороне, производится загрузка и выгрузка оценки на сервер. В мои обязанности входило: проектирование и реализация клиентского приложения iOS, поддержка конфигурационных файлов приложения, для обеспечения подключения к разным серверам. Написание техзадания для разработчика бекенда, разработчика программы создания конфигураций. Реализация приложения осуществляется по корпоративной подписке.<br />
+<br />
+<strong>Ссылки</strong><br />
+Audimex: <a href="https://en.web-audimex.com/">https://en.web-audimex.com/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Taxi Electric</h3>
+<div class="project-images">
+<img src="taxielectric.jpg" alt="taxielectric" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Май 2017 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Taxi Electric<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Команда из двух человек разработала приложение для заказа электрического такси для компании Taxi Electric в Амстердаме, Нидерланды. Продукт был построен на общей платформе Sherlock и её дизайн-системе. Благодаря этой основе приложение было брендировано под клиента всего за пару дней. Я занимался адаптацией интерфейса, конфигурации и процесса релиза под новый бренд. Приложение было успешно опубликовано в App Store и стало доступно клиентам компании.<br />
+<br />
+<strong>Ссылки</strong><br />
+taxielectric: <a href="https://apps.apple.com/us/app/travel-electric/id1174827052">https://apps.apple.com/us/app/travel-electric/id1174827052</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Мать и Дитя для iOS</h3>
+<div class="project-images">
+<img src="motherandchild.jpg" alt="motherandchild" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Апрель 2016 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Мать и Дитя для iOS<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Mother and Child - iOS-приложение для пациентов и врачей, которому требовалось полное визуальное и функциональное обновление. Я реализовал все экраны приложения за один месяц в рамках полного редизайна. Работа охватывала интерфейс, навигацию и сценарии, используемые пациентами и врачами. Я также участвовал в планировании проекта и поддерживал бэкенд-разработчика по вопросам интеграции. После завершения редизайна я подготовил и выпустил приложение в App Store. Результатом стал более чистый и целостный продукт, выпущенный в сжатые сроки.<br />
+<br />
+<strong>Ссылки</strong><br />
+Мать и Дитя для iOS AppStore: <a href="https://apps.apple.com/ru/app/мать-и-дитя/id1365552171">https://apps.apple.com/ru/app/мать-и-дитя/id1365552171</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Doctis</h3>
+<div class="project-images">
+<img src="doctis.jpg" alt="Doctis" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Март 2016 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Doctis<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://www.swift.org/">Swift</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Doctis - приложение для пациентов и врачей, предоставляющее удалённые медицинские консультации. Я присоединился к проекту как разработчик, сосредоточенный на исправлении ошибок и стабилизации существующей функциональности. Я исследовал проблемы, о которых сообщали пользователи и отдел QA, и находил их первопричины. Исправления охватывали сценарии консультаций и связанные экраны, используемые пациентами и врачами. Работа над живым медицинским продуктом научила меня внимательно относиться к регрессиям и тщательно проверять каждое изменение. Мой вклад помог сохранить надёжность приложения для его пользователей.<br />
+<br />
+<strong>Ссылки</strong><br />
+Doctis: <a href="https://apps.apple.com/us/app/doctis/id1251825134">https://apps.apple.com/us/app/doctis/id1251825134</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Ma-Navette</h3>
+<div class="project-images">
+<img src="manavette.jpg" alt="manavette" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Март 2016 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Ma-Navette<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Ma-Navette - таксопарк, которому потребовалась собственная брендированная версия приложения Sherlock Taxi. Команда из трёх человек выполнила брендирование для клиента. Я занимался адаптацией визуальной идентичности, конфигурации и деталей релиза под бренд Ma-Navette. Общая архитектура Sherlock и дизайн-система позволили выполнить брендирование без дублирования основной функциональности. Результатом стало готовое к использованию брендированное приложение, выпущенное небольшой командой.<br />
+<br />
+<strong>Ссылки</strong><br />
+manavette: <a href="https://apps.apple.com/us/app/ma-navette/id1052208682">https://apps.apple.com/us/app/ma-navette/id1052208682</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Eurkar</h3>
+<div class="project-images">
+<img src="eurkar.jpg" alt="Eurkar" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Февраль 2016 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Eurkar<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Eurkar - таксопарк, которому требовалась брендированная версия приложения Sherlock Taxi. Команда из двух человек выполнила брендирование и выпустила продукт в App Store. Я адаптировал интерфейс и конфигурацию приложения под идентичность Eurkar, опираясь на существующую платформу Sherlock. Работа включала финальную сборку, публикацию в магазине и проверку корректного поведения брендированной версии. Использование общей дизайн-системы позволило сократить трудозатраты и выполнить поставку быстро.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Mostaxi</h3>
+<div class="project-images">
+<img src="mostaxi.jpg" alt="Mostaxi" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Ноябрь 2015 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Mostaxi<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://en.wikipedia.org/wiki/Abstract_factory_pattern">Abstract Factory</a>, <a href="https://en.wikipedia.org/wiki/Software_design_pattern">Паттерны GoF</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Команда из двух человек разработала iOS-приложение Mostaxi на платформе Sherlock. Благодаря гибкой архитектуре и дизайн-системе время брендирования приложения Sherlock сократилось с двух недель до нескольких дней. Я улучшил приложение с использованием паттерна абстрактная фабрика, что упростило поддержку вариантов функциональности. Я также реализовал функциональность промокода PЁSIKO, который давал скидку на поездки в такси с питомцами. Приложение было подготовлено и выпущено в App Store. Этот проект показал, как хорошо структурированная архитектура ускоряет поставку новых такси-брендов.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Allotaxi</h3>
+<div class="project-images">
+<img src="allotaxi.jpg" alt="AlloTaxo" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Октябрь 2015 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Allotaxi<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+AlloTaxi стало первым приложением, построенным на третьей версии платформы Sherlock. Я разработал около 80% экранов, а в первой итерации реализованное покрытие приближалось к 95%. Остальная часть команды работала над меню заказа с анимациями и экранами постоплаты. Поскольку платформа была новой, я помогал проверять архитектуру, одновременно реализуя сценарии клиента. Приложение было подготовлено к релизу на общей основе Sherlock. Проект подтвердил, что новая версия платформы способна поддерживать полноценный такси-продукт.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Airport Lynx</h3>
+<div class="project-images">
+<img src="airportlynx.jpg" alt="AirportLynx" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Сентябрь 2015 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Airport Lynx<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Команда из двух человек разработала приложение для заказа такси Airport Lynx для Кембриджа, Англия. Продукт был построен на платформе Sherlock и её дизайн-системе. Благодаря этой основе приложение было брендировано под клиента всего за пару дней. Я занимался адаптацией интерфейса, конфигурации и деталей релиза под новый бренд. Приложение было успешно выпущено в App Store и использовалось клиентами компании.<br />
+<br />
+<strong>Ссылки</strong><br />
+AirportLynx AppStore: <a href="https://apps.apple.com/no/developer/airport-lynx/id996347729">https://apps.apple.com/no/developer/airport-lynx/id996347729</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>BlackCab</h3>
+<div class="project-images">
+<img src="blackcab.jpg" alt="BlackCab" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Август 2014 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+BlackCab<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Когда перед компанией встала амбициозная задача - быстро выйти на рынок Румынии для таксопарка BlackCab, не дожидаясь разработки новой платформы с нуля, - было принято стратегическое решение использовать проверенный фундамент LeCab. Это позволило нам реализовать «быстрый старт» и не упустить коммерческие возможности. Благодаря гибкости существующей архитектуры, мне удалось провести молниеносный ребрендинг всего за полчаса. Первая версия приложения BlackCab моментально прошла путь до публикации в App Store. Этот запуск стал настоящим триумфом эффективности: приложение сразу начало принимать реальные заказы, обеспечив бизнесу мгновенный приток выручки и успешный захват новой ниши на румынском рынке.<br />
+<br />
+<strong>Ссылки</strong><br />
+BlackCab AppStore: <a href="https://apps.apple.com/ro/app/blackcab/id680571812">https://apps.apple.com/ro/app/blackcab/id680571812</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>LeCab</h3>
+<div class="project-images">
+<img src="lecab.jpg" alt="lecab" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Август 2014 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+LeCab<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Моя работа в LeCab началась с успешного релиза первой версии приложения, созданного на Objective-C и UIKit. В условиях жёсткого дедлайна и работы с унаследованным кодом я быстро разработал систему мониторинга статусов, которая обеспечила стабильную работу сервиса в день запуска во Франции. Этот опыт стал катализатором серьёзных изменений, и руководство доверило мне роль главного архитектора нового iOS-приложения Sherlock. В этом проекте я спроектировал надёжную современную архитектуру, обеспечившую дальнейший рост продукта. Я также реализовал более 80% экранов самостоятельно. Новая основа стала базой для многих последующих такси-приложений.<br />
+<br />
+<strong>Ссылки</strong><br />
+LeCab AppStore: <a href="https://apps.apple.com/us/app/lecab-book-a-ride/id898160912">https://apps.apple.com/us/app/lecab-book-a-ride/id898160912</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>iPad приложение и доработка БАРС Груп документооборот для ДСИА Самарской области</h3>
+<div class="project-images">
+<img src="barsgroup.jpg" alt="barsgroup" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Июль 2014 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+iPad приложение и доработка БАРС Груп документооборот для ДСИА Самарской области<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ipados/">iPadOS</a>, <a href="https://dotnet.microsoft.com/">.NET</a>, <a href="https://www.ibm.com/products/informix">IBM Informix</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://learn.microsoft.com/dotnet/csharp/">C#</a>, <a href="https://dotnet.microsoft.com/apps/aspnet">ASP.NET</a>, <a href="https://learn.microsoft.com/dotnet/framework/wcf/">WCF</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://en.wikipedia.org/wiki/SQL">SQL</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Работа над персональным приложением для чиновников ДСИА Самарской области на платформе iPad стала для меня по-настоящему глубоким и многогранным технологическим вызовом. В рамках этого масштабного проекта от «БАРС Груп» я успешно реализовал сложную связку мобильной разработки на Objective-C и UIKit с мощным бэкендом на .NET и базами данных IBM Informix и PostgreSQL. Особую ценность этому этапу придало тесное профессиональное взаимодействие с коллегами из Татарстана, а командировка в казанский Центр информационных технологий позволила мне обменяться опытом с ведущими специалистами отрасли. Этот период заложил прочный фундамент моей экспертизы, и, достигнув максимума в развитии текущей системы, я ощутил готовность к новым масштабным горизонтам. Искреннее стремление к глубокой мобильной разработке и профессиональному росту привело меня в международную компанию Haulmont. Переход на глобальный проект открыл передовые возможности работы с iOS, позволил сосредоточиться на перспективном стеке технологий и обеспечил новый уровень вознаграждения, соответствующий моим навыкам.<br />
+<br />
+<strong>Ссылки</strong><br />
+Bars: <a href="https://bars.group/en/main/">https://bars.group/en/main/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>MiMedia</h3>
+<div class="project-images">
+<img src="mimedia.jpg" alt="mimedia" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Июль 2012 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+MiMedia<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://en.wikipedia.org/wiki/Automatic_software_update">Auto-update</a>, <a href="https://en.wikipedia.org/wiki/Installation_(computer_programs)">Installer</a>, <a href="https://en.wikipedia.org/wiki/C%2B%2B">C/C++</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.gnu.org/software/bash/">Shell Scripting (Bash/Zsh)</a>, <a href="https://en.wikipedia.org/wiki/Command-line_interface">CLI</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+На проекте MiMedia я отвечал за сложные технические компоненты, а не за обычную разработку функций. Я создал собственный установщик и бесшовную систему фоновых обновлений, похожую на используемую в Dropbox. Я присоединился к команде в критический момент, когда требовалась быстрая и качественная разработка. Успешная реализация этих компонентов помогла продукту и подтвердила, что я способен брать на себя ответственность за сложные платформенные задачи. Этот опыт стал сильным карьерным трамплином и привёл к более крупному предложению от Sobits.<br />
+<br />
+<strong>Ссылки</strong><br />
+MiMedia: <a href="https://mimedia.com/">https://mimedia.com/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>SANmp</h3>
+<div class="project-images">
+<img src="sanmp.jpg" alt="sanmp" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Февраль 2012 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+SANmp<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://learn.microsoft.com/dotnet/csharp/">C</a>, <a href="https://learn.microsoft.com/dotnet/csharp/">C++</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://www.microsoft.com/windows/">Windows</a>, <a href="https://www.kernel.org/">Linux</a>, <a href="https://en.wikipedia.org/wiki/Network-attached_storage">NAS</a>, <a href="https://en.wikipedia.org/wiki/Command-line_interface">CLI</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C (ObjC)</a>, <a href="https://www.gnu.org/software/bash/">Shell Scripting (Bash/Zsh)</a>, <a href="https://cmake.org/">Cmake</a>, <a href="https://sourceware.org/gdb/">GDB</a>, <a href="https://git-scm.com/">Git/GitHub/GitLab</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+SANmp - приложение для работы с NAS-устройствами, включая подключение, монтирование, управление и администрирование доступа. В мои задачи входили разработка системного драйвера для дисков NAS, исправление ошибок в существующей кодовой базе и проектирование новых функций. Помимо драйвера и клиента для OS X, я работал над веб-интерфейсом сервера SANmp и исправлял ошибки в версии для Windows. Я также реализовал кроссплатформенный CLI для Windows, Apple OS X и Linux. Продукт был ориентирован на Mac и операционные системы на процессорах PowerPC и x86/x86-64. Этот проект дал мне глубокий опыт системной разработки и кроссплатформенных поставок.<br />
+<br />
+<strong>Ссылки</strong><br />
+sanmp: <a href="https://www.studionetworksolutions.com/sanmp/">https://www.studionetworksolutions.com/sanmp/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Playboy Cover2Cover</h3>
+<div class="project-images">
+<img src="playboycover2cover.jpg" alt="playboycover2cover" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Ноябрь 2011 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Playboy Cover2Cover<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.sqlite.org/">SQLite</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Playboy Cover2Cover - приложение для Apple OS X, представляющее собой архив всех журналов Playboy. Моя роль заключалась в корректном переносе приложения на новую версию Apple OS X. Работа включала адаптацию кодовой базы к обновлённой операционной системе и её API. Я интегрировал приложение с новыми системными API, чтобы существующие функции продолжали работать после перехода. Миграция была выполнена аккуратно, чтобы сохранить опыт работы с архивом для существующих пользователей. Этот проект укрепил мой опыт работы с изменениями платформы macOS и долгоживущими настольными приложениями.<br />
+<br />
+<strong>Ссылки</strong><br />
+Playboy Cover to Cover: <a href="https://www.amazon.com/dp/0979526116/ref=tsm_1_fb_lk">https://www.amazon.com/dp/0979526116/ref=tsm_1_fb_lk</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Blabr</h3>
+<div class="project-images">
+<img src="blabr.jpg" alt="Blabr" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Октябрь 2011 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+Blabr<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Blabr - iOS-стартап-приложение для голосовой связи в социальном формате, похожем на Twitter. Моя роль заключалась в адаптации приложения к новой версии iOS 5 и новым моделям iPhone. Я обновил кодовую базу в соответствии с изменениями платформы и проверил, что основные сценарии связи продолжают работать. Работа требовала внимания к различиям устройств и к поведению, ожидаемому пользователями на новой ОС. Приложение было подготовлено для новой платформы и выпущено для пользователей.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>NXPowerLite</h3>
+<div class="project-images">
+<img src="nxpowerlite.jpg" alt="nxpowerlite" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Сентябрь 2011 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+NXPowerLite<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://developer.apple.com/documentation/findersync">Finder Extension</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://en.wikipedia.org/wiki/Command-line_interface">CLI</a>, <a href="https://www.gnu.org/software/bash/">Shell Scripting (Bash/Zsh)</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+NXPowerLite - настольное приложение для Apple OS X, сжимающее офисные документы. Я реализовал функциональность контекстного меню в Finder, чтобы пользователи могли сжимать документы прямо из файлового менеджера. Я также обновил генератор кейгенов и внёс небольшие исправления для версии OS X (macOS). Работа требовала аккуратности, поскольку функции затрагивали как приложение, так и интеграцию с операционной системой. Эти изменения сделали процесс сжатия быстрее и удобнее для пользователей.<br />
+<br />
+<strong>Ссылки</strong><br />
+NXPowerLite Desktop: <a href="https://neuxpower.com/nxpowerlite-desktop">https://neuxpower.com/nxpowerlite-desktop</a><br />
+</div>
+</div>
+<h2 class="section-start">Значимые проекты</h2>
+
+<div class="project-item project-item-first">
+<h3>Ferral</h3>
+<div class="project-images">
+<img src="ferral.jpg" alt="ferral" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Декабрь 2025 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+ИП Илья Прохоров<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Programming_language_design">Language Design</a>, <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a>, <a href="https://en.wikipedia.org/wiki/Automated_reasoning">AI Reasoning</a>, <a href="https://en.wikipedia.org/wiki/Tokenization_(lexical_analysis)">Tokenization</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://en.wikipedia.org/wiki/Functional_programming">Functional Programming</a>, <a href="https://en.wikipedia.org/wiki/Clean_Code">Clean Code</a>, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Ferral - мультипарадигменный язык программирования, который я разработал для оптимизации шаблонов токенизации и логического вывода больших языковых моделей. Вместо приоритета традиционной человеческой эргономики язык построен вокруг того, как модели действительно рассуждают. Его синтаксис минимизирует ошибки генерации и повышает надёжность AI-нативных кодовых баз. Работа требовала баланса между вероятностным поведением моделей и принципами детерминированной разработки. Я спроектировал язык так, чтобы сгенерированные программы оставались предсказуемыми и легче проверялись. Ferral демонстрирует, как проектирование языка может повысить качество программного обеспечения, создаваемого ИИ.<br />
+<br />
+<strong>Ссылки</strong><br />
+GitHub: <a href="https://github.com/demensdeum/ferral">https://github.com/demensdeum/ferral</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>DoryChat</h3>
+<div class="project-images">
+<img src="dorychat.jpg" alt="dorychat" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Декабрь 2025 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+ИП Илья Прохоров<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://en.wikipedia.org/wiki/Optimal_asymmetric_encryption_padding">RSA-OAEP</a>, <a href="https://en.wikipedia.org/wiki/Galois/Counter_Mode">AES-GCM</a>, <a href="https://en.wikipedia.org/wiki/End-to-end_encryption">End-to-End Encryption</a>, <a href="https://en.wikipedia.org/wiki/Burn_after_reading">Zero Persistence</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Transport_Layer_Security">SSL</a>, <a href="https://en.wikipedia.org/wiki/Zero_trust_architecture">Zero Trust</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+DoryChat - защищённая платформа мгновенных сообщений, построенная на архитектурной модели нулевого хранения, гарантирующей эфемерность данных. Я реализовал гибридную схему шифрования с RSA-OAEP для обмена ключами и AES-GCM для содержимого сообщений. Такое сочетание обеспечивает истинную сквозную приватность каждой беседы. Система также включает автоматическую логику истечения через 60 секунд, которая безвозвратно удаляет переписку из центральной инфраструктуры после доставки. Вместе эти механизмы гарантируют, что сообщения не хранятся и не восстанавливаются после окончания их короткого срока жизни.<br />
+<br />
+<strong>Ссылки</strong><br />
+GitHub: <a href="https://github.com/demensdeum/DoryChat">https://github.com/demensdeum/DoryChat</a><br />
+DoryChat: <a href="https://mediumdemens.vps.webdock.cloud/dorychat-app">https://mediumdemens.vps.webdock.cloud/dorychat-app</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Noski</h3>
+<div class="project-images">
+<img src="noski.jpg" alt="noski" />
+</div>
+<div class="project-details">
+<strong>Проект выполнен</strong><br />
+<span class="date-text">Ноябрь 2025 г.</span><br />
+<br />
+<strong>Заказчик</strong><br />
+ИП Илья Прохоров<br />
+<br />
+<strong>Связанные технологии</strong><br />
+<a href="https://www.rust-lang.org/">Rust</a>, <a href="https://tokio.rs/">Tokio</a>, <a href="https://en.wikipedia.org/wiki/SOCKS">SOCKS5</a>, <a href="https://en.wikipedia.org/wiki/ChaCha20-Poly1305">ChaCha20-Poly1305</a>, <a href="https://en.wikipedia.org/wiki/Transmission_Control_Protocol">TCP</a>, <a href="https://en.wikipedia.org/wiki/User_Datagram_Protocol">UDP</a>, <a href="https://en.wikipedia.org/wiki/IP_address">IPv4/IPv6</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://www.wireguard.com/">WireGuard</a>, <a href="https://en.wikipedia.org/wiki/QUIC">QUIC</a>, <a href="https://www.php.net/">PHP</a><br />
+<br />
+<strong>Описание</strong><br />
+Noski - высокопроизводительный асинхронный прокси-сервер SOCKS5, который я построил на Rust со средой выполнения Tokio. Архитектура рассчитана на неблокирующий ввод-вывод и эффективно обрабатывает множество одновременных соединений. Я реализовал расширенные функции безопасности, включая шифрование ChaCha20-Poly1305 и собственный режим обхода DPI, маскирующий трафик от глубокой инспекции пакетов. Сервер представляет собой полнофункциональную реализацию RFC 1928. Он поддерживает как туннелирование TCP, так и ретрансляцию UDP с надёжной совместимостью IPv4/IPv6.<br />
+<br />
+<strong>Ссылки</strong><br />
+GitHub: <a href="https://github.com/demensdeum/Noski">https://github.com/demensdeum/Noski</a><br />
+</div>
+</div>
+<hr class="section-divider" />
+<h3>Рекомендации</h3>
+<div class="job-item">
+<strong>Иван Злотников</strong> - Старший Android разработчик в компании QIC Digital Hub<br />
+Я работал с Ильей в одном отделе. Я помню его как очень ответственного iOS-разработчика, который находил нестандартные решения для множества проблем, что позволяло нам ускорить разработку. Он также внедрял новые фреймворки и технологии, которые улучшали результаты его работы.
+<br />URL автора: <a href="https://www.linkedin.com/in/zlotiv/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/zlotiv/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Александр Скороткин</strong> - Старший iOS разработчик в компании Decathlon<br />
+Мы с Ильей с самого начала разрабатывали основное E-commerce приложение Decathlon для iOS. Профессионализм Ильи находится на очень высоком уровне, а его знания в области объектно-ориентированного программирования просто невероятны. Более того, он всегда стремится изучать новые технологии и применять их на практике. Каждая его идея была фундаментальной и решила множество проблем со всем необходимым функционалом. Его девиз "Даешь новые технологии" помог нам совместно создать комплексное и полностью функциональное приложение для электронной коммерции с полным набором необходимых функций. Илья - очень полезный командный игрок с большим опытом работы с iOS. Работать с ним было большой удачей. Я настоятельно рекомендую его как командного игрока.
+<br />URL автора: <a href="https://www.linkedin.com/in/aleksandr-skorotkin-b239a092/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/aleksandr-skorotkin-b239a092/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Вероника Беспечальная</strong> - Продакт менеджер в компании Decathlon<br />
+Профессионализм, без всяких сомнений, - это про Илью. У него отличная способность понимать сложные и нечетко описанные требования. У Ильи есть свое мнение и убедительные аргументы, чтобы его защищать. У него нестандартное мышление и стремление найти лучшее решение. Будьте уверены, он соблюдает способность выполнять задачи своевременно. Несмотря на его индивидуальные достоинства, он также замечательный командный игрок. Мне повезло работать с ним в одной команде, и я уверен в результате продукта, которым он занимается.
+<br />URL автора: <a href="https://www.linkedin.com/in/veronika-bespechalnaya/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/veronika-bespechalnaya/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Дмитрий Петлин</strong> - Тимлид в компании Decathlon<br />
+Я руководил Ильей как технический лид в течение двух лет на проекте мобильного приложения Decathlon Russia, и с уверенностью могу сказать, что он отличный старший специалист (Senior Specialist) в области iOS-разработки с навыками fullstack-разработчика. Работая в Decathlon Russia, Илья был лидом iOS-разработки, наставником для других iOS-разработчиков. Благодаря Илье мы смогли обеспечить плавную разработку нативных iOS-приложений Decathlon в соответствии с бизнес-требованиями и соблюдением дорожных карт. Кроме того, Илья - отличный товарищ по команде, так как он мог помочь в любых вопросах разработки, а не только в iOS. Его страсть к программированию с раннего возраста отразилась во множестве решенных проблем в ходе реализации проекта мобильного приложения. Его глубокие знания всевозможных архитектур и паттернов позволяли нам принимать быстрые и верные решения в сложных интеграциях с другими сервисами.
+<br />URL автора: <a href="https://www.linkedin.com/in/dmitry-petlin-600a97234/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/dmitry-petlin-600a97234/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Валерий Благодарный</strong> - Глава команды мобильных разработчиков Decathlon<br />
+Илья проявил себя как профессиональный разработчик, с легкостью решая сложные проблемы. Он привнес свой опыт в команду и поделился им. Он предлагал лучшие решения для текущих задач. Будучи мотивированным, он заряжал команду энергией и положительными эмоциями.
+<br />URL автора: <a href="https://www.linkedin.com/in/valery-blagodarny/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/valery-blagodarny/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Ксения Кристина Липин</strong> - Старший дизайнер в компании GetTransfer<br />
+Илья был надёжным и квалифицированным коллегой в нескольких проектах, над которыми мы вместе работали. Мы создали множество приложений, часто в условиях сжатых сроков, и он неизменно предоставлял отличные результаты вовремя. Илья работал быстро и уделял пристальное внимание каждой детали, гарантируя, что конечный продукт выглядит и функционирует в точности так, как было задумано - без компромиссов и сюрпризов.
+<br />URL автора: <a href="https://www.linkedin.com/in/lipinkris/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/lipinkris/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Светлана Чекунова</strong> - Старший QA в GetTransfer<br />
+Я работала с Ильей над проектом GetTransfer. Приложение требовало значительных усилий для повышения его стабильности - у него была унаследованная кодовая база, непредсказуемые сбои и почти полное отсутствие документации. В этом контексте Илья зарекомендовал себя как надежный и квалифицированный iOS-разработчик. Он методично подходил к техническим проблемам, помогал выявлять первопричины ошибок и внес свой вклад в повышение стабильности и ремонтопригодности приложения. Его опыт в iOS-разработке был очень ценным для команды. Илья также взял на себя обязанности лидера команды, поддерживая младших разработчиков и помогая им освоиться в проекте. Он предоставлял руководство, когда это было необходимо, и делился своими знаниями четко и доступно. В повседневном сотрудничестве Илья эффективно общался, был открыт для обсуждений и всегда готов помочь со сложными задачами. Он стал стабильным и конструктивным членом команды. Благодаря нашим совместным усилиям нам удалось привести приложение в рабочее состояние - оно стало стабильным, предсказуемым и начало приносить пользователям положительный опыт.
+<br />URL автора: <a href="https://www.linkedin.com/in/svetlana-c-97134321b/en/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/svetlana-c-97134321b/en/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+</div>
