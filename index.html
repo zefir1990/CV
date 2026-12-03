@@ -56,7 +56,7 @@
   }
 </style>
 <div class="cv-container">
-<h2>Илья Прохоров - Lead AI Full-Stack Developer</h2>
+<h2>Илья Прохоров - <span id="job-title">Lead AI Full-Stack Developer</span></h2>
 <table style="border-collapse: collapse; width: 100%; table-layout: fixed;">
 <tr>
 <td colspan="2" style="vertical-align: top; padding-bottom: 10px;">
@@ -1022,3 +1022,27 @@ GitHub: <a href="https://github.com/demensdeum/Noski">https://github.com/demensd
 <br />URL автора: <a href="https://www.linkedin.com/in/svetlana-c-97134321b/en/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/svetlana-c-97134321b/en/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
 </div>
 </div>
+<script>
+  (() => {
+    const DEFAULT_JOB_TITLE = "Lead AI Full-Stack Developer";
+    const JOB_TITLE_PARAMETER_NAME = "jt";
+    const JOB_TITLE_ELEMENT_ID = "job-title";
+
+    const applyJobTitleFromQuery = () => {
+      const requestedJobTitle = new URLSearchParams(window.location.search).get(JOB_TITLE_PARAMETER_NAME);
+      const jobTitle = requestedJobTitle ? requestedJobTitle.trim() : "";
+      if (!jobTitle) {
+        return;
+      }
+
+      const jobTitleElement = document.getElementById(JOB_TITLE_ELEMENT_ID);
+      if (jobTitleElement) {
+        jobTitleElement.textContent = jobTitle;
+      }
+
+      document.title = document.title.replace(DEFAULT_JOB_TITLE, jobTitle);
+    };
+
+    applyJobTitleFromQuery();
+  })();
+</script>
