@@ -40,11 +40,24 @@
   img { border-radius: 8px; border: 1px solid var(--border-color); }
   .project-images { display: flex; flex-wrap: wrap; gap: 8px; }
   .project-images img { width: 100%; height: auto; margin-bottom: 8px; }
+  .flag-controls-toggle { position: fixed; top: 16px; right: 16px; z-index: 11; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; color: var(--text-heading); background: var(--bg-container); border: 1px solid var(--border-color); border-radius: 10px; box-shadow: var(--shadow); cursor: pointer; }
+  .flag-controls-toggle:hover, .flag-controls-toggle[aria-expanded="true"] { border-color: var(--link-color); }
+  .flag-controls-toggle-icon, .flag-controls-toggle-icon::before, .flag-controls-toggle-icon::after { display: block; width: 20px; height: 2px; background: currentColor; border-radius: 1px; }
+  .flag-controls-toggle-icon { position: relative; }
+  .flag-controls-toggle-icon::before, .flag-controls-toggle-icon::after { content: ""; position: absolute; left: 0; }
+  .flag-controls-toggle-icon::before { top: -6px; }
+  .flag-controls-toggle-icon::after { top: 6px; }
+  .flag-controls { position: fixed; top: 72px; right: 16px; z-index: 10; display: flex; flex-direction: column; gap: 6px; padding: 12px 16px; background: var(--bg-container); border: 1px solid var(--border-color); border-radius: 10px; box-shadow: var(--shadow); font-size: 13px; }
+  .flag-controls[hidden] { display: none; }
+  .flag-controls-title { color: var(--text-heading); font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 2px; }
+  .flag-control { display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--text-main); }
+  .flag-control input { margin: 0; accent-color: var(--link-color); cursor: pointer; }
   @page { size: A4; margin: 10mm; }
   @media print {
     :root { --bg-body: #ffffff; --bg-container: #ffffff; --text-main: #475569; --text-heading: #1e293b; --text-muted: #64748b; --border-color: #e2e8f0; --link-color: #2563eb; --shadow: none; }
     body { background-color: #ffffff; padding: 0; }
     .cv-container { width: auto; border: none; border-radius: 0; box-shadow: none; padding: 0; }
+    .flag-controls, .flag-controls-toggle { display: none; }
     .project-item { break-before: page; break-inside: avoid; height: 277mm; margin-bottom: 0; display: flex; flex-direction: column; font-size: 13px; line-height: 1.5; }
     .project-item-first { height: 256mm; }
     .project-item h3 { margin-top: 0; margin-bottom: 8px; }
@@ -56,6 +69,15 @@
   }
 </style>
 <div class="cv-container">
+<button type="button" class="flag-controls-toggle" aria-label="Разделы" aria-controls="flag-controls" aria-expanded="false">
+<span class="flag-controls-toggle-icon" aria-hidden="true"></span>
+</button>
+<aside class="flag-controls" id="flag-controls" hidden aria-label="Настройки видимости разделов">
+<div class="flag-controls-title">Разделы</div>
+<label class="flag-control"><input type="checkbox" autocomplete="off" data-cv-flag-control="np" /> Проекты</label>
+<label class="flag-control"><input type="checkbox" autocomplete="off" data-cv-flag-control="nt" /> Технологии</label>
+<label class="flag-control"><input type="checkbox" autocomplete="off" data-cv-flag-control="nr" /> Рекомендации</label>
+</aside>
 <h2>Илья Прохоров - <span id="job-title">Lead AI Full-Stack Developer</span></h2>
 <table style="border-collapse: collapse; width: 100%; table-layout: fixed;">
 <tr>
@@ -1036,6 +1058,11 @@ GitHub: <a href="https://github.com/demensdeum/Noski">https://github.com/demensd
     const FLAGS_PARAMETER_NAME = "f";
     const FLAG_SEPARATOR = ",";
     const SECTION_FLAG_ATTRIBUTE_NAME = "data-cv-hide-flag";
+    const FLAG_CONTROL_ATTRIBUTE_NAME = "data-cv-flag-control";
+    const FLAG_CONTROLS_ELEMENT_ID = "flag-controls";
+    const FLAG_CONTROLS_TOGGLE_SELECTOR = ".flag-controls-toggle";
+    const SECTION_SELECTOR = `[${SECTION_FLAG_ATTRIBUTE_NAME}]`;
+    const FLAG_CONTROL_SELECTOR = `[${FLAG_CONTROL_ATTRIBUTE_NAME}]`;
 
     const readFlagsFromQuery = () => {
       const rawFlags = new URLSearchParams(window.location.search).get(FLAGS_PARAMETER_NAME);
@@ -1051,16 +1078,99 @@ GitHub: <a href="https://github.com/demensdeum/Noski">https://github.com/demensd
       return new Set(flags);
     };
 
-    const hideFlaggedSections = () => {
-      const activeFlags = readFlagsFromQuery();
-      if (activeFlags.size === 0) {
+    const applyFlagsToSections = (activeFlags) => {
+      document.querySelectorAll(SECTION_SELECTOR).forEach((sectionElement) => {
+        sectionElement.hidden = activeFlags.has(sectionElement.getAttribute(SECTION_FLAG_ATTRIBUTE_NAME));
+      });
+    };
+
+    const applyFlagsToControls = (activeFlags) => {
+      document.querySelectorAll(FLAG_CONTROL_SELECTOR).forEach((controlElement) => {
+        controlElement.checked = !activeFlags.has(controlElement.getAttribute(FLAG_CONTROL_ATTRIBUTE_NAME));
+      });
+    };
+
+    const collectFlagsFromControls = () => {
+      const activeFlags = new Set();
+      document.querySelectorAll(FLAG_CONTROL_SELECTOR).forEach((controlElement) => {
+        if (!controlElement.checked) {
+          activeFlags.add(controlElement.getAttribute(FLAG_CONTROL_ATTRIBUTE_NAME));
+        }
+      });
+
+      return activeFlags;
+    };
+
+    const writeFlagsToQuery = (activeFlags) => {
+      const url = new URL(window.location.href);
+      const serializedFlags = Array.from(activeFlags).join(FLAG_SEPARATOR);
+      if (serializedFlags.length > 0) {
+        url.searchParams.set(FLAGS_PARAMETER_NAME, serializedFlags);
+        url.search = url.search.replace(/%2C/g, FLAG_SEPARATOR);
+      } else {
+        url.searchParams.delete(FLAGS_PARAMETER_NAME);
+      }
+
+      window.history.replaceState(null, "", url);
+    };
+
+    const applyFlags = (activeFlags) => {
+      applyFlagsToSections(activeFlags);
+      applyFlagsToControls(activeFlags);
+    };
+
+    const syncFlagsFromControls = () => {
+      const activeFlags = collectFlagsFromControls();
+      applyFlags(activeFlags);
+      writeFlagsToQuery(activeFlags);
+    };
+
+    const applyFlagsFromQuery = () => {
+      applyFlags(readFlagsFromQuery());
+      writeFlagsToQuery(collectFlagsFromControls());
+    };
+
+    const bindFlagControls = () => {
+      document.querySelectorAll(FLAG_CONTROL_SELECTOR).forEach((controlElement) => {
+        controlElement.addEventListener("change", syncFlagsFromControls);
+      });
+    };
+
+    const bindFlagControlsPanel = () => {
+      const panelElement = document.getElementById(FLAG_CONTROLS_ELEMENT_ID);
+      const toggleElement = document.querySelector(FLAG_CONTROLS_TOGGLE_SELECTOR);
+      if (!panelElement || !toggleElement) {
         return;
       }
 
-      document.querySelectorAll(`[${SECTION_FLAG_ATTRIBUTE_NAME}]`).forEach((sectionElement) => {
-        if (activeFlags.has(sectionElement.getAttribute(SECTION_FLAG_ATTRIBUTE_NAME))) {
-          sectionElement.hidden = true;
+      const setPanelOpen = (isOpen) => {
+        panelElement.hidden = !isOpen;
+        toggleElement.setAttribute("aria-expanded", String(isOpen));
+      };
+
+      toggleElement.addEventListener("click", () => {
+        setPanelOpen(panelElement.hidden);
+      });
+
+      document.addEventListener("click", (event) => {
+        if (panelElement.hidden) {
+          return;
         }
+
+        if (panelElement.contains(event.target) || toggleElement.contains(event.target)) {
+          return;
+        }
+
+        setPanelOpen(false);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key !== "Escape" || panelElement.hidden) {
+          return;
+        }
+
+        setPanelOpen(false);
+        toggleElement.focus();
       });
     };
 
@@ -1080,6 +1190,8 @@ GitHub: <a href="https://github.com/demensdeum/Noski">https://github.com/demensd
     };
 
     applyJobTitleFromQuery();
-    hideFlaggedSections();
+    applyFlagsFromQuery();
+    bindFlagControls();
+    bindFlagControlsPanel();
   })();
 </script>
