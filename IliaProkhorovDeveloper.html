@@ -1,0 +1,1316 @@
+<meta charset="UTF-8">
+<title>Ilia Prokhorov - Lead AI Full-Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-body: #f8fafc;
+    --bg-container: #ffffff;
+    --text-main: #475569;
+    --text-heading: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --link-color: #2563eb;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-body: #0f172a;
+      --bg-container: #1e293b;
+      --text-main: #94a3b8;
+      --text-heading: #f1f5f9;
+      --text-muted: #64748b;
+      --border-color: #334155;
+      --link-color: #60a5fa;
+      --shadow: 0 10px 15px -3px rgb(0 0 0 / 0.4);
+    }
+  }
+  body { background-color: var(--bg-body); margin: 0; padding: 40px 0; color: var(--text-main); font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.6; transition: background-color 0.3s, color 0.3s; }
+  .cv-container { width: 660px; margin: 0 auto; background: var(--bg-container); padding: 40px 40px 40px 40px; border-radius: 12px; box-shadow: var(--shadow); border: 1px solid var(--border-color); transition: background-color 0.3s, border-color 0.3s; }
+  h2 { color: var(--text-heading); font-size: 24px; font-weight: 700; margin-top: 0; margin-bottom: 20px; border-bottom: 2px solid var(--border-color); padding-bottom: 10px; }
+  h3 { color: var(--text-heading); font-size: 18px; font-weight: 600; margin-top: 30px; margin-bottom: 12px; }
+  h4 { color: var(--text-heading); font-size: 15px; font-weight: 600; margin-top: 20px; margin-bottom: 10px; }
+  a { color: var(--link-color); text-decoration: none; font-weight: 500; overflow-wrap: break-word; word-break: break-all; }
+  a:hover { text-decoration: underline; }
+  b, strong { color: var(--text-heading); font-weight: 600; }
+  .contact-info { margin-bottom: 20px; }
+  .section-divider { border: 0; border-top: 1px solid var(--border-color); margin: 30px 0; }
+  .job-item, .project-item { margin-bottom: 24px; }
+  .video-materials a { display: block; }
+  .date-text { color: var(--text-muted); font-size: 13px; }
+  img { border-radius: 8px; border: 1px solid var(--border-color); }
+  .project-images { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .project-images img { width: auto; max-width: 100%; height: auto; margin-bottom: 8px; }
+  .flag-controls-toggle { position: fixed; top: 16px; right: 16px; z-index: 11; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; color: var(--text-heading); background: var(--bg-container); border: 1px solid var(--border-color); border-radius: 10px; box-shadow: var(--shadow); cursor: pointer; }
+  .flag-controls-toggle:hover, .flag-controls-toggle[aria-expanded="true"] { border-color: var(--link-color); }
+  .flag-controls-toggle-icon, .flag-controls-toggle-icon::before, .flag-controls-toggle-icon::after { display: block; width: 20px; height: 2px; background: currentColor; border-radius: 1px; }
+  .flag-controls-toggle-icon { position: relative; }
+  .flag-controls-toggle-icon::before, .flag-controls-toggle-icon::after { content: ""; position: absolute; left: 0; }
+  .flag-controls-toggle-icon::before { top: -6px; }
+  .flag-controls-toggle-icon::after { top: 6px; }
+  .flag-controls { position: fixed; top: 72px; right: 16px; z-index: 10; display: flex; flex-direction: column; gap: 6px; padding: 12px 16px; background: var(--bg-container); border: 1px solid var(--border-color); border-radius: 10px; box-shadow: var(--shadow); font-size: 13px; }
+  .flag-controls[hidden] { display: none; }
+  .flag-controls-title { color: var(--text-heading); font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 2px; }
+  .flag-control { display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--text-main); }
+  .flag-control input { margin: 0; accent-color: var(--link-color); cursor: pointer; }
+  @page { size: A4; margin: 10mm; }
+  @media print {
+    :root { --bg-body: #ffffff; --bg-container: #ffffff; --text-main: #475569; --text-heading: #1e293b; --text-muted: #64748b; --border-color: #e2e8f0; --link-color: #2563eb; --shadow: none; }
+    body { background-color: #ffffff; padding: 0; }
+    .cv-container { width: auto; border: none; border-radius: 0; box-shadow: none; padding: 0; }
+    .flag-controls, .flag-controls-toggle { display: none; }
+    .project-item { break-before: page; break-inside: avoid; height: 277mm; margin-bottom: 0; display: flex; flex-direction: column; font-size: 13px; line-height: 1.5; }
+    .project-item-first { height: 256mm; }
+    .project-item h3 { margin-top: 0; margin-bottom: 8px; }
+    .project-images { flex: 1 1 auto; min-height: 0; align-items: stretch; flex-wrap: nowrap; }
+    .project-images img { flex: 1 1 0; min-width: 0; height: 100% !important; width: 100%; max-width: 100%; object-fit: contain; object-position: center; border: none; margin: 0; }
+    .project-details { flex: 0 0 auto; }
+    .section-start { break-before: page; }
+    .cv-container > h2 + .project-item { break-before: auto; }
+  }
+</style>
+<div class="cv-container">
+<button type="button" class="flag-controls-toggle" aria-label="Sections" aria-controls="flag-controls" aria-expanded="false">
+<span class="flag-controls-toggle-icon" aria-hidden="true"></span>
+</button>
+<aside class="flag-controls" id="flag-controls" hidden aria-label="Sections">
+<div class="flag-controls-title">Sections</div>
+<label class="flag-control"><input type="checkbox" autocomplete="off" data-cv-flag-control="np" /> Projects</label>
+<label class="flag-control"><input type="checkbox" autocomplete="off" data-cv-flag-control="nt" /> Technologies</label>
+<label class="flag-control"><input type="checkbox" autocomplete="off" data-cv-flag-control="nr" /> Recommendations</label>
+</aside>
+<h2>Ilia Prokhorov - <span id="job-title">Lead AI Full-Stack Developer</span></h2>
+<table style="border-collapse: collapse; width: 100%; table-layout: fixed;">
+<tr>
+<td colspan="2" style="vertical-align: top; padding-bottom: 10px;">
+LinkedIn: <a href="https://linkedin.com/in/zefir1990">https://linkedin.com/in/zefir1990</a><br />
+GitHub: <a href="https://github.com/zefir1990">https://github.com/zefir1990</a><br />
+Docker Hub: <a href="https://hub.docker.com/u/demensdeum">https://hub.docker.com/u/demensdeum</a><br />
+StackOverflow: <a href="https://stackoverflow.com/users/1105441/zefir1990">https://stackoverflow.com/users/1105441/zefir1990</a><br />
+Telegram: <a href="https://t.me/zefir_1990">https://t.me/zefir_1990</a><br />
+WhatsApp: <a href="https://wa.me/995599006492">https://wa.me/995599006492</a><br />
+Email: <a href="ilia.prokhorov42@gmail.com">ilia.prokhorov42@gmail.com</a><br />
+Blog: <a href="https://zefir1990.space">https://zefir1990.space</a><br />
+Phone Number: <a href=" +995-599-00-64-92"> +995-599-00-64-92</a><br />
+Kwork: <a href=" https://kwork.com/user/zefir1990"> https://kwork.com/user/zefir1990</a><br />
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top; padding-bottom: 10px;">
+<h3>Languages</h3>
+Russian - Native<br />
+English - C2<br />
+</td>
+</tr>
+</table>
+<hr class="section-divider" />
+<table>
+<tr>
+<td colspan="2" style="padding-bottom: 10px;">
+<h3>Education</h3>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top; padding-bottom: 10px;">
+<b>Samara State Aerospace University</b><br />
+Design and production of electronic devices - Bachelor<br />
+September 2012 - September 2017<br />
+<br>
+</td>
+<td style="vertical-align: top; padding-left: 40px; padding-bottom: 10px;">
+<b>Princenton University (Coursera)</b><br />
+Algorithms and Data Structures - Professional education<br />
+June 2019 - September 2019<br />
+<br>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top; padding-bottom: 10px;">
+<b>Moscow Institute of Physics and Technology</b><br />
+Data Science (Python) - Professional education<br />
+March 2020 - September 2020<br />
+<br>
+</td>
+<td style="vertical-align: top; padding-left: 40px; padding-bottom: 10px;">
+<b>OTUS</b><br />
+Flutter Mobile Developer - Professional education<br />
+March 2022 - June 2022<br />
+<br>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top; padding-bottom: 10px;">
+<b>OTUS</b><br />
+iOS Professional - Professional education<br />
+January 2022 - March 2022<br />
+<br>
+</td>
+<td style="vertical-align: top; padding-left: 40px; padding-bottom: 10px;">
+<b>javascript.info</b><br />
+React Developer - Professional education<br />
+August 2021 - September 2021<br />
+<br>
+</td>
+</tr>
+</table>
+<hr class="section-divider" />
+<h3 class="section-start">About Me</h3>
+<div class="job-item">Software engineer focused on modern product development: AI-native features with LLMs, RAG, LangChain and LangGraph chatbots, and prompt engineering; full-stack web services in TypeScript, Node.js, Go, and Rust; cross-platform apps with Flutter and Dart, React and React Native; and native development for iOS, Android, macOS, Windows, and Linux. I design backend microservices and event-driven systems with CQRS, Event Sourcing, and Kafka, Redis, Docker, Kubernetes, CI/CD, and observability, and I build products end to end, from architecture and implementation to release and long-term support, quickly mastering new tools to meet business needs.
+
+Thanks to my parents, who were students at a technical university, I became familiar with programming in BASIC at the age of five on a Soviet ZX Spectrum clone. Began programming and developing personal projects during school years. Created and launched first website using HTML 4 and Perl in 2001 (at age 11). I then moved on to web development with HTML 4 + PHP + MySQL, and creating projects in Macromedia/Adobe Flash. In high school, I began programming in C/C++ and Java for mobile phones (J2ME). Starting as a PC repair technician, I simultaneously learned Java for Android development, releasing my first project on the Google Market (Google Play), before transitioning to a Software Engineer role at Mercury Development. There, I worked on development for Apple iOS, OS X (macOS), and cross-platform development for other platforms.
+
+I create projects from scratch, bring them to market, and support both internal and client solutions. I am the author of multiple VPN clients, including Shiva VPN, OKVPN, and HS1 VPN, as well as secure networking products such as the DoryChat zero-persistence messenger and the Noski SOCKS5 proxy in Rust. Beyond product work, my background includes system-level and hardware experience: macOS driver programming, cross-platform development for mobile and desktop systems, and several CPU architectures (x86, x86-64, ARM, PowerPC, Motorola 68000, Z80, MSP-430), including low-level and embedded programming. Clients include: Decathlon, Fitbit (Google), Doctis.</div>
+<hr class="section-divider" />
+<h3>Job Experience</h3>
+<div class="job-item">
+<b>Individual Entrepreneur Ilia Prokhorov</b><br>
+<strong>Work Period</strong><br />
+<span class="date-text">May 2023 - Present</span><br />
+CEO, CTO, Lead AI Fullstack Software Developer <br />
+I focused on strengthening user privacy for Shiva VPN by overhauling its encryption protocols and fixing critical stability issues across Windows, macOS, and Linux. I built VPN client applications for OKVPN and HS1VPN, engineering the cross-platform tunnel core in C/C++, Swift, and Kotlin, and delivering the HS1 full stack with Flutter, Kotlin, Java, a Go/Android TUN networking layer, and a Node.js/React backend on MongoDB and Docker with Digiseller billing and 3x-ui automation. I took a lead role in building the Virtual SIM app from the ground up with React Native and Kotlin, delivering it to the App Store and Google Play. I also led the Evolution Lab ecosystem, building the React web app and React Native mobile clients and adding an AI career chatbot on LangChain, LangGraph, and OpenAI that helps users find their ideal career path. I also built the Kotlin backend for an AI music generator used by the iOS and Kotlin mobile apps. Additionally, I integrated CoreML into a storage cleaner to automate file detection, modernized the Wordex reading app with Swift/SwiftUI, and built secure networking products such as the DoryChat zero-persistence messenger and the Noski SOCKS5 proxy in Rust. Across these projects I set up CI/CD, containerization, microservices, and observability with Docker, Kubernetes, Kafka, Redis, Prometheus, and Grafana.<br />
+</div>
+<div class="job-item">
+<b>Webinar Technology</b><br>
+<strong>Work Period</strong><br />
+<span class="date-text">February 2023 - May 2023</span><br />
+Senior Software Developer<br />
+I helped enhance the WEBINAR.RU app by identifying and fixing critical bugs within its hybrid Objective-C and Swift environment. Ensuring the app ran smoothly for thousands of users was my top priority. External factors led me to register as an individual entrepreneur, and that step allowed me to keep working abroad with international clients.<br />
+</div>
+<div class="job-item">
+<b>Decathlon</b><br>
+<strong>Work Period</strong><br />
+<span class="date-text">March 2020 - February 2023</span><br />
+Lead Developer<br />
+As a Lead/Senior Developer for the Decathlon Russia mobile app, I architected the client application and managed cross-functional coordination between international backend teams and QA. I performed full-stack development in Java and Spring, using Lombok, for the backend systems of the mobile app and the Decathlon Russia e-commerce website, which are used by millions of users daily. Following a key departure, I bridged the gap by maintaining the Java backend and leading the technical recruitment for a replacement specialist. My leadership across two major API transitions supported a platform generating an average of $80,000 in daily sales.<br />
+</div>
+<div class="job-item">
+<b>GetTransfer</b><br>
+<strong>Work Period</strong><br />
+<span class="date-text">November 2018 - March 2020</span><br />
+Lead Developer<br />
+At GetTransfer and Getrentacar, I led the development of iOS applications for car rental and booking services, overseeing a full migration from Objective-C to Swift. I managed the end-to-end delivery of both Driver and Client apps, which included building a mobile automated QA (AQA) department from scratch and mentoring junior developers.<br />
+</div>
+<div class="job-item">
+<b>Haulmont</b><br>
+<strong>Work Period</strong><br />
+<span class="date-text">July 2014 - October 2018</span><br />
+Senior Developer<br />
+Over the course of four years, I served as the lead architect for the Sherlock Taxi platform, where I transformed a legacy codebase into a high-scale white-label engine using a custom design system and the Abstract Factory pattern. My architectural work was the backbone for over a dozen international brands, including LeCab (France) and Airport Lynx (UK), allowing us to deploy fully branded apps in just days rather than weeks. Beyond the taxi industry, I’ve led the development of complex iOS applications for healthcare and corporate auditing, managing everything from initial design to App Store releases. I take pride in balancing rapid, high-pressure problem solving-like implementing "mega-hacks" to meet critical deadlines-with the long-term vision required to build sustainable, market-leading software.<br />
+</div>
+<div class="job-item">
+<b>Sobits</b><br>
+<strong>Work Period</strong><br />
+<span class="date-text">August 2013 - July 2014</span><br />
+Lead Developer<br />
+I developed a tailored iPad application for city officials to streamline document management, working with a complex stack that included Objective-C, CoreData, and a WCF backend. A highlight of this role was collaborating closely with the Kazan-based team at their IT center to sync our mobile frontend with IBM Informix and PostgreSQL databases. I also had to work on a project using C#, .NET, LINQ, and NHibernate ORM. After a year of successfully delivering the app, I transitioned to international projects to further specialize in advanced iOS development.<br />
+</div>
+<div class="job-item">
+<b>Mercury Development</b><br>
+<strong>Work Period</strong><br />
+<span class="date-text">July 2011 - August 2013</span><br />
+Software Engineer<br />
+I started as an iOS developer and also began developing cross-platform applications in C, C++, Objective-C, C#, JavaScript, and Flash. I specialized in stabilizing projects and modernizing legacy applications for macOS and iOS, often stepping in to rescue products during critical release windows. My work ranged from developing custom system drivers and silent update mechanisms to ensuring seamless migrations across major OS transitions. By delivering reliable, cross-platform solutions for clients like MiMedia and SANmp, I helped bridge the gap between complex backend infrastructure and a smooth user experience.<br />
+</div>
+<div class="job-item">
+<b>Vector-Test</b><br>
+<strong>Work Period</strong><br />
+<span class="date-text">September 2007 - July 2011</span><br />
+PC Repair Technician<br />
+Dedicated to maintaining robust network environments and resolving critical hardware issues through methodical troubleshooting and component-level repair. I successfully migrated legacy systems to modern network architectures while serving as the primary point of contact for all technical hardware and connectivity challenges<br />
+</div>
+<hr class="section-divider" />
+<h3>Awards</h3>
+<div class="job-item">
+<strong>Sherlock Taxi - European IT & Software Excellence Awards 2016</strong><br />
+<span class="date-text">April 2016</span><br />
+<a href="https://www.sherlocktaxi.com/blog/the-european-it-software-excellence-awards-2016/">https://www.sherlocktaxi.com/blog/the-european-it-software-excellence-awards-2016/</a>
+</div>
+<div class="job-item">
+<strong>StackOverflow - Gold Badge</strong><br />
+<span class="date-text">April 2014</span><br />
+<a href="https://stackoverflow.com/users/1105441/zefir1990">https://stackoverflow.com/users/1105441/zefir1990</a>
+</div>
+<h4>Video materials</h4>
+<div class="video-materials">
+<a href="https://youtu.be/aE0-d-c9QfA?si=U3Uf2WGRp1ZQEInm&t=3880">Coding master-class with AI (YouTube)</a>
+<a href="https://rutube.ru/video/e33311513a84f6bafa794cd3e0724682/?r=wd&t=3880">Coding master-class with AI (Rutube)</a>
+</div>
+<section data-cv-hide-flag="nt">
+<hr class="section-divider" />
+<h3>Technology Stack</h3>
+<strong>.:</strong> <a href="https://dotnet.microsoft.com/">.NET</a> (dotnet, C#) - 20 years<br />
+<strong>3:</strong> <a href="https://github.com/MHSanaei/3x-ui">3x-ui</a> (X-UI) - 5 years<br />
+<strong>7:</strong> <a href="https://www.7-zip.org/">7zip</a> (7-Zip) - 18 years<br />
+<strong>9:</strong> <a href="https://en.wikipedia.org/w/index.php?search=99s">99s</a> - 10 years<br />
+<strong>A:</strong> <a href="https://www.ableton.com/">Ableton</a> (Ableton Live) - 18 years, <a href="https://en.wikipedia.org/wiki/Abstract_factory_pattern">Abstract Factory</a> (Abstract Factory Pattern) - 18 years, <a href="https://github.com/ace-step/ACE-Step">ACE-Step-1.5</a> (ACE-Step) - frontier tech, <a href="https://en.wikipedia.org/wiki/ACID">ACID</a> (ACID Pro) - 21 years, <a href="https://en.wikipedia.org/wiki/ActionScript">ActionScript</a> (AS3) - 22 years, <a href="https://en.wikipedia.org/wiki/ActiveX">ActiveX</a> - 25 years, <a href="https://actix.rs/">Actix Web</a> (Actix) - 4 years, <a href="https://en.wikipedia.org/wiki/Adobe_Flash">Adobe Flash</a> (Macromedia Flash, Flash) - 23 years, <a href="https://www.adobe.com/products/photoshop.html">Adobe Photoshop</a> (Photoshop) - 18 years, <a href="https://en.wikipedia.org/wiki/Galois/Counter_Mode">AES-GCM</a> (Galois/Counter Mode) - 19 years, <a href="https://github.com/AFNetworking/AFNetworking">AFNetworking</a> - 11 years, <a href="https://github.com/search?q=agentic+project+management&type=repositories">Agentic Project Management (APM)</a> - 3 years, <a href="https://en.wikipedia.org/wiki/Scrum_(software_development)">Agile / Scrum</a> - 14 years, <a href="https://en.wikipedia.org/wiki/Artificial_intelligence">AI</a> (Artificial Intelligence) - 4 years, <a href="https://en.wikipedia.org/wiki/Intelligent_agent">AI Agents</a> (Agentic AI) - 2 years, <a href="https://en.wikipedia.org/wiki/Automated_reasoning">AI Reasoning</a> (Automated Reasoning) - 5 years, <a href="https://github.com/lyogavin/airllm">AirLLM</a> - 2 years, <a href="https://github.com/lyogavin/airllm">airllm-openai-server</a> - frontier tech, <a href="https://en.wikipedia.org/wiki/Ajax_(programming)">Ajax</a> - 21 years, <a href="https://alacritty.org/">Alacritty</a> - 9 years, <a href="https://github.com/Alamofire/Alamofire">Alamofire</a> - 11 years, <a href="https://en.wikipedia.org/wiki/ALT_Linux">ALT Linux</a> (ALT) - 5 years, <a href="https://aws.amazon.com/sqs/">Amazon SQS</a> (SQS, AWS SQS) - 6 years, <a href="https://en.wikipedia.org/wiki/Android_(operating_system)">Android</a> - 18 years, <a href="https://developer.android.com/ndk">Android NDK</a> - 13 years, <a href="https://developer.android.com/studio">Android Studio</a> - 11 years, <a href="https://angular.dev/">Angular</a> - 7 years, <a href="https://www.ansible.com/">Ansible</a> - 4 years, <a href="https://docs.anthropic.com/">Anthropic API</a> (Claude API) - 3 years, <a href="https://httpd.apache.org/">Apache</a> (Apache HTTP Server) - 25 years, <a href="https://airflow.apache.org/">Apache Airflow</a> (Airflow) - 6 years, <a href="https://flink.apache.org/">Apache Flink</a> (Flink) - 6 years, <a href="https://iceberg.apache.org/">Apache Iceberg</a> (Iceberg) - 3 years, <a href="https://spark.apache.org/">Apache Spark</a> (Spark) - 8 years, <a href="https://en.wikipedia.org/wiki/Apple_File_System">APFS</a> (Apple File System) - 9 years, <a href="https://en.wikipedia.org/wiki/API">API</a> (Application Programming Interface) - 21 years, <a href="https://www.apollographql.com/">Apollo</a> (Apollo GraphQL) - 7 years, <a href="https://www.apollographql.com/docs/react/">Apollo Client</a> (Apollo GraphQL Client) - 4 years, <a href="https://apphud.com/">Apphud</a> - 3 years, <a href="https://support.apple.com/apple-configurator">Apple Configurator 2</a> (Apple Configurator) - 11 years, <a href="https://developer.apple.com/maps/">Apple Maps</a> - 12 years, <a href="https://developer.apple.com/apple-pay/">Apple Pay Payment (SKStore)</a> (StoreKit) - 10 years, <a href="https://developer.apple.com/apple-pay/">Apple Pay QR Codes</a> (Apple Pay QR) - 3 years, <a href="https://developer.apple.com/documentation/security/keychain_services">Apple Secure Storage / Keychain</a> - 12 years, <a href="https://developer.apple.com/sign-in-with-apple/">Apple SignIn</a> (Sign in with Apple) - 11 years, <a href="https://en.wikipedia.org/wiki/AppleScript">AppleScript</a> - 21 years, <a href="https://www.appsflyer.com/">Appsflyer</a> - 2 years, <a href="https://en.wikipedia.org/wiki/APT_(software)">APT</a> (Advanced Package Tool) - 20 years, <a href="https://archlinux.org/">Arch Linux</a> (Arch) - 24 years, <a href="https://en.wikipedia.org/wiki/Software_architecture">Architecture Design</a> (Software Architecture) - 20 years, <a href="https://argo-cd.readthedocs.io/">Argo CD</a> (ArgoCD) - 3 years, <a href="https://developer.apple.com/augmented-reality/">ARKit</a> - 3 years, <a href="https://asahilinux.org/">Asahi Linux</a> (Asahi) - 5 years, <a href="https://dotnet.microsoft.com/apps/aspnet">ASP.NET</a> - 13 years, <a href="https://en.wikipedia.org/wiki/Assembly_language">Assembly (x86/ARM/Z80/68k)</a> - 19 years, <a href="https://astro.build/">Astro</a> (Astro.build) - 2 years, <a href="https://en.wikipedia.org/wiki/Atom_(text_editor)">Atom</a> (Atom Editor) - 8 years, <a href="https://www.audacityteam.org/">Audacity</a> - 18 years, <a href="https://aur.archlinux.org/">AUR</a> (Arch User Repository) - 21 years, <a href="https://en.wikipedia.org/wiki/Automatic_software_update">Auto-update</a> (Automatic Update) - 23 years, <a href="https://microsoft.github.io/autogen/">AutoGen</a> (Microsoft AutoGen) - 2 years, <a href="https://www.autoitscript.com/">AutoIt</a> - 18 years, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a> (Auto Layout) - 12 years, <a href="https://en.wikipedia.org/wiki/Test_automation">Automated Testing</a> (Test Automation) - 19 years, <a href="https://avaloniaui.net/">Avalonia</a> - 4 years, <a href="https://developer.apple.com/av-foundation/">AVFoundation</a> (AV Kit, AVKit) - 14 years, <a href="https://aws.amazon.com/">AWS</a> (Amazon Web Services) - 6 years, <a href="https://aws.amazon.com/cdk/">AWS CDK</a> (Cloud Development Kit) - 4 years, <a href="https://aws.amazon.com/lambda/">AWS Lambda</a> (Lambda) - 6 years, <a href="https://aws.amazon.com/s3/">AWS S3</a> (S3, Amazon S3) - 6 years, <a href="https://github.com/tokio-rs/axum">Axum</a> - 3 years, <a href="https://azure.microsoft.com/en-us/products/data-factory">Azura Data Factory</a> (Azure Data Factory) - 4 years, <a href="https://azure.microsoft.com/">Azure</a> (Microsoft Azure) - 6 years<br />
+<strong>B:</strong> <a href="https://backstage.io/">Backstage</a> (Spotify Backstage) - 3 years, <a href="https://en.wikipedia.org/wiki/BASIC">BASIC</a> - 29 years, <a href="https://bazel.build/">Bazel</a> - 15 years, <a href="https://en.wikipedia.org/wiki/Behavior-driven_development">BDD</a> (Behavior-Driven Development) - 11 years, <a href="https://www.crummy.com/software/BeautifulSoup/">BeautifulSoup</a> (Beautiful Soup) - 3 years, <a href="https://en.wikipedia.org/wiki/Biometrics">Biometric Authentication</a> (Biometrics) - 10 years, <a href="https://bitcoin.org/">Bitcoin</a> - 14 years, <a href="https://www.blender.org/">Blender</a> - 18 years, <a href="https://www.boost.org/">Boost</a> - 21 years, <a href="https://boostorg.github.io/asio/">Boost.Asio</a> - 17 years, <a href="https://getbootstrap.com/">Bootstrap</a> - 14 years, <a href="https://www.bugzilla.org/">Bugzilla</a> - 15 years, <a href="https://docs.bullmq.io/">BullMQ</a> (Bull) - 4 years, <a href="https://bun.sh/">Bun</a> - 4 years, <a href="https://github.com/mathialo/bython">Bython</a> - 6 years<br />
+<strong>C:</strong> <a href="https://en.wikipedia.org/wiki/C%2B%2B">C/C++</a> (STL) - 21 years, <a href="https://learn.microsoft.com/dotnet/csharp/">C#</a> (CSharp) - 16 years, <a href="https://www.cakewalk.com/">Cakewalk Pro Audio</a> (Cakewalk) - 23 years, <a href="https://camunda.com/">Camunda 7</a> (Camunda) - 4 years, <a href="https://cassandra.apache.org/">Cassandra</a> (Apache Cassandra) - 4 years, <a href="https://github.com/tpoechtrager/cctools-port">cctools-port</a> - 11 years, <a href="https://www.cerebras.ai/">Cerebras</a> - 2 years, <a href="https://en.wikipedia.org/wiki/ChaCha20-Poly1305">ChaCha20-Poly1305</a> (ChaCha20) - 13 years, <a href="https://www.chaijs.com/">Chai</a> - 8 years, <a href="https://github.com/ChaiScript/ChaiScript">ChaiScript</a> - 10 years, <a href="https://chatgpt.com/">ChatGPT</a> - 4 years, <a href="https://www.chisel-lang.org/">Chisel</a> - 14 years, <a href="https://chocolatey.org/">Chocolatey</a> (Choco) - 15 years, <a href="https://www.trychroma.com/">ChromaDB</a> (Chroma) - 2 years, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a> (Continuous Integration/Continuous Delivery) - 15 years, <a href="https://cilium.io/">Cilium</a> - 3 years, <a href="https://www.citusdata.com/">Citus</a> (Citus Data) - 2 years, <a href="https://clang.llvm.org/">Clang</a> (LLVM Clang) - 18 years, <a href="https://claude.ai/">Claude</a> (Anthropic Claude) - 3 years, <a href="https://www.anthropic.com/claude-code">Claude Code</a> (Anthropic Claude Code) - frontier tech, <a href="https://github.com/musistudio/claude-code-router">claude-code-router</a> - frontier tech, <a href="https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html">Clean Architecture</a> (Uncle Bob Clean Architecture) - 14 years, <a href="https://en.wikipedia.org/wiki/Clean_Code">Clean Code</a> - 14 years, <a href="https://en.wikipedia.org/wiki/Command-line_interface">CLI</a> (Command Line Interface) - 25 years, <a href="https://clickhouse.com/">Clickhouse</a> - 4 years, <a href="https://clickup.com/">ClickUp</a> - 7 years, <a href="https://cloud.ru/">Cloud.ru Foundation Models</a> - 2 years, <a href="https://workers.cloudflare.com/">Cloudflare Workers</a> (Workers) - 3 years, <a href="https://cmake.org/">Cmake</a> - 18 years, <a href="https://cocoapods.org/">CocoaPods</a> (Pods) - 12 years, <a href="https://developer.apple.com/documentation/combine">Combine (Apple)</a> (Combine) - 7 years, <a href="https://www.comfy.org/">ComfyUI</a> - 3 years, <a href="https://en.wikipedia.org/wiki/Computer_science">Computer Science: Algorithms, Theory, and Machines</a> (CS) - 6 years, <a href="https://conan.io/">Conan</a> - 10 years, <a href="https://www.atlassian.com/software/confluence">Confluence</a> - 8 years, <a href="https://developer.hashicorp.com/consul">Consul</a> (HashiCorp Consul) - 5 years, <a href="https://react.dev/learn/passing-data-deeply-with-context">Context API</a> (React Context API) - 7 years, <a href="https://github.com/upstash/context7">Context7</a> - frontier tech, <a href="https://www.continue.dev/">Continue</a> (Continue.dev) - 3 years, <a href="https://en.wikipedia.org/w/index.php?search=Cordis">Cordis</a> - frontier tech, <a href="https://developer.apple.com/documentation/quartzcore">Core Animation</a> - 19 years, <a href="https://developer.apple.com/documentation/coreaudio">Core Audio</a> - 21 years, <a href="https://developer.apple.com/documentation/coregraphics">Core Graphics</a> - 21 years, <a href="https://developer.apple.com/documentation/coredata">CoreData</a> (Core Data) - 15 years, <a href="https://developer.apple.com/machine-learning/core-ml/">CoreML</a> (Core ML) - 6 years, <a href="https://nodejs.org/api/corepack.html">Corepack</a> - 5 years, <a href="https://firebase.google.com/docs/crashlytics">Crashlytics</a> (Firebase Crashlytics) - 8 years, <a href="https://developer.apple.com/machine-learning/create-ml/">Create ML</a> - 8 years, <a href="https://www.crewai.com/">CrewAI</a> (Crew AI) - 2 years, <a href="https://github.com/jhuckaby/Cronicle">Cronicle</a> - 3 years, <a href="https://en.wikipedia.org/wiki/Cryptocurrency">Crypto Payment</a> - 2 years, <a href="https://en.wikipedia.org/wiki/CSS">CSS</a> - 25 years, <a href="https://en.wikipedia.org/wiki/CSS">CSS3</a> - 5 years, <a href="https://developer.nvidia.com/cuda-toolkit">CUDA</a> (Compute Unified Device Architecture) - 10 years, <a href="https://cursor.com/">Cursor</a> (Cursor IDE) - 3 years, <a href="https://www.cypress.io/">Cypress</a> - 5 years, <a href="https://cython.org/">Cython</a> - 10 years<br />
+<strong>D:</strong> <a href="https://dagster.io/">Dagster</a> - 2 years, <a href="https://www.darlinghq.org/">Darling</a> - 4 years, <a href="https://dart.dev/">Dart</a> - 6 years, <a href="https://en.wikipedia.org/wiki/Data_lake">Data Lake</a> - 5 years, <a href="https://www.datadoghq.com/">Datadog</a> - 4 years, <a href="https://www.getdbt.com/">dbt</a> (data build tool) - 3 years, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a> (Domain-Driven Design) - 10 years, <a href="https://debezium.io/">Debezium</a> - 3 years, <a href="https://en.wikipedia.org/wiki/Debugging">Debugging</a> - 21 years, <a href="https://www.deepseek.com/">DeepSeek</a> (DeepSeek AI) - 2 years, <a href="https://www.deepseek.com/">DeepSeek Harness</a> - frontier tech, <a href="https://en.wikipedia.org/wiki/DeepSeek">DeepSeek-V3</a> - 2 years, <a href="https://en.wikipedia.org/wiki/Decentralized_finance">DeFi</a> (Decentralized Finance) - 7 years, <a href="https://www.embarcadero.com/products/delphi">Delphi</a> - 20 years, <a href="https://deno.com/">Deno</a> (Deno Runtime) - 4 years, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a> (UI Design System) - 12 years, <a href="https://en.wikipedia.org/wiki/DevOps">DevOps</a> - 15 years, <a href="https://dnf.readthedocs.io/">dnf</a> - 14 years, <a href="https://www.docker.com/">Docker</a> (Docker Engine) - 10 years, <a href="https://docs.docker.com/compose/">Docker Compose</a> - 12 years, <a href="https://www.docker.com/products/docker-desktop/">Docker Desktop</a> - 10 years, <a href="https://docs.docker.com/engine/swarm/">Docker Swarm</a> (Swarm) - 6 years, <a href="https://orm.drizzle.team/">Drizzle ORM</a> (Drizzle) - 2 years, <a href="https://en.wikipedia.org/wiki/Don%27t_repeat_yourself">DRY</a> (Don't Repeat Yourself) - 14 years, <a href="https://github.com/search?q=ds-cc-proxy&type=repositories">ds-cc-proxy</a> - frontier tech, <a href="https://dspy.ai/">DSPy</a> - 2 years, <a href="https://en.wikipedia.org/wiki/DTrace">dtrace</a> - 18 years, <a href="https://duckdb.org/">DuckDB</a> - 2 years, <a href="https://aws.amazon.com/dynamodb/">DynamoDB</a> (Amazon DynamoDB) - 5 years<br />
+<strong>E:</strong> <a href="https://docs.expo.dev/build/introduction/">EAS Build</a> (Expo EAS Build) - 10 years, <a href="https://www.eclipse.org/">Eclipse</a> (Eclipse IDE) - 19 years, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a> - 6 years, <a href="https://elixir-lang.org/">Elixir</a> - 10 years, <a href="https://www.elastic.co/elastic-stack">ELK</a> (Elastic Stack) - 7 years, <a href="https://elm-lang.org/">Elm</a> - 8 years, <a href="https://en.wikipedia.org/wiki/End-to-end_encryption">End-to-End Encryption</a> (E2EE) - 20 years, <a href="https://learn.microsoft.com/ef/">Entity Framework</a> - 18 years, <a href="https://www.erlang.org/">Erlang</a> - 16 years, <a href="https://eslint.org/">eslint</a> - 4 years, <a href="https://docs.ethers.org/">ethers.js</a> (ethers) - 4 years, <a href="https://martinfowler.com/eaaDev/EventSourcing.html">Event-driven (CQRS / Event Sourcing)</a> (CQRS, Event Sourcing, Event-driven architecture) - 4 years, <a href="https://expo.dev/">Expo (Expo SDK)</a> - 3 years, <a href="https://docs.expo.dev/push-notifications/overview/">Expo Notifications</a> (Expo Push Notifications) - 4 years, <a href="https://docs.expo.dev/versions/latest/sdk/securestore/">Expo Secure Store</a> - 4 years, <a href="https://expressjs.com/">Express</a> (Express.js) - 8 years, <a href="https://en.wikipedia.org/wiki/Ext4">ext4</a> (Fourth Extended Filesystem) - 18 years<br />
+<strong>F:</strong> <a href="https://github.com/search?q=fairydust&type=repositories">fairydust</a> - frontier tech, <a href="https://fastapi.tiangolo.com/">FastAPI</a> - 8 years, <a href="https://fastify.dev/">Fastify</a> - 4 years, <a href="https://fastlane.tools/">Fastlane</a> - 9 years, <a href="https://fedoraproject.org/">Fedora</a> - 23 years, <a href="https://asahilinux.org/fedora/">Fedora Asahi Remix</a> (Asahi Remix) - 3 years, <a href="https://github.com/zefir1990/ferral">ferral</a> - 2 years, <a href="https://ffmpeg.org/">FFmpeg</a> - 20 years, <a href="https://www.figma.com/">Figma</a> - 10 years, <a href="https://support.apple.com/guide/mac-help/mh11785/mac">FileVault</a> (FileVault 2) - 23 years, <a href="https://developer.apple.com/documentation/findersync">Finder Extension</a> (Finder Sync Extension) - 12 years, <a href="https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)">Fine-tuning</a> - 3 years, <a href="https://firebase.google.com/">Firebase (Auth / Firestore / Crashlytics / Analytics / Crashlytics / Messaging / Remote Config)</a> - 10 years, <a href="https://flask.palletsprojects.com/">Flask</a> - 5 years, <a href="https://flutter.dev/">Flutter</a> - 6 years, <a href="https://github.com/black-forest-labs/flux">FLUX</a> (FLUX.1) - 2 years, <a href="https://fluxcd.io/">Flux CD</a> (Flux) - 3 years, <a href="https://github.com/lllyasviel/Fooocus">Fooocus (Stable Diffusion XL)</a> (Fooocus) - 3 years, <a href="https://www.freebsd.org/">FreeBDS</a> (FreeBSD) - 21 years, <a href="https://github.com/search?q=FreeLLMAPI&type=repositories">FreeLLMAPI</a> - 1 year, <a href="https://feature-sliced.design/">FSD</a> (Feature-Sliced Design) - 9 years, <a href="https://en.wikipedia.org/wiki/File_Transfer_Protocol">FTP</a> (File Transfer Protocol) - 18 years, <a href="https://en.wikipedia.org/wiki/Functional_programming">Functional Programming</a> (FP) - 14 years<br />
+<strong>G:</strong> <a href="https://gamemaker.io/">Game Maker</a> (GameMaker) - 23 years, <a href="https://gcc.gnu.org/">GCC</a> (GNU Compiler Collection) - 18 years, <a href="https://cloud.google.com/">GCP</a> (Google Cloud Platform) - 16 years, <a href="https://sourceware.org/gdb/">GDB</a> (GNU Debugger) - 18 years, <a href="https://en.wikipedia.org/wiki/General_Data_Protection_Regulation">GDPR</a> (General Data Protection Regulation) - 12 years, <a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/">GDScript</a> - 8 years, <a href="https://ai.google.dev/gemma">Gemma 3</a> (Gemma) - frontier tech, <a href="https://www.geofabrik.de/">Geofabrik</a> - 3 years, <a href="https://en.wikipedia.org/wiki/GeoJSON">geojsonl</a> (GeoJSON Lines) - 3 years, <a href="https://ghidra-sre.org/">Ghidra</a> - 11 years, <a href="https://ghostty.org/">Ghostty</a> - 2 years, <a href="https://giga.chat/">GigaChat</a> - 3 years, <a href="https://github.com/ai-forever/gigachat-ai-sdk-provider">gigachat-ai-sdk-provider</a> - frontier tech, <a href="https://github.com/ai-forever/gigachat-js">gigachat-js</a> - frontier tech, <a href="https://www.gimp.org/">GIMP</a> (GNU Image Manipulation Program) - 19 years, <a href="https://github.com/zefir1990/Gingerita">Gingerita</a> - 2 years, <a href="https://git-scm.com/">git</a> - 15 years, <a href="https://git-scm.com/">Git/GitHub/GitLab</a> - 18 years, <a href="https://github.com/features/actions">GitHub Actions</a> - 7 years, <a href="https://docs.gitlab.com/ee/ci/">GitLab CI</a> (GitLab CI/CD) - 7 years, <a href="https://en.wikipedia.org/wiki/GlTF">GLB</a> (glTF Binary) - 18 years, <a href="https://github.com/THUDM/ChatGLM">GLM</a> - 2 years, <a href="https://en.wikipedia.org/wiki/OpenGL_Shading_Language">GLSL / HLSL (Shaders)</a> - 15 years, <a href="https://www.gnome.org/">GNOME</a> (GNU Network Object Model Environment) - 19 years, <a href="https://go.dev/">Go (Golang)</a> - 7 years, <a href="https://godotengine.org/">Godot</a> (Godot Engine) - 11 years, <a href="https://aistudio.google.com/">Google AI Studio</a> (AI Studio) - 3 years, <a href="https://analytics.google.com/">Google Analytics</a> (GA) - 2 years, <a href="https://docs.google.com/">Google Docs</a> - 18 years, <a href="https://ai.google.dev/">Google Gemini API</a> (Gemini API) - 3 years, <a href="https://developers.google.com/maps">Google Maps</a> - 12 years, <a href="https://developers.google.com/pay/api">Google Pay Payment</a> (Google Pay, GPay) - 2 years, <a href="https://developers.google.com/identity">Google SignIn</a> (Google Sign-In) - 11 years, <a href="https://openai.com/gpt-4">GPT-4</a> - 3 years, <a href="https://github.com/ai-forever/gpt2giga">gpt2giga</a> - frontier tech, <a href="https://gradle.org/">Gradle</a> - 11 years, <a href="https://grafana.com/">Grafana</a> - 5 years, <a href="https://graphql.org/">GraphQL</a> - 8 years, <a href="https://graylog.org/">Graylog</a> - 10 years, <a href="https://en.wikipedia.org/wiki/Grep">grep</a> (Global Regular Expression Print) - 18 years, <a href="https://groovy-lang.org/">Groovy</a> (Apache Groovy) - 16 years, <a href="https://groq.com/">Groq</a> - 2 years, <a href="https://grpc.io/">gRPC</a> - 12 years, <a href="https://www.gnu.org/software/grub/">GRUB</a> (GRand Unified Bootloader) - 24 years, <a href="https://en.wikipedia.org/wiki/GlTF">GTLF</a> (glTF) - 18 years, <a href="https://www.virtualbox.org/manual/ch04.html">Guest Additions</a> (VirtualBox Guest Additions) - 19 years<br />
+<strong>H:</strong> <a href="https://en.wikipedia.org/wiki/Hackintosh">Hackintosh</a> - 17 years, <a href="https://www.haiku-os.org/">Haiku OS</a> (Haiku) - 17 years, <a href="https://happ.info/">Happ</a> (Happ Proxy Utility) - 3 years, <a href="https://www.haproxy.org/">Haproxy</a> - 5 years, <a href="https://goharbor.io/">Harbor</a> - 5 years, <a href="https://hardhat.org/">hardhat</a> - 4 years, <a href="https://developer.hashicorp.com/vault">Hashicorp Vault</a> (Vault) - 5 years, <a href="https://hasura.io/">Hasura SDK</a> (Hasura) - 4 years, <a href="https://helm.sh/">Helm</a> (Helm Charts) - 6 years, <a href="https://hibernate.org/">Hibernate</a> - 20 years, <a href="https://en.wikipedia.org/wiki/TempleOS">HolyC</a> - 5 years, <a href="https://brew.sh/">Homebrew</a> (Brew) - 17 years, <a href="https://hono.dev/">Hono</a> - 2 years, <a href="https://react.dev/reference/react">Hooks</a> (React Hooks) - 8 years, <a href="https://en.wikipedia.org/wiki/HTML">HTML4</a> - 25 years, <a href="https://en.wikipedia.org/wiki/HTML5">HTML5</a> - 18 years, <a href="https://htmx.org/">HTMX</a> - 2 years, <a href="https://en.wikipedia.org/wiki/HTTP/2">HTTP/2</a> - 8 years, <a href="https://huggingface.co/docs/transformers">Hugging Face Transformers</a> (Transformers, Hugging Face) - 4 years, <a href="https://v2.hysteria.network/">Hysteria2</a> (Hysteria) - 3 years<br />
+<strong>I:</strong> <a href="https://en.wikipedia.org/wiki/Infrastructure_as_code">IaC</a> (Infrastructure as Code) - 11 years, <a href="https://www.ibm.com/products/informix">IBM Informix</a> (Informix) - 13 years, <a href="https://en.wikipedia.org/wiki/ICQ">ICQ</a> - 24 years, <a href="https://hex-rays.com/ida-pro/">IDA Pro</a> (IDA) - 21 years, <a href="https://en.wikipedia.org/wiki/Internet_Key_Exchange">IKEv2</a> - 16 years, <a href="https://imagemagick.org/">ImageMagick</a> - 20 years, <a href="https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol">IMAP</a> (Internet Message Access Protocol) - 18 years, <a href="https://incy.app/">Incy</a> (INCY) - 2 years, <a href="https://en.wikipedia.org/wiki/Installation_(computer_programs)">Installer</a> (Setup Program) - 25 years, <a href="https://www.jetbrains.com/idea/">IntelliJ IDEA</a> (IntelliJ) - 8 years, <a href="https://www.apple.com/ios/">iOS</a> (iPhone OS) - 19 years, <a href="https://www.apple.com/ipados/">iPadOS</a> (iPad OS) - 7 years, <a href="https://en.wikipedia.org/wiki/IP_address">IPv4/IPv6</a> (IPv4, IPv6) - 24 years, <a href="https://istio.io/">Istio</a> (Istio Service Mesh) - 5 years<br />
+<strong>J:</strong> <a href="https://www.java.com/">Java</a> - 20 years, <a href="https://dev.java/">Java Core</a> (Core Java) - 19 years, <a href="https://developer.mozilla.org/en-US/docs/Web/%4AavaScript">JavaScript</a> (JS) - 25 years, <a href="https://www.jenkins.io/">Jenkins</a> - 13 years, <a href="https://jestjs.io/">Jest</a> - 6 years, <a href="https://developer.android.com/jetpack/compose">Jetpack Compose</a> - 5 years, <a href="https://en.wikipedia.org/w/index.php?search=Jev">Jev</a> - frontier tech, <a href="https://jotai.org/">Jotai</a> - 4 years, <a href="https://www.json.org/">JSON</a> (JavaScript Object Notation) - 14 years, <a href="https://junit.org/">JUnit</a> - 11 years<br />
+<strong>K:</strong> <a href="https://k6.io/">K6</a> (Grafana k6) - 4 years, <a href="https://kafka.apache.org/">Kafka</a> (Apache Kafka) - 4 years, <a href="https://kde.org/plasma-desktop/">KDE Plasma</a> (KDE) - 18 years, <a href="https://keda.sh/">KEDA</a> (Kubernetes Event-driven Autoscaling) - 4 years, <a href="https://kimi.moonshot.cn/">Kimi</a> - 3 years, <a href="https://en.wikipedia.org/wiki/KISS_principle">KISS</a> (Keep It Simple, Stupid) - 15 years, <a href="https://sw.kovidgoyal.net/kitty/">Kitty</a> (kitty terminal) - 9 years, <a href="https://kotlinlang.org/">Kotlin</a> - 8 years, <a href="https://kotlinlang.org/docs/coroutines-overview.html">Kotlin Coroutines</a> - 9 years, <a href="https://kotlinlang.org/docs/multiplatform.html">Kotlin Multiplatform (KMP)</a> - 6 years, <a href="https://kotlinlang.org/docs/native-overview.html">Kotlin Native</a> - 6 years, <a href="https://kubernetes.io/">Kubernetes</a> (k8s) - 10 years, <a href="https://kustomize.io/">Kustomize</a> - 4 years<br />
+<strong>L:</strong> <a href="https://en.wikipedia.org/wiki/Software_design_pattern">GoF Patterns</a> (Gang of Four Patterns, GoF Patterns) - 14 years, <a href="https://www.langchain.com/">LangChain</a> (LC) - 3 years, <a href="https://langfuse.com/">Langfuse</a> - 2 years, <a href="https://www.langchain.com/langgraph">LangGraph</a> - 2 years, <a href="https://docs.smith.langchain.com/">LangSmith</a> - 2 years, <a href="https://en.wikipedia.org/wiki/Programming_language_design">Language Design</a> (Programming Language Design) - 19 years, <a href="https://laravel.com/">Laravel</a> - 10 years, <a href="https://en.wikipedia.org/wiki/Launchd">launchd</a> - 21 years, <a href="https://www.libreoffice.org/">LibreOffice</a> - 18 years, <a href="https://www.libressl.org/">LibreSSL</a> - 12 years, <a href="https://github.com/georgmartius/vid.stab">libvidstab</a> (VidStab) - 11 years, <a href="https://github.com/canonical/lightdm">LightDM</a> - 16 years, <a href="https://learn.microsoft.com/dotnet/csharp/linq/">LINQ</a> (Language Integrated Query) - 5 years, <a href="https://www.kernel.org/">Linux</a> (GNU/Linux) - 21 years, <a href="https://www.llama.com/">Llama 3.1</a> (Llama) - 2 years, <a href="https://www.llamaindex.ai/">LlamaIndex</a> (GPT Index) - 3 years, <a href="https://lld.llvm.org/">LLD</a> - 13 years, <a href="https://lldb.llvm.org/">LLDB</a> - 18 years, <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a> (Large Language Model) - 8 years, <a href="https://lmstudio.ai/">LM Studio</a> - 3 years, <a href="https://grafana.com/oss/loki/">Loki</a> (Grafana Loki) - 5 years, <a href="https://en.wikipedia.org/wiki/Low-rank_adaptation">LoRA / QLoRA</a> (Low-Rank Adaptation) - 3 years, <a href="https://github.com/Lightricks/LTX-Video">LTX-2.3</a> (LTX Video) - frontier tech, <a href="https://www.lua.org/">Lua</a> - 18 years, <a href="https://lumalabs.ai/">Luma</a> (Luma AI) - 2 years<br />
+<strong>M:</strong> <a href="https://github.com/AsahiLinux/m1n1">m1n1</a> - 5 years, <a href="https://www.apple.com/macos/">macOS</a> (OS X, Mac OS X) - 21 years, <a href="https://www.macports.org/">MacPorts</a> - 24 years, <a href="https://www.gnu.org/software/make/">make</a> (GNU Make) - 18 years, <a href="https://docs.mangopay.com/">MangoPay SDK</a> (MangoPay) - 4 years, <a href="https://www.mapbox.com/">Mapbox</a> - 12 years, <a href="https://maplibre.org/">MapLibre GL JS</a> (MapLibre) - 3 years, <a href="https://maven.apache.org/">Maven</a> - 20 years, <a href="https://modelcontextprotocol.io/">MCP</a> (Model Context Protocol) - 2 years, <a href="https://www.mercurial-scm.org/">Mercurial (hg)</a> - 15 years, <a href="https://developer.apple.com/metal/">Metal</a> (Apple Metal) - 12 years, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a> (Microservices) - 10 years, <a href="http://midletpascal.sourceforge.net/">Midlet Pascal</a> (MIDletPascal) - 21 years, <a href="https://milvus.io/">Milvus</a> - 2 years, <a href="https://www.mingw-w64.org/">MinGW</a> (Minimalist GNU for Windows) - 19 years, <a href="https://min.io/">MinioS3</a> (MinIO) - 5 years, <a href="https://en.wikipedia.org/wiki/Minix">Minix</a> - 18 years, <a href="https://mise.jdx.dev/">Mise</a> (mise-en-place) - 2 years, <a href="https://mistral.ai/">Mistral</a> (Mistral AI) - 3 years, <a href="https://mlflow.org/">MLflow</a> - 5 years, <a href="https://ml-explore.github.io/mlx/">MLX</a> (Apple MLX) - 3 years, <a href="https://mochajs.org/">Mocha</a> - 7 years, <a href="https://developer.mozilla.org/en-US/docs/Web/%4AavaScript/Guide/Modules">Modules</a> (ES Modules) - 7 years, <a href="https://github.com/ansible/molecule">Molecule</a> - 4 years, <a href="https://www.mongodb.com/">MongoDB</a> - 6 years, <a href="https://en.wikipedia.org/wiki/MP3">mp3</a> - 18 years, <a href="https://en.wikipedia.org/wiki/Microsoft_Comic_Chat">MS Chat</a> (Microsoft Chat) - 25 years, <a href="https://www.microsoft.com/en-us/sql-server">MS SQL</a> (Microsoft SQL Server, MSSQL) - 12 years, <a href="https://en.wikipedia.org/w/index.php?search=Music+2000">Music 2000</a> - 18 years, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller">MVC</a> (Model-View-Controller) - 15 years, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter">MVP</a> (Model-View-Presenter) - 14 years, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a> (Model-View-ViewModel) - 13 years, <a href="https://mypy-lang.org/">mypy</a> - 6 years, <a href="https://www.mysql.com/">MySQL</a> - 21 years<br />
+<strong>N:</strong> <a href="https://en.wikipedia.org/wiki/Network-attached_storage">NAS</a> (Network-Attached Storage) - 21 years, <a href="https://www.nasm.us/">nasm</a> (Netwide Assembler) - 10 years, <a href="https://docs.nats.io/nats-concepts/jetstream">NATS JetStream</a> (JetStream) - 4 years, <a href="https://nats.io/">NATS.io</a> (NATS) - 5 years, <a href="https://neo4j.com/">Neo4j</a> - 6 years, <a href="https://nestjs.com/">NestJS</a> (Nest.js) - 4 years, <a href="https://netbeans.apache.org/">Netbeans</a> - 18 years, <a href="https://nextjs.org/">Next.js</a> (NextJS) - 8 years, <a href="https://en.wikipedia.org/wiki/Network_File_System">NFS</a> - 21 years, <a href="https://nginx.org/">Nginx</a> - 15 years, <a href="https://nhibernate.info/">nhibernate</a> - 15 years, <a href="https://github.com/nim-lang/nimble">nimble</a> - 12 years, <a href="https://nodejs.org/">Node.js</a> (Node, NodeJS) - 11 years, <a href="https://en.wikipedia.org/wiki/NoSQL">NoSQL</a> (Not Only SQL) - 13 years, <a href="https://developer.apple.com/documentation/usernotifications">Notifications Center</a> (Notification Center) - 15 years, <a href="https://www.npmjs.com/">npm</a> (Node Package Manager) - 16 years, <a href="https://docs.npmjs.com/cli/commands/npx">npx</a> (Node Package Execute) - 9 years, <a href="https://numpy.org/">numpy</a> - 11 years, <a href="https://nuxt.com/">NuxtJS</a> (Nuxt, Nuxt.js) - 5 years, <a href="https://www.neuxpower.com/">NXPowerLite</a> - 18 years<br />
+<strong>O:</strong> <a href="https://openid.net/connect/">OAuth 2.0 / OIDC</a> (OpenID Connect) - 11 years, <a href="https://en.wikipedia.org/wiki/Object_Pascal">Object Pascal</a> - 21 years, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C (ObjC)</a> - 15 years, <a href="https://ollama.com/">ollama</a> - 3 years, <a href="https://en.wikipedia.org/wiki/Object-oriented_programming">OOP</a> (Object-Oriented Programming) - 21 years, <a href="https://www.openpolicyagent.org/">Open Policy Agent (OPA)</a> (Open Policy Agent) - 3 years, <a href="https://platform.openai.com/">OpenAI API</a> (GPT API) - 3 years, <a href="https://www.openal.org/">OpenAL</a> - 24 years, <a href="https://www.openapis.org/">OpenAPI</a> (OpenAPI Specification) - 10 years, <a href="https://www.openbsd.org/">OpenBSD</a> - 18 years, <a href="https://opencode.ai/">OpenCode</a> - 1 year, <a href="https://opencv.org/">OpenCV</a> - 20 years, <a href="https://www.opengl.org/">OpenGL / OpenGL ES</a> - 15 years, <a href="https://openrouter.ai/">OpenRouter</a> - 3 years, <a href="https://opensea.io/">OpenSea</a> - 4 years, <a href="https://opensearch.org/">OpenSearch</a> (Amazon OpenSearch) - 4 years, <a href="https://www.openssl.org/">OpenSSL</a> - 16 years, <a href="https://www.openstreetmap.org/">OpenStreetMap</a> (OSM) - 6 years, <a href="https://opentelemetry.io/">Opentelemetry</a> - 10 years, <a href="https://openvpn.net/">OpenVPN</a> - 14 years, <a href="https://osmcode.org/osmium-tool/">Osmium</a> - 3 years, <a href="https://github.com/tpoechtrager/osxcross">OSXCross</a> - 15 years, <a href="https://owasp.org/">OWASP</a> (Open Worldwide Application Security Project, Open Web Application Security Project) - 15 years<br />
+<strong>P:</strong> <a href="https://archlinux.org/pacman/">pacman</a> - 24 years, <a href="https://www.panda3d.org/">Panda3D</a> - 14 years, <a href="https://pandas.pydata.org/">pandas</a> - 11 years, <a href="https://github.com/Morganamilo/paru">paru</a> - 6 years, <a href="https://en.wikipedia.org/wiki/Pascal_(programming_language)">Pascal</a> - 21 years, <a href="https://developer.apple.com/documentation/pdfkit">PDFKit</a> - 21 years, <a href="https://huggingface.co/docs/peft">PEFT</a> (Parameter-Efficient Fine-Tuning) - 3 years, <a href="https://www.perl.org/">Perl</a> - 25 years, <a href="https://github.com/pgvector/pgvector">pgvector</a> (Postgres Vector) - 3 years, <a href="http://ph7.symisc.net/">PH7</a> - 4 years, <a href="https://github.com/phan/phan">phan</a> - 4 years, <a href="https://phaser.io/">Phaser</a> (Phaser.js) - 9 years, <a href="https://www.php.net/">PHP</a> (PHP: Hypertext Preprocessor) - 25 years, <a href="https://www.pinecone.io/">Pinecone</a> - 3 years, <a href="https://pinokio.co/">Pinokio</a> - 3 years, <a href="https://pip.pypa.io/">pip</a> - 18 years, <a href="https://playwright.dev/">Playwright</a> - 4 years, <a href="https://pnpm.io/">pnpm</a> - 10 years, <a href="https://pola.rs/">Polars</a> - 3 years, <a href="https://en.wikipedia.org/wiki/Post_Office_Protocol">POP3</a> (Post Office Protocol 3) - 18 years, <a href="https://www.postgresql.org/">PostgreSQL</a> (Postgres) - 21 years, <a href="https://www.postman.com/">Postman</a> - 6 years, <a href="https://microsoft.com/powershell">PowerShell</a> (pwsh) - 18 years, <a href="https://github.com/google/pprof">Pprof</a> - 6 years, <a href="https://en.wikipedia.org/wiki/The_Pragmatic_Programmer">Pragmatic Programmer</a> (The Pragmatic Programmer) - 14 years, <a href="https://www.prisma.io/">Prisma</a> (Prisma ORM) - 3 years, <a href="https://prometheus.io/">Prometheus</a> - 4 years, <a href="https://en.wikipedia.org/wiki/Prompt_engineering">Prompt Engineering</a> - 3 years, <a href="https://protobuf.dev/">Protobuf</a> (Protocol Buffers) - 10 years, <a href="https://en.wikipedia.org/wiki/Ptrace">ptrace</a> - 18 years, <a href="https://www.pulumi.com/">Pulumi</a> - 3 years, <a href="https://pypi.org/">PyPI</a> (Python Package Index) - 23 years, <a href="https://docs.pytest.org/">PyTest</a> - 8 years, <a href="https://www.python.org/">Python</a> - 21 years, <a href="https://pytorch.org/">Pytorch</a> - 11 years<br />
+<strong>Q:</strong> <a href="https://qdrant.tech/">Qdrant</a> - 2 years, <a href="https://www.qemu.org/">QEMU</a> - 18 years, <a href="https://en.wikipedia.org/wiki/QIP_(software)">QIP</a> - 20 years, <a href="https://www.qt.io/">Qt</a> (Qt Framework) - 14 years, <a href="https://quarkus.io/">Quarkus</a> - 3 years, <a href="https://en.wikipedia.org/wiki/QUIC">QUIC</a> - 8 years, <a href="https://qwen.ai/">Qwen Coder</a> - 2 years, <a href="https://qwen.ai/">Qwen3</a> - frontier tech, <a href="https://qwik.dev/">Qwik</a> - 2 years<br />
+<strong>R:</strong> <a href="https://www.r-project.org/">R</a> - 11 years, <a href="https://www.rabbitmq.com/">RabbitMQ</a> - 8 years, <a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation">RAG</a> (Retrieval-Augmented Generation) - 3 years, <a href="https://github.com/zefir1990/RaidenVideoRipper">RaidenVideoRipper</a> - 2 years, <a href="https://www.rarlab.com/">rar</a> - 18 years, <a href="https://react.dev/">React</a> (React.js) - 10 years, <a href="https://reactnative.dev/">React Native</a> (RN) - 9 years, <a href="https://docs.swmansion.com/react-native-reanimated/">React Native Reanimated</a> (Reanimated) - 4 years, <a href="https://shopify.github.io/react-native-skia/">React Native Skia</a> (Skia) - 4 years, <a href="https://reactnavigation.org/">React Navigation</a> - 4 years, <a href="https://readyplayer.me/">Ready Player Me</a> - 2 years, <a href="https://github.com/XTLS/REALITY">REALITY</a> (XTLS REALITY) - 3 years, <a href="https://realm.io/">Realm</a> (Realm Database) - 10 years, <a href="https://redis.io/">Redis</a> (Remote Dictionary Server) - 4 years, <a href="https://www.redox-os.org/">RedoxOS</a> - 10 years, <a href="https://redpanda.com/">Redpanda</a> - 2 years, <a href="https://redux.js.org/">Redux</a> - 10 years, <a href="https://remix.run/">Remix</a> (Remix.run) - 3 years, <a href="https://en.wikipedia.org/wiki/REST">REST API</a> (RESTful API) - 16 years, <a href="https://square.github.io/retrofit/">Retrofit/OkHttp</a> - 8 years, <a href="https://developer.android.com/training/data-storage/room">Room (Android DB)</a> (Room) - 8 years, <a href="https://reactrouter.com/">Router</a> (React Router) - 11 years, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a> (Remote Procedure Call) - 5 years, <a href="https://en.wikipedia.org/wiki/Optimal_asymmetric_encryption_padding">RSA-OAEP</a> (Optimal Asymmetric Encryption Padding) - 15 years, <a href="https://www.ruby-lang.org/">Ruby</a> - 21 years, <a href="https://rubyonrails.org/">Ruby on Rails</a> (Rails) - 14 years, <a href="https://runwayml.com/">Runway</a> (Runway ML) - 2 years, <a href="https://www.rust-lang.org/">Rust</a> - 8 years, <a href="https://github.com/rustls/rustls">Rustls</a> - 9 years, <a href="https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI">RVC</a> (Retrieval-based Voice Conversion) - 3 years, <a href="https://github.com/ReactiveX/RxSwift">RxSwift</a> - 10 years<br />
+<strong>S:</strong> <a href="https://en.wikipedia.org/wiki/Software_as_a_service">SaaS</a> (Software as a Service) - 15 years, <a href="https://www.studionetworksolutions.com/sanmp/">SANmp Network Solutions</a> - 18 years, <a href="https://www.scala-lang.org/">Scala</a> - 14 years, <a href="https://scikit-learn.org/">Scikit</a> (scikit-learn) - 11 years, <a href="https://scoop.sh/">Scoop</a> - 13 years, <a href="https://en.wikipedia.org/wiki/Secure_copy_protocol">scp</a> (Secure Copy Protocol) - 18 years, <a href="https://www.libsdl.org/">SDL2</a> - 13 years, <a href="https://github.com/libsdl-org/SDL_image">SDL2_image</a> (SDL_image) - 13 years, <a href="https://github.com/libsdl-org/SDL_mixer">SDL2_mixer</a> (SDL_mixer) - 13 years, <a href="https://github.com/SDWebImage/SDWebImage">SDWebImage</a> - 6 years, <a href="https://stability.ai/stable-image">SDXL</a> (Stable Diffusion XL) - 3 years, <a href="https://en.wikipedia.org/wiki/Computer_security">Security</a> - 26 years, <a href="https://en.wikipedia.org/wiki/Security-Enhanced_Linux">SELinux</a> (Security-Enhanced Linux) - 11 years, <a href="https://learn.microsoft.com/semantic-kernel/">Semantic Kernel</a> (SK) - 3 years, <a href="https://www.sencha.com/products/extjs/">Sencha (ExtJS)</a> - 15 years, <a href="https://sentry.io/">Sentry</a> - 7 years, <a href="https://github.com/search?q=SFAP&type=repositories">SFAP</a> - 3 years, <a href="https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol">SFTP</a> (SSH File Transfer Protocol) - 18 years, <a href="https://github.com/Stephane-D/SGDK">sgdk</a> (Sega Genesis Development Kit) - 11 years, <a href="https://sgl-project.github.io/">SGLang</a> - 1 year, <a href="https://ui.shadcn.com/">shadcn/ui</a> (shadcn) - 2 years, <a href="https://shadowsocks.org/">Shadowsocks</a> - 14 years, <a href="https://www.gnu.org/software/bash/">Shell Scripting (Bash/Zsh)</a> - 20 years, <a href="https://signal.org/docs/">Signal Protocol</a> - 12 years, <a href="https://www.sigstore.dev/">Sigstore</a> - 2 years, <a href="https://sing-box.sagernet.org/">sing-box</a> (SingBox) - 4 years, <a href="https://en.wikipedia.org/wiki/Server_Message_Block">SMB</a> - 21 years, <a href="https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol">SMTP</a> (Simple Mail Transfer Protocol) - 23 years, <a href="https://www.snowflake.com/">Snowflake</a> - 5 years, <a href="https://en.wikipedia.org/wiki/Service-oriented_architecture">SOA</a> (Service-Oriented Architecture) - 13 years, <a href="https://en.wikipedia.org/wiki/SOAP">SOAP</a> (Simple Object Access Protocol) - 15 years, <a href="https://socket.io/">Socket.io</a> - 8 years, <a href="https://en.wikipedia.org/wiki/SOCKS">SOCKS5</a> (SOCKS) - 22 years, <a href="https://en.wikipedia.org/w/index.php?search=SolarOS">SolarOS</a> - 17 years, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a> (SOLID Principles) - 12 years, <a href="https://soliditylang.org/">Solidity</a> - 4 years, <a href="https://www.solidjs.com/">SolidJS</a> (Solid) - 3 years, <a href="https://www.magix.com/us/music/sound-forge/">Soundforge</a> (Sound Forge) - 20 years, <a href="https://sparkle-project.org/">Sparkle</a> - 19 years, <a href="https://spring.io/">Spring</a> (Spring Framework) - 14 years, <a href="https://en.wikipedia.org/wiki/SQL">SQL</a> (Structured Query Language) - 21 years, <a href="https://www.sqlalchemy.org/">SQLAlchemy</a> (SQLAlchemy ORM) - 20 years, <a href="https://www.zetetic.net/sqlcipher/">SQLCipher</a> - 16 years, <a href="https://www.sqlite.org/">SQLite</a> - 13 years, <a href="https://en.wikipedia.org/wiki/Secure_Shell">SSH</a> (Secure Shell) - 18 years, <a href="https://en.wikipedia.org/wiki/Transport_Layer_Security">SSL</a> (Secure Sockets Layer) - 18 years, <a href="https://store.steampowered.com/">Steam</a> (Steam Client) - 23 years, <a href="https://storybook.js.org/">Storybook</a> - 4 years, <a href="https://supabase.com/">Supabase</a> - 2 years, <a href="https://github.com/ladjs/supertest">Super Test</a> (supertest) - 8 years, <a href="https://github.com/SurrealEngine/SurrealEngine">Surreal Engine</a> - 2 years, <a href="https://surrealdb.com/">SurrealDB</a> (Surreal) - 2 years, <a href="https://svelte.dev/">Svelte</a> - 3 years, <a href="https://svelte.dev/docs/kit">SvelteKit</a> (Svelte Kit) - 2 years, <a href="https://subversion.apache.org/">svn</a> (Subversion) - 15 years, <a href="https://swagger.io/">Swagger</a> - 10 years, <a href="https://www.swift.org/">Swift</a> - 10 years, <a href="https://www.swift.org/">Swift 6</a> - 2 years, <a href="https://www.swift.org/documentation/concurrency/">Swift 6 Concurrency</a> - 2 years, <a href="https://www.swift.org/package-manager/">Swift Package Manager (SPM)</a> - 7 years, <a href="https://realm.github.io/SwiftLint/">swiftlint</a> - 7 years, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a> - 7 years, <a href="https://symfony.com/">Symfony</a> - 10 years, <a href="https://azure.microsoft.com/en-us/products/synapse-analytics">Synapse</a> (Azure Synapse Analytics) - 5 years, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a> - 14 years<br />
+<strong>T:</strong> <a href="https://tailwindcss.com/">Tailwind CSS</a> (Tailwind) - 4 years, <a href="https://tanstack.com/query">TanStack Query</a> (React Query) - 4 years, <a href="https://www.gnu.org/software/tar/">tar</a> - 18 years, <a href="https://tauri.app/">Tauri</a> - 5 years, <a href="https://en.wikipedia.org/wiki/Transmission_Control_Protocol">TCP</a> (Transmission Control Protocol) - 22 years, <a href="https://www.jetbrains.com/teamcity/">Teamcity</a> - 12 years, <a href="https://core.telegram.org/bots/webapps">Telegram Apps (Miniapps)</a> (Telegram Mini Apps) - 3 years, <a href="https://docs.telethon.dev/">Telegram Bot API (Telethon)</a> - 5 years, <a href="https://en.wikipedia.org/wiki/TempleOS">TempleOS</a> - 6 years, <a href="https://www.tensorflow.org/">Tensorflow</a> - 8 years, <a href="https://www.terraform.io/">Terraform</a> (HashiCorp Terraform) - 6 years, <a href="https://developer.apple.com/testflight/">Testflight</a> - 13 years, <a href="https://github.com/search?q=tev1&type=repositories">tev1</a> - frontier tech, <a href="https://threejs.org/">ThreeJS/WebGL</a> (Three.js) - 10 years, <a href="https://support.apple.com/guide/mac-help/mh35860/mac">Time Machine</a> - 19 years, <a href="https://www.timescale.com/">TimescaleDB</a> (Timescale) - 4 years, <a href="https://github.com/gfodor/tiny-js">Tiny-JS</a> - 13 years, <a href="https://github.com/mapbox/tippecanoe">tippecanoe</a> - 3 years, <a href="https://en.wikipedia.org/wiki/The_Open_Group_Architecture_Framework">TOGAF</a> (The Open Group Architecture Framework) - 8 years, <a href="https://en.wikipedia.org/wiki/Tokenization_(lexical_analysis)">Tokenization</a> (Tokeniser) - 15 years, <a href="https://tokio.rs/">Tokio (Rust Async Runtime)</a> (Tokio) - 7 years, <a href="https://ton.org/">TON</a> (The Open Network) - 4 years, <a href="https://traefik.io/">Traefik</a> - 5 years, <a href="https://en.wikipedia.org/wiki/Encryption">Traffic Encryption</a> (VPN Encryption) - 22 years, <a href="https://trivy.dev/">Trivy</a> - 3 years, <a href="https://trpc.io/">tRPC</a> - 3 years, <a href="https://typeorm.io/">TypeORM</a> - 4 years, <a href="https://en.wikipedia.org/wiki/Lightbend">TypeSafe</a> - 15 years, <a href="https://www.typescriptlang.org/">TypeScript</a> (TS) - 8 years<br />
+<strong>U:</strong> <a href="https://www.denx.de/wiki/U-Boot">U-Boot</a> (Das U-Boot) - 24 years, <a href="https://ubuntu.com/">Ubuntu</a> - 22 years, <a href="https://ubuntu.com/server">Ubuntu Server</a> - 20 years, <a href="https://en.wikipedia.org/wiki/User_Datagram_Protocol">UDP</a> (User Datagram Protocol) - 22 years, <a href="https://en.wikipedia.org/wiki/UEFI">UEFI</a> (Unified Extensible Firmware Interface) - 20 years, <a href="https://en.wikipedia.org/wiki/UHARC">uharc</a> - 18 years, <a href="https://developer.apple.com/documentation/uikit">UIKit</a> - 15 years, <a href="https://en.wikipedia.org/wiki/Unified_Modeling_Language">UML</a> (Unified Modeling Language) - 15 years, <a href="https://unity.com/">Unity</a> - 11 years, <a href="https://www.rarlab.com/">unrar</a> - 18 years, <a href="https://docs.unrealengine.com/blueprints/">Unreal Blueprints</a> (Blueprints) - 10 years, <a href="https://www.unrealengine.com/">Unreal Engine</a> (UE) - 10 years<br />
+<strong>V:</strong> <a href="https://github.com/2dust/v2rayN">V2rayN</a> (V2RayN) - 7 years, <a href="https://valgrind.org/">Valgrind</a> - 21 years, <a href="https://valkey.io/">Valkey</a> - 2 years, <a href="http://sun.hasenbraten.de/vasm/">vasm</a> - 9 years, <a href="https://en.wikipedia.org/wiki/VBScript">VBScript</a> (VBS) - 25 years, <a href="https://en.wikipedia.org/wiki/Vector_database">Vector Databases (RAG/Memory)</a> (Vector DB) - 3 years, <a href="https://vercel.com/">Vercel</a> - 6 years, <a href="https://sdk.vercel.ai/">Vercel AI SDK</a> (AI SDK) - 3 years, <a href="https://victoriametrics.com/">Victoria Metrix</a> (VictoriaMetrics) - 5 years, <a href="https://www.objc.io/issues/13-architecture/viper/">VIPER</a> (View-Interactor-Presenter-Entity-Router) - 10 years, <a href="https://www.virtualbox.org/">VirtualBox</a> (Oracle VirtualBox) - 19 years, <a href="https://xtls.github.io/en/config/outbounds/vless.html#flow">Vision</a> (XTLS Vision) - 4 years, <a href="https://en.wikipedia.org/wiki/Visual_Basic_(classic)">Visual Basic 6</a> (VB6, Visual Basic) - 23 years, <a href="https://visualstudio.microsoft.com/">Visual Studio</a> (VS) - 22 years, <a href="https://code.visualstudio.com/">Visual Studio Code</a> (VS Code) - 5 years, <a href="https://vite.dev/">Vite</a> - 6 years, <a href="https://vitest.dev/">Vitest</a> - 3 years, <a href="https://xtls.github.io/en/config/outbounds/vless.html">VLESS</a> (V2Ray VLESS) - 6 years, <a href="https://docs.vllm.ai/">vLLM</a> - 2 years, <a href="https://voideditor.com/">Void</a> - 3 years, <a href="https://xiph.org/vorbis/">vorbis</a> (Ogg Vorbis) - 18 years, <a href="https://en.wikipedia.org/wiki/Virtual_private_network">VPN</a> (Virtual Private Network) - 23 years, <a href="https://www.vulkan.org/">Vulkan</a> - 3 years<br />
+<strong>W:</strong> <a href="https://wagmi.sh/">wagmi</a> - 4 years, <a href="https://wayland.freedesktop.org/">Wayland</a> (Wayland Protocol) - 14 years, <a href="https://learn.microsoft.com/dotnet/framework/wcf/">WCF</a> (Windows Communication Foundation) - 13 years, <a href="https://weaviate.io/">Weaviate</a> - 2 years, <a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a> (Web API) - 21 years, <a href="https://emscripten.org/">WebAssembly/Emscripten</a> (WASM) - 13 years, <a href="https://webauthn.guide/">WebAuthn / Passkeys</a> (Passkeys) - 3 years, <a href="https://www.w3.org/TR/webgpu/">WebGPU</a> - 3 years, <a href="https://webrtc.org/">WebRTC</a> - 11 years, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a> (WebSockets) - 17 years, <a href="https://www.jetbrains.com/webstorm/">Webstorm</a> - 10 years, <a href="https://immersiveweb.dev/">WebXR / WebAR</a> - 6 years, <a href="https://wezterm.org/">WezTerm</a> (Wez's Terminal Emulator) - 8 years, <a href="https://www.microsoft.com/windows/">Windows</a> (Microsoft Windows) - 25 years, <a href="https://windsurf.com/">Windsurf IDE</a> (Windsurf) - 2 years, <a href="https://www.winehq.org/">Wine</a> (Wine Is Not an Emulator) - 20 years, <a href="https://www.wireguard.com/">WireGuard</a> - 8 years, <a href="https://www.wireshark.org/">Wireshark</a> - 16 years, <a href="https://wordpress.org/">Wordpress</a> - 12 years, <a href="https://en.wikipedia.org/wiki/Web_Services_Description_Language">WSDL</a> (Web Services Description Language) - 15 years, <a href="https://learn.microsoft.com/windows/wsl/">WSL</a> (Windows Subsystem for Linux) - 10 years<br />
+<strong>X:</strong> <a href="https://developer.apple.com/xcode/">Xcode</a> - 15 years, <a href="https://developer.apple.com/documentation/xctest">XCTest</a> - 12 years, <a href="https://developer.apple.com/documentation/xctest/user_interface_tests">XCUITest</a> - 12 years, <a href="https://xfce.org/">XFCE</a> - 20 years, <a href="https://www.w3.org/XML/">XML</a> (Extensible Markup Language) - 15 years, <a href="https://www.x.org/releases/current/doc/man/man1/xrandr.1.xhtml">xrandr</a> - 20 years, <a href="https://github.com/XTLS/Xray-core">XRay</a> - 2 years, <a href="https://xubuntu.org/">Xubuntu</a> - 20 years<br />
+<strong>Y:</strong> <a href="https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it">YAGNI</a> (You Aren't Gonna Need It) - 10 years, <a href="https://yandex.cloud/">Yandex Cloud</a> - 8 years, <a href="https://yandex.com/maps">Yandex Maps</a> - 12 years, <a href="https://yandex.cloud/en/docs/tutorials/loadtesting/">Yandex-Tank</a> - 4 years, <a href="https://yarnpkg.com/">Yarn</a> - 10 years<br />
+<strong>Z:</strong> <a href="https://z88dk.org/">z88dk</a> - 7 years, <a href="https://www.zabbix.com/">Zabbix</a> - 5 years, <a href="https://en.wikipedia.org/wiki/Burn_after_reading">Zero Persistence</a> (Ephemeral Messaging) - 15 years, <a href="https://en.wikipedia.org/wiki/Zero_trust_architecture">Zero Trust</a> (Zero Trust Architecture) - 4 years, <a href="https://ziglang.org/">Zig</a> - 3 years, <a href="https://github.com/pmndrs/zustand">Zustand</a> - 4 years<br />
+</section>
+<section data-cv-hide-flag="np">
+<hr class="section-divider" />
+<h2 class="section-start">Commercial Projects</h2>
+<div class="project-item project-item-first">
+<h3>NDA AI Solution for Real Estate Business Automation</h3>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">December 2026</span><br />
+<br />
+<strong>Client</strong><br />
+NDA<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a>, <a href="https://en.wikipedia.org/wiki/Artificial_intelligence">AI</a>, <a href="https://en.wikipedia.org/wiki/Intelligent_agent">AI Agents</a>, <a href="https://en.wikipedia.org/wiki/Prompt_engineering">Prompt Engineering</a>, <a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation">RAG</a>, <a href="https://www.langchain.com/">LangChain</a>, <a href="https://www.langchain.com/langgraph">LangGraph</a>, <a href="https://platform.openai.com/">OpenAI API</a>, <a href="https://docs.telethon.dev/">Telegram Bot API (Telethon)</a>, <a href="https://www.python.org/">Python</a>, <a href="https://www.typescriptlang.org/">TypeScript</a>, <a href="https://nodejs.org/">Node.js</a>, <a href="https://nestjs.com/">NestJS</a>, <a href="https://react.dev/">React</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://www.mongodb.com/">MongoDB</a>, <a href="https://redis.io/">Redis</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html">Clean Architecture</a>, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://github.com/features/actions">GitHub Actions</a><br />
+<br />
+<strong>Description</strong><br />
+NDA AI solution for real estate business automation. An AI bot communicates with property owners, negotiates the possibility of promoting their listing, collects property information, and stores the conversation history. The project also includes a CRM system and a separate panel for working with the Avito agent.<br />
+<br />
+<strong>My Role</strong><br />
+Developed an AI bot for communicating with property owners: it runs the dialogue, identifies interest in promoting the listing, negotiates placement terms, collects property details, and stores the communication history. Implemented LLM integration, database storage for the dialogues, and incoming message processing. Also built a CRM system and a separate panel for working with the Avito agent.<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3> HS1 VPN</h3>
+<div class="project-images">
+<img src="hs1.jpg" alt="HS1VPN" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">October 2026</span><br />
+<br />
+<strong>Client</strong><br />
+ HS1 VPN<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://flutter.dev/">Flutter</a>, <a href="https://react.dev/">React</a>, <a href="https://nodejs.org/">nodeJS</a>, <a href="https://nestjs.com/">NestJS</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.mongodb.com/">MongoDB</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://github.com/MHSanaei/3x-ui">3x-ui</a>, <a href="https://kotlinlang.org/">Kotlin</a>, <a href="https://www.java.com/">Java</a>, <a href="https://go.dev/">Go (Golang)</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.kernel.org/">Linux</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://aws.amazon.com/">AWS</a>, <a href="https://aws.amazon.com/lambda/">AWS Lambda</a>, <a href="https://aws.amazon.com/sqs/">Amazon SQS</a>, <a href="https://aws.amazon.com/s3/">AWS S3</a>, <a href="https://nginx.org/">Nginx</a>, <a href="https://redis.io/">Redis</a>, <a href="https://docs.bullmq.io/">BullMQ</a>, <a href="https://typeorm.io/">TypeORM</a>, <a href="https://docs.docker.com/compose/">Docker Compose</a>, <a href="https://www.terraform.io/">Terraform</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://prometheus.io/">Prometheus</a>, <a href="https://grafana.com/">Grafana</a>, <a href="https://kafka.apache.org/">Kafka</a>, <a href="https://martinfowler.com/eaaDev/EventSourcing.html">Event-driven (CQRS / Event Sourcing)</a>, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a>, <a href="https://grpc.io/">gRPC</a>, <a href="https://www.rabbitmq.com/">RabbitMQ</a>, <a href="https://helm.sh/">Helm</a>, <a href="https://argo-cd.readthedocs.io/">Argo CD</a>, <a href="https://opentelemetry.io/">OpenTelemetry</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://graphql.org/">GraphQL</a>, <a href="https://developer.hashicorp.com/consul">Consul</a>, <a href="https://istio.io/">Istio</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a>, <a href="https://www.microsoft.com/windows/">Windows</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Android_(operating_system)">Android</a><br />
+<br />
+<strong>Description</strong><br />
+HS1 VPN is a cross-platform VPN service delivered as a complete client-and-backend solution, including mobile and desktop clients, subscription billing, and automated server provisioning.<br />
+<br />
+<strong>My Role</strong><br />
+Built the clients for Windows, macOS, Linux, iOS, and Android with Flutter, Kotlin, and Java, implemented Go and Android TUN tunneling, and delivered the Node.js/React backend with MongoDB, Docker, Digiseller billing, and 3x-ui automation. I prepared raster images for icons and controls in GIMP, so they adapted to every platform. I tracked user error reports and crash analytics, triaged incoming reports, and helped QA and management identify root causes and plan releases. I gathered requirements, turned them into tasks, and saw them through, in direct dialogue with customers and business stakeholders. I developed new screens and controls, based on mockups in the design tools (Figma and Illustrator). On this project I used coding agents for code generation and validation. I reviewed what the coding agents actually produced before accepting their changes.<br />
+<br />
+<strong>Links</strong><br />
+HS1 VPN: <a href="https://city.dushanbe.store/">https://city.dushanbe.store/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3> OKVPN</h3>
+<div class="project-images">
+<img src="okvpn.jpg" alt="OKVPN" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">July 2026</span><br />
+<br />
+<strong>Client</strong><br />
+ OKVPN<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://flutter.dev/">Flutter</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://kotlinlang.org/">Kotlin</a>, <a href="https://sing-box.sagernet.org/">sing-box</a>, <a href="https://github.com/XTLS/Xray-core">xray</a>, <a href="https://en.wikipedia.org/wiki/C%2B%2B">C/C++</a>, <a href="https://dart.dev/">Dart</a>, <a href="https://www.microsoft.com/windows/">Windows</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://www.kernel.org/">Linux</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://kotlinlang.org/docs/native-overview.html">Kotlin Native</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.boost.org/">Boost</a>, <a href="https://cmake.org/">CMake</a>, <a href="https://www.openssl.org/">OpenSSL</a>, <a href="https://developer.android.com/ndk">Android NDK</a>, <a href="https://en.wikipedia.org/wiki/C%2B%2B">STL</a>, <a href="https://conan.io/">Conan</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a>, <a href="https://en.wikipedia.org/wiki/Android_(operating_system)">Android</a><br />
+<br />
+<strong>Description</strong><br />
+OKVPN is a cross-platform networking utility that delivers secure, high-speed VPN connectivity on Windows, macOS, Linux, iOS, and Android.<br />
+<br />
+<strong>My Role</strong><br />
+Engineered the core tunnel infrastructure in C/C++, Swift, and Kotlin across Windows, macOS, Linux, iOS, and Android and built a Flutter/Dart test app to validate cross-platform behavior and UI. I monitored failure metrics and incoming crash reports, triaged incoming reports, and supported testers and leads in cause analysis and release decisions. I relied on agentic coding tools to generate code and validate it. I checked the work the coding agents actually did instead of trusting their output blindly. In GIMP I prepared raster images for icons and controls, so they fit every platform. I processed business requirements, turned them into tasks, and carried them out, in direct dialogue with customers and business stakeholders. I built interface screens and widgets, based on mockups in the design tools (Figma and Illustrator).<br />
+<br />
+<strong>Links</strong><br />
+OKVPN: <a href="https://okvpn.io">https://okvpn.io</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3> Evolution Labs Quiz App</h3>
+<div class="project-images">
+<img src="evolabs.jpg" alt="evolabs" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">May 2026</span><br />
+<br />
+<strong>Client</strong><br />
+ Evolution Labs<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://react.dev/">React</a>, <a href="https://reactnative.dev/">React Native</a>, <a href="https://supabase.com/">Supabase</a>, <a href="https://www.typescriptlang.org/">TypeScript</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/%4AavaScript">JavaScript</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://typeorm.io/">TypeORM</a>, <a href="https://nodejs.org/">Node.js</a>, <a href="https://nestjs.com/">NestJS</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://nextjs.org/">Next.js</a>, <a href="https://expo.dev/">Expo</a>, <a href="https://tailwindcss.com/">Tailwind CSS</a>, <a href="https://graphql.org/">GraphQL</a>, <a href="https://redis.io/">Redis</a>, <a href="https://docs.bullmq.io/">BullMQ</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://jestjs.io/">Jest</a>, <a href="https://vercel.com/">Vercel</a>, <a href="https://www.langchain.com/">LangChain</a>, <a href="https://www.langchain.com/langgraph">LangGraph</a>, <a href="https://platform.openai.com/">OpenAI API</a>, <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a>, <a href="https://en.wikipedia.org/wiki/Retrieval-augmented_generation">RAG</a>, <a href="https://en.wikipedia.org/wiki/Prompt_engineering">Prompt Engineering</a>, <a href="https://www.python.org/">Python</a>, <a href="https://www.sqlalchemy.org/">SQLAlchemy</a>, <a href="https://huggingface.co/docs/transformers">Hugging Face</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://kafka.apache.org/">Kafka</a>, <a href="https://martinfowler.com/eaaDev/EventSourcing.html">Event-driven (CQRS / Event Sourcing)</a>, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a>, <a href="https://grpc.io/">gRPC</a>, <a href="https://www.rabbitmq.com/">RabbitMQ</a>, <a href="https://prometheus.io/">Prometheus</a>, <a href="https://grafana.com/">Grafana</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://www.terraform.io/">Terraform</a>, <a href="https://helm.sh/">Helm</a>, <a href="https://argo-cd.readthedocs.io/">Argo CD</a>, <a href="https://opentelemetry.io/">OpenTelemetry</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://developer.hashicorp.com/consul">Consul</a>, <a href="https://istio.io/">Istio</a>, <a href="https://nginx.org/">Nginx</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Android_(operating_system)">Android</a><br />
+<br />
+<strong>Description</strong><br />
+Evolution Lab is a cross-platform ecosystem that helps professionals develop creativity, strategic thinking, and emotional intelligence through personalized, gamified learning. Its AI career chatbot analyzes each user's baseline and helps them understand their ideal career path in the new world, then builds a personalized development plan.<br />
+<br />
+<strong>My Role</strong><br />
+Engineered the React web app and the iOS/Android apps in React Native, delivering interactive, high-signal gamified learning paths. I used coding agents to generate and validate code. I verified what the coding agents had actually implemented before merging anything. I kept watch on error reports and instability statistics, triaged incoming reports, and assisted QA engineers and managers with root-cause analysis and release planning. I broke down the requirements, turned them into tasks, and drove them to completion, in direct dialogue with customers and business stakeholders. Using GIMP, I prepared raster images for icons and controls, keeping them consistent on every platform. Built the AI chatbot experience that guides users toward their ideal career path in the new world. I implemented screens and interactive elements, based on mockups in the design tools (Figma and Illustrator).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Shiva-VPN</h3>
+<div class="project-images">
+<img src="shivaVpn1.jpg" alt="shivaVpn1" />
+<img src="shivaVpn2.jpg" alt="shivaVpn2" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">October 2025</span><br />
+<br />
+<strong>Client</strong><br />
+Shiva Security Corp<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.microsoft.com/windows/">Windows</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.kernel.org/">Linux</a>, <a href="https://en.wikipedia.org/wiki/Virtual_private_network">VPN</a>, <a href="https://en.wikipedia.org/wiki/Encryption">Traffic Encryption</a>, <a href="https://en.wikipedia.org/wiki/C%2B%2B">C/C++</a>, <a href="https://en.wikipedia.org/wiki/Transport_Layer_Security">SSL</a>, <a href="https://www.wireguard.com/">WireGuard</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.boost.org/">Boost</a>, <a href="https://cmake.org/">CMake</a>, <a href="https://www.openssl.org/">OpenSSL</a>, <a href="https://openvpn.net/">OpenVPN</a>, <a href="https://en.wikipedia.org/wiki/Internet_Key_Exchange">IKEv2</a>, <a href="https://en.wikipedia.org/wiki/ChaCha20-Poly1305">ChaCha20-Poly1305</a>, <a href="https://developer.android.com/ndk">Android NDK</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Shiva VPN is a desktop VPN application for Windows, macOS, and Linux focused on fast, private, and easy-to-use online security.<br />
+<br />
+<strong>My Role</strong><br />
+Reworked traffic encryption and networking code, integrated a reliable tunnel implementation, removed bottlenecks, and hardened connection stability across Windows, macOS, and Linux. I used GIMP to prepare raster images for icons and controls, aligning them for all platforms. I followed user complaints and failure data, triaged incoming reports, and guided testers and leadership toward causes and release choices. I analyzed input from the business, turned them into tasks, and followed them through, in direct dialogue with customers and business stakeholders. I created user interface screens and controls, based on mockups in the design tools (Figma and Illustrator). I adopted agentic coding for code generation and continuous validation. I inspected the coding agents' actual output and confirmed it met the requirements.<br />
+<br />
+<strong>Links</strong><br />
+Shiva-VPN: <a href="https://shivavpn.io">https://shivavpn.io</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Virtual SIM: SMS Activate</h3>
+<div class="project-images">
+<img src="virtualSimSmsActivate1.jpg" alt="virtualSimSmsActivate1" />
+<img src="virtualSimSmsActivate2.jpg" alt="virtualSimSmsActivate2" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">August 2025</span><br />
+<br />
+<strong>Client</strong><br />
+Mansur Kuziaev<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://reactnative.dev/">React Native</a>, <a href="https://www.typescriptlang.org/">TypeScript</a>, <a href="https://developer.mozilla.org/en-US/docs/Web/%4AavaScript">JavaScript</a>, <a href="https://kotlinlang.org/">Kotlin</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Android_(operating_system)">Android</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.android.com/studio">Android Studio</a>, <a href="https://gradle.org/">Gradle</a>, <a href="https://square.github.io/retrofit/">Retrofit/OkHttp</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://expo.dev/">Expo</a>, <a href="https://redux.js.org/">Redux</a>, <a href="https://jestjs.io/">Jest</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://firebase.google.com/">Firebase</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://kotlinlang.org/docs/coroutines-overview.html">Kotlin Coroutines</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://kafka.apache.org/">Kafka</a>, <a href="https://martinfowler.com/eaaDev/EventSourcing.html">Event-driven (CQRS / Event Sourcing)</a>, <a href="https://redis.io/">Redis</a>, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a>, <a href="https://grpc.io/">gRPC</a>, <a href="https://www.rabbitmq.com/">RabbitMQ</a>, <a href="https://prometheus.io/">Prometheus</a>, <a href="https://grafana.com/">Grafana</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://www.terraform.io/">Terraform</a>, <a href="https://helm.sh/">Helm</a>, <a href="https://argo-cd.readthedocs.io/">Argo CD</a>, <a href="https://opentelemetry.io/">OpenTelemetry</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://graphql.org/">GraphQL</a>, <a href="https://developer.hashicorp.com/consul">Consul</a>, <a href="https://istio.io/">Istio</a>, <a href="https://nginx.org/">Nginx</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Virtual SIM is a mobile service for instant disposable phone numbers and SMS activation without a physical SIM card.<br />
+<br />
+<strong>My Role</strong><br />
+Implemented the React Native client with native iOS/Android bindings, helped build the Kotlin backend, and released to the App Store and Google Play. I reviewed crash analytics and user error reports, triaged incoming reports, and helped the QA team and managers trace causes and set release priorities. For code generation and validation I worked with coding agents. I audited what the coding agents really did and corrected their results where needed. With GIMP I prepared raster images for icons and controls, adapting each of them to every platform. I interpreted the requests, turned them into tasks, and executed them, in direct dialogue with customers and business stakeholders. I produced new screens and interactive widgets, based on mockups in the design tools (Figma and Illustrator).<br />
+<br />
+<strong>Links</strong><br />
+Apple AppStore: <a href="https://apps.apple.com/ge/app/virtual-sim-sms-activate/id6745871744">https://apps.apple.com/ge/app/virtual-sim-sms-activate/id6745871744</a><br />
+Google Play: <a href="https://play.google.com/store/apps/details?id=com.activate.sms.virtual.phone.number.verification&hl=en">https://play.google.com/store/apps/details?id=com.activate.sms.virtual.phone.number.verification&hl=en</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>AI storage cleaner | Clean up</h3>
+<div class="project-images">
+<img src="aiStorageCleaner1.jpg" alt="aiStorageCleaner1" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">May 2025</span><br />
+<br />
+<strong>Client</strong><br />
+Aleksandr Nesterov<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://developer.apple.com/machine-learning/core-ml/">CoreML</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C (ObjC)</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.langchain.com/">LangChain</a>, <a href="https://www.langchain.com/langgraph">LangGraph</a>, <a href="https://developer.apple.com/machine-learning/create-ml/">Create ML</a>, <a href="https://xtls.github.io/en/config/outbounds/vless.html#flow">Vision</a>, <a href="https://platform.openai.com/">OpenAI API</a>, <a href="https://www.python.org/">Python</a>, <a href="https://www.sqlalchemy.org/">SQLAlchemy</a>, <a href="https://www.tensorflow.org/">TensorFlow</a>, <a href="https://huggingface.co/docs/transformers">Hugging Face</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+An iOS app that cleans device storage by finding duplicate contacts, photos, videos, and location history and recommending safe automatic removal.<br />
+<br />
+<strong>My Role</strong><br />
+Designed and integrated a CoreML-based AI layer for detecting duplicate and unnecessary files, tuned recommendation logic, and refined the UI. I used AI coding agents to generate code and check it for correctness. I double-checked the code the agents generated to confirm it did what was intended. I observed stability metrics and reported errors, triaged incoming reports, and backed testers and managers in finding causes and deciding releases. I collected and clarified requirements, turned them into tasks, and brought them to delivery, in direct dialogue with customers and business stakeholders. I got raster images for icons and controls ready in GIMP, so they worked well on every platform. I coded interface screens and controls, based on mockups in the design tools (Figma and Illustrator).<br />
+<br />
+<strong>Links</strong><br />
+Apple AppStore: <a href="https://apps.apple.com/gm/app/ai-storage-cleaner-clean-up/id1498889698">https://apps.apple.com/gm/app/ai-storage-cleaner-clean-up/id1498889698</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Speed reading: Book reader app</h3>
+<div class="project-images">
+<img src="wordex1.jpg" alt="wordex1" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">May 2025</span><br />
+<br />
+<strong>Client</strong><br />
+Aleksandr Nesterov<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.swift.org/package-manager/">Swift Package Manager</a>, <a href="https://developer.apple.com/documentation/combine">Combine</a>, <a href="https://developer.apple.com/documentation/quartzcore">Core Animation</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://firebase.google.com/">Firebase</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Wordex is an iOS and iPadOS speed-reading app that helps users read books significantly faster using guided word presentation.<br />
+<br />
+<strong>My Role</strong><br />
+Fixed core functional issues in the speed-reading app and built solutions with Swift, Objective-C, UIKit, SwiftUI, and CoreData. I refined raster images for icons and controls in GIMP, keeping them sharp on every platform. I analyzed incoming error reports and crash data, triaged incoming reports, and worked with QA and leadership to locate causes and schedule releases. I worked through the incoming requirements, turned them into tasks, and completed them, in direct dialogue with customers and business stakeholders. I delivered screens and UI widgets, based on mockups in the design tools (Figma and Illustrator). My workflow on this project relied on coding agents for generating and validating code. I went through what the coding agents actually changed and validated every part.<br />
+<br />
+<strong>Links</strong><br />
+Apple AppStore: <a href="https://apps.apple.com/us/app/speed-reading-book-reader-app/id1462633104">https://apps.apple.com/us/app/speed-reading-book-reader-app/id1462633104</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Webinar</h3>
+<div class="project-images">
+<img src="webinar.jpg" alt="webinar" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">May 2023</span><br />
+<br />
+<strong>Client</strong><br />
+Webinar<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://webrtc.org/">WebRTC</a>, <a href="https://developer.apple.com/av-foundation/">AVFoundation</a>, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://firebase.google.com/docs/crashlytics">Crashlytics</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Webinar is a mobile application for high-quality video conferencing used by a large audience for daily meetings.<br />
+<br />
+<strong>My Role</strong><br />
+Maintained and optimized the Objective-C/Swift codebase, traced stability issues, refactored fragile areas, and tested fixes for calls and core screens. I evaluated user error feedback and failure statistics, triaged incoming reports, and joined testers and managers in diagnosing causes and scoping releases. I worked on raster images for icons and controls in GIMP, so they matched every platform. I reviewed requirements with the stakeholders, turned them into tasks, and delivered them, in direct dialogue with customers and business stakeholders. I assembled new screens and controls, based on mockups in the design tools (Figma and Illustrator).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Decathlon</h3>
+<div class="project-images">
+<img src="decathlon.jpg" alt="decathlon" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">February 2023</span><br />
+<br />
+<strong>Client</strong><br />
+Decathlon<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://www.java.com/">Java</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://spring.io/">Spring</a>, <a href="https://www.postman.com/">Postman</a>, <a href="https://swagger.io/">Swagger</a>, <a href="https://git-scm.com/">Git/GitHub/GitLab</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://maven.apache.org/">Maven</a>, <a href="https://hibernate.org/">Hibernate</a>, <a href="https://www.jenkins.io/">Jenkins</a>, <a href="https://aws.amazon.com/">AWS</a>, <a href="https://aws.amazon.com/lambda/">AWS Lambda</a>, <a href="https://aws.amazon.com/sqs/">Amazon SQS</a>, <a href="https://aws.amazon.com/s3/">AWS S3</a>, <a href="https://junit.org/">JUnit</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://kafka.apache.org/">Kafka</a>, <a href="https://martinfowler.com/eaaDev/EventSourcing.html">Event-driven (CQRS / Event Sourcing)</a>, <a href="https://redis.io/">Redis</a>, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a>, <a href="https://grpc.io/">gRPC</a>, <a href="https://www.rabbitmq.com/">RabbitMQ</a>, <a href="https://prometheus.io/">Prometheus</a>, <a href="https://grafana.com/">Grafana</a>, <a href="https://www.terraform.io/">Terraform</a>, <a href="https://helm.sh/">Helm</a>, <a href="https://argo-cd.readthedocs.io/">Argo CD</a>, <a href="https://opentelemetry.io/">OpenTelemetry</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://graphql.org/">GraphQL</a>, <a href="https://developer.hashicorp.com/consul">Consul</a>, <a href="https://istio.io/">Istio</a>, <a href="https://nginx.org/">Nginx</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+The Decathlon Russia app is the mobile storefront for a major sporting goods retailer, supporting shopping and loyalty flows on iOS.<br />
+<br />
+<strong>My Role</strong><br />
+Designed the client architecture, coordinated backend teams from France and Russia and QA, led iOS development and interviews, and supported the Java backend after a key departure. I tracked user error reports and crash analytics, prioritized defects, and supported testers and leads in cause analysis and release decisions. I gathered requirements, converted them into clear tasks, and saw them through, communicating straight with clients and business owners. I prepared raster assets for icons and controls in GIMP, so they fit every platform. I also developed most of the application screens. The remaining screens were implemented under my supervision by another iOS developer. I developed new screens and controls, following designs in the design applications (Figma and Illustrator).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>GetTransfer</h3>
+<div class="project-images">
+<img src="gettransfer.jpg" alt="gettransfer" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">March 2020</span><br />
+<br />
+<strong>Client</strong><br />
+GetTransfer<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html">Clean Architecture</a>, <a href="https://en.wikipedia.org/wiki/Test_automation">Automated Testing</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a>, <a href="https://developer.apple.com/documentation/combine">Combine</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://firebase.google.com/">Firebase</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://junit.org/">JUnit</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+GetTransfer is a travel platform for booking transfers with drivers, with separate apps for customers and drivers.<br />
+<br />
+<strong>My Role</strong><br />
+Led a full Swift rewrite with clean architecture and automated testing, managed and mentored the team, and hired new engineers. In GIMP I prepared raster assets for icons and controls, keeping them consistent on every platform. I monitored failure metrics and incoming crash reports, prioritized defects, and assisted QA engineers and managers with root-cause analysis and release planning. I processed business requirements, converted them into clear tasks, and carried them out, communicating straight with clients and business owners. I built interface screens and widgets, following designs in the design applications (Figma and Illustrator).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Getrentacar</h3>
+<div class="project-images">
+<img src="getrentacar.jpg" alt="getrentacar" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">September 2019</span><br />
+<br />
+<strong>Client</strong><br />
+Getrentacar<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Software_architecture">Architecture Design</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://developer.apple.com/xcode/swiftui/">SwiftUI</a>, <a href="https://developer.apple.com/documentation/combine">Combine</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://firebase.google.com/">Firebase</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Getrentacar is an iOS application for car rental that guides users through the full rental flow.<br />
+<br />
+<strong>My Role</strong><br />
+Delivered a functional end-to-end rental prototype, prepared a scalable architecture, and mentored a junior Swift developer. I kept watch on error reports and instability statistics, prioritized defects, and guided testers and leadership toward causes and release choices. Using GIMP, I prepared raster assets for icons and controls, aligning them for all platforms. I broke down the requirements, converted them into clear tasks, and drove them to completion, communicating straight with clients and business owners. I implemented screens and interactive elements, following designs in the design applications (Figma and Sketch).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Sherlock Taxi</h3>
+<div class="project-images">
+<img src="sherlocktaxi.jpeg" alt="sherlocktaxi" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">October 2018</span><br />
+<br />
+<strong>Client</strong><br />
+Haulmont<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://en.wikipedia.org/wiki/Software_design_pattern">GoF Patterns</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://firebase.google.com/">Firebase</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Sherlock Taxi is a white-label iOS taxi platform with a design system and branding engine used to launch multiple international taxi brands.<br />
+<br />
+<strong>My Role</strong><br />
+As chief architect, built a design-system templating and Abstract Factory engine, led iOS development for four years, and enabled launches for over ten international taxi brands. I followed user complaints and failure data, prioritized defects, and helped the QA team and managers trace causes and set release priorities. I analyzed input from the business, converted them into clear tasks, and followed them through, communicating straight with clients and business owners. I used GIMP to prepare raster assets for icons and controls, adapting each of them to every platform. I created user interface screens and controls, following designs in the design applications (Figma and Sketch).<br />
+<br />
+<strong>Links</strong><br />
+Sherlock Taxi: <a href="https://www.sherlocktaxi.com">https://www.sherlocktaxi.com</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>myCar.green</h3>
+<div class="project-images">
+<img src="mycargreen.jpg" alt="mycarGreen" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">October 2018</span><br />
+<br />
+<strong>Client</strong><br />
+myCar.green<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+myCar.green is an Australian taxi brand powered by the shared Sherlock platform.<br />
+<br />
+<strong>My Role</strong><br />
+Adapted the app to the client's brand identity and configuration, prepared the release, and reused the shared Sherlock foundation. With GIMP I prepared raster assets for icons and controls, so they worked well on every platform. I reviewed crash analytics and user error reports, prioritized defects, and backed testers and managers in finding causes and deciding releases. I interpreted the requests, converted them into clear tasks, and executed them, communicating straight with clients and business owners. I produced new screens and interactive widgets, following designs in the design applications (Figma and Sketch).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>DRIVR</h3>
+<div class="project-images">
+<img src="drivr.jpg" alt="DRIVR" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">August 2018</span><br />
+<br />
+<strong>Client</strong><br />
+DRIVR<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+DRIVR is a Danish taxi brand built on the shared Sherlock platform.<br />
+<br />
+<strong>My Role</strong><br />
+Adapted the visual identity and configuration, then handled the final build, App Store submission, and verification. I observed stability metrics and reported errors, prioritized defects, and worked with QA and leadership to locate causes and schedule releases. I got raster assets for icons and controls ready in GIMP, keeping them sharp on every platform. I collected and clarified requirements, converted them into clear tasks, and brought them to delivery, communicating straight with clients and business owners. I coded interface screens and controls, following designs in the design applications (Figma and Sketch).<br />
+<br />
+<strong>Links</strong><br />
+AppStore: <a href="https://apps.apple.com/gb/app/drivr-book-a-ride/id679834950">https://apps.apple.com/gb/app/drivr-book-a-ride/id679834950</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Audimex</h3>
+<div class="project-images">
+<img src="audimex.jpg" alt="audimex" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">June 2017</span><br />
+<br />
+<strong>Client</strong><br />
+Audimex<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://www.sqlite.org/">SQLite</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://www.zetetic.net/sqlcipher/">SQLCipher</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Audimex is a client-side iOS audit application that lets auditors record results and automatically calculate scores per check, with server synchronization.<br />
+<br />
+<strong>My Role</strong><br />
+Designed and built the iOS client, maintained multi-server configuration files, wrote backend/config tool specifications, and shipped via in-house corporate distribution. I analyzed incoming error reports and crash data, prioritized defects, and joined testers and managers in diagnosing causes and scoping releases. I worked through the incoming requirements, converted them into clear tasks, and completed them, communicating straight with clients and business owners. I refined raster assets for icons and controls in GIMP, so they matched every platform. I delivered screens and UI widgets, following designs in the design applications (Figma and Sketch).<br />
+<br />
+<strong>Links</strong><br />
+Audimex: <a href="https://en.web-audimex.com/">https://en.web-audimex.com/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Taxi Electric</h3>
+<div class="project-images">
+<img src="taxielectric.jpg" alt="taxielectric" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">May 2017</span><br />
+<br />
+<strong>Client</strong><br />
+Taxi Electric<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Taxi Electric is an Amsterdam-based electric taxi service with its own branded ordering app on the Sherlock platform.<br />
+<br />
+<strong>My Role</strong><br />
+Adapted the interface, configuration, and release process for the new brand and published the app to the App Store. I worked on raster assets for icons and controls in GIMP, so they adapted to every platform. I evaluated user error feedback and failure statistics, prioritized defects, and helped QA and management identify root causes and plan releases. I reviewed requirements with the stakeholders, converted them into clear tasks, and delivered them, communicating straight with clients and business owners. I assembled new screens and controls, following designs in the design applications (Figma and Sketch).<br />
+<br />
+<strong>Links</strong><br />
+taxielectric: <a href="https://apps.apple.com/us/app/travel-electric/id1174827052">https://apps.apple.com/us/app/travel-electric/id1174827052</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Mother and Child</h3>
+<div class="project-images">
+<img src="motherandchild.jpg" alt="motherandchild" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">April 2016</span><br />
+<br />
+<strong>Client</strong><br />
+Mother and Child<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Mother and Child is an iOS app for patients and doctors that was fully redesigned visually and functionally.<br />
+<br />
+<strong>My Role</strong><br />
+Implemented all screens within a month during a full redesign, handled navigation and patient/doctor flows, supported backend integration, and released to the App Store. I tracked user error reports and crash analytics, sorted and ranked issues, and assisted QA engineers and managers with root-cause analysis and release planning. I prepared raster graphics for icons and controls in GIMP, keeping them consistent on every platform. I gathered requirements, decomposed them into actionable tasks, and saw them through, keeping a direct channel to clients and management. I developed new screens and controls, using designs from the design software (Sketch and Photoshop).<br />
+<br />
+<strong>Links</strong><br />
+Mother and Child AppStore: <a href="https://apps.apple.com/ru/app/мать-и-дитя/id1365552171">https://apps.apple.com/ru/app/мать-и-дитя/id1365552171</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Doctis</h3>
+<div class="project-images">
+<img src="doctis.jpg" alt="Doctis" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">March 2016</span><br />
+<br />
+<strong>Client</strong><br />
+Doctis<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.swift.org/">Swift</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://firebase.google.com/docs/crashlytics">Firebase Crashlytics</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Doctis is a telemedicine application providing remote medical consultations for patients and doctors.<br />
+<br />
+<strong>My Role</strong><br />
+Fixed bugs and stabilized the live product, investigated user and QA reports down to root causes, and hardened consultation flows against regressions. I monitored failure metrics and incoming crash reports, sorted and ranked issues, and guided testers and leadership toward causes and release choices. I processed business requirements, decomposed them into actionable tasks, and carried them out, keeping a direct channel to clients and management. In GIMP I prepared raster graphics for icons and controls, aligning them for all platforms. I built interface screens and widgets, using mockups from the design software (Sketch and Photoshop).<br />
+<br />
+<strong>Links</strong><br />
+Doctis: <a href="https://apps.apple.com/us/app/doctis/id1251825134">https://apps.apple.com/us/app/doctis/id1251825134</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Ma-Navette</h3>
+<div class="project-images">
+<img src="manavette.jpg" alt="manavette" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">March 2016</span><br />
+<br />
+<strong>Client</strong><br />
+Ma-Navette<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Ma-Navette is a taxi fleet in Morocco with a branded version of the Sherlock Taxi application.<br />
+<br />
+<strong>My Role</strong><br />
+Adapted the visual identity, configuration, and release details to the brand while reusing the Sherlock architecture. Using GIMP, I prepared raster graphics for icons and controls, adapting each of them to every platform. I kept watch on error reports and instability statistics, sorted and ranked issues, and helped the QA team and managers trace causes and set release priorities. I broke down the requirements, decomposed them into actionable tasks, and drove them to completion, keeping a direct channel to clients and management. I implemented screens and interactive elements, using designs from the design software (Sketch and Photoshop).<br />
+<br />
+<strong>Links</strong><br />
+manavette: <a href="https://apps.apple.com/us/app/ma-navette/id1052208682">https://apps.apple.com/us/app/ma-navette/id1052208682</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Eurkar</h3>
+<div class="project-images">
+<img src="eurkar.jpg" alt="Eurkar" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">February 2016</span><br />
+<br />
+<strong>Client</strong><br />
+Eurkar<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Eurkar is a UK taxi fleet with a branded version of the Sherlock Taxi application.<br />
+<br />
+<strong>My Role</strong><br />
+Adapted the interface and configuration to the brand, then handled the final build, release, and verification. I followed user complaints and failure data, sorted and ranked issues, and backed testers and managers in finding causes and deciding releases. I used GIMP to prepare raster graphics for icons and controls, so they worked well on every platform. I analyzed input from the business, decomposed them into actionable tasks, and followed them through, keeping a direct channel to clients and management. I created user interface screens and controls, using mockups from the design software (Sketch and Photoshop).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Mostaxi</h3>
+<div class="project-images">
+<img src="mostaxi.jpg" alt="Mostaxi" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">November 2015</span><br />
+<br />
+<strong>Client</strong><br />
+Mostaxi<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://en.wikipedia.org/wiki/Abstract_factory_pattern">Abstract Factory</a>, <a href="https://en.wikipedia.org/wiki/Software_design_pattern">GoF Patterns</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Mostaxi is a Russian taxi brand built on the Sherlock platform, including a promo feature for rides with pets.<br />
+<br />
+<strong>My Role</strong><br />
+Improved the app with the Abstract Factory pattern, implemented the PЁSIKO pet-ride promo code, and released to the App Store. I reviewed crash analytics and user error reports, sorted and ranked issues, and worked with QA and leadership to locate causes and schedule releases. I interpreted the requests, decomposed them into actionable tasks, and executed them, keeping a direct channel to clients and management. With GIMP I prepared raster graphics for icons and controls, keeping them sharp on every platform. I produced new screens and interactive widgets, using mockups from the design software (Sketch and Photoshop).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Allotaxi</h3>
+<div class="project-images">
+<img src="allotaxi.jpg" alt="AlloTaxo" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">October 2015</span><br />
+<br />
+<strong>Client</strong><br />
+Allotaxi<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+AlloTaxi is a Lebanese taxi brand and the first product on the third version of the Sherlock platform.<br />
+<br />
+<strong>My Role</strong><br />
+Built about 80% of the screens (up to 95% coverage in the first iteration), validated the new platform architecture, and prepared the release. I got raster graphics for icons and controls ready in GIMP, so they matched every platform. I observed stability metrics and reported errors, sorted and ranked issues, and joined testers and managers in diagnosing causes and scoping releases. I collected and clarified requirements, decomposed them into actionable tasks, and brought them to delivery, keeping a direct channel to clients and management. I coded interface screens and controls, using mockups from the design software (Sketch and Photoshop).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>Airport Lynx</h3>
+<div class="project-images">
+<img src="airportlynx.jpg" alt="AirportLynx" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">September 2015</span><br />
+<br />
+<strong>Client</strong><br />
+Airport Lynx<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Airport Lynx is a taxi ordering application for Cambridge, England, built on the Sherlock platform.<br />
+<br />
+<strong>My Role</strong><br />
+Adapted the interface, configuration, and release details for the brand and released the app to the App Store. I analyzed incoming error reports and crash data, sorted and ranked issues, and helped QA and management identify root causes and plan releases. I refined raster graphics for icons and controls in GIMP, so they adapted to every platform. I worked through the incoming requirements, decomposed them into actionable tasks, and completed them, keeping a direct channel to clients and management. I delivered screens and UI widgets, using designs from the design software (Sketch and Photoshop).<br />
+<br />
+<strong>Links</strong><br />
+AirportLynx AppStore: <a href="https://apps.apple.com/no/developer/airport-lynx/id996347729">https://apps.apple.com/no/developer/airport-lynx/id996347729</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>BlackCab</h3>
+<div class="project-images">
+<img src="blackcab.jpg" alt="BlackCab" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">August 2014</span><br />
+<br />
+<strong>Client</strong><br />
+BlackCab<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+BlackCab is a Romanian taxi company that needed a fast market entry by reusing the proven LeCab platform.<br />
+<br />
+<strong>My Role</strong><br />
+Leveraged the LeCab foundation to rebrand the app in about half an hour and publish the first version to the App Store. I evaluated user error feedback and failure statistics, sorted and ranked issues, and supported testers and leads in cause analysis and release decisions. I reviewed requirements with the stakeholders, decomposed them into actionable tasks, and delivered them, keeping a direct channel to clients and management. I worked on raster graphics for icons and controls in GIMP, so they fit every platform. I assembled new screens and controls, using designs from the design software (Sketch and Photoshop).<br />
+<br />
+<strong>Links</strong><br />
+BlackCab AppStore: <a href="https://apps.apple.com/ro/app/blackcab/id680571812">https://apps.apple.com/ro/app/blackcab/id680571812</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>LeCab</h3>
+<div class="project-images">
+<img src="lecab.jpg" alt="lecab" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">August 2014</span><br />
+<br />
+<strong>Client</strong><br />
+LeCab<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://en.wikipedia.org/wiki/Design_system">Design System</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel">MVVM</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://developer.apple.com/documentation/xctest">XCTest</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+LeCab is a French taxi service and the original application that became the foundation of the Sherlock platform.<br />
+<br />
+<strong>My Role</strong><br />
+Released the first Objective-C/UIKit version, built a launch-day status monitoring system, then as chief architect designed the new Sherlock iOS architecture and implemented over 80% of its screens. I prepared icon and control raster art in GIMP, aligning them for all platforms. I tracked user error reports and crash analytics, investigated incidents, and guided testers and leadership toward causes and release choices. I gathered requirements, shaped them into a task plan, and saw them through, discussing details directly with clients and the business. I developed new screens and controls, drawing on mockups from the design tools (Sketch and Photoshop).<br />
+<br />
+<strong>Links</strong><br />
+LeCab AppStore: <a href="https://apps.apple.com/us/app/lecab-book-a-ride/id898160912">https://apps.apple.com/us/app/lecab-book-a-ride/id898160912</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Development of iPad app for BARS Group document management system for the Samara Region's DCACH</h3>
+<div class="project-images">
+<img src="barsgroup.jpg" alt="barsgroup" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">July 2014</span><br />
+<br />
+<strong>Client</strong><br />
+Development of iPad app for BARS Group document management system for the Samara Region's DCACH<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ipados/">iPadOS</a>, <a href="https://dotnet.microsoft.com/">.NET</a>, <a href="https://www.ibm.com/products/informix">IBM Informix</a>, <a href="https://www.postgresql.org/">PostgreSQL</a>, <a href="https://learn.microsoft.com/dotnet/csharp/">C#</a>, <a href="https://dotnet.microsoft.com/apps/aspnet">ASP.NET</a>, <a href="https://learn.microsoft.com/dotnet/framework/wcf/">WCF</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://en.wikipedia.org/wiki/SQL">SQL</a>, <a href="https://www.microsoft.com/en-us/sql-server">MS SQL</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://azure.microsoft.com/">Azure</a>, <a href="https://learn.microsoft.com/ef/">Entity Framework</a>, <a href="https://learn.microsoft.com/dotnet/csharp/linq/">LINQ</a>, <a href="https://junit.org/">JUnit</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+A personal iPad application for Samara Region DSIA officials, integrated with a .NET backend and IBM Informix/PostgreSQL databases.<br />
+<br />
+<strong>My Role</strong><br />
+Built the iPad Objective-C/UIKit client integrated with the .NET backend and databases, collaborating closely with the Tatarstan team. I monitored failure metrics and incoming crash reports, investigated incidents, and helped the QA team and managers trace causes and set release priorities. In GIMP I prepared icon and control raster art, adapting each of them to every platform. I processed business requirements, shaped them into a task plan, and carried them out, discussing details directly with clients and the business. I built interface screens and widgets, drawing on mockups from the design tools (Sketch and Photoshop).<br />
+<br />
+<strong>Links</strong><br />
+Bars: <a href="https://bars.group/en/main/">https://bars.group/en/main/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>MiMedia</h3>
+<div class="project-images">
+<img src="mimedia.jpg" alt="mimedia" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">July 2012</span><br />
+<br />
+<strong>Client</strong><br />
+MiMedia<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://en.wikipedia.org/wiki/Automatic_software_update">Auto-update</a>, <a href="https://en.wikipedia.org/wiki/Installation_(computer_programs)">Installer</a>, <a href="https://en.wikipedia.org/wiki/C%2B%2B">C/C++</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.gnu.org/software/bash/">Shell Scripting (Bash/Zsh)</a>, <a href="https://en.wikipedia.org/wiki/Command-line_interface">CLI</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.boost.org/">Boost</a>, <a href="https://cmake.org/">CMake</a>, <a href="https://sparkle-project.org/">Sparkle</a>, <a href="https://en.wikipedia.org/wiki/Launchd">launchd</a>, <a href="https://www.openssl.org/">OpenSSL</a>, <a href="https://conan.io/">Conan</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+MiMedia is a desktop media platform that required a custom installer and seamless background auto-updates.<br />
+<br />
+<strong>My Role</strong><br />
+Built a custom installer and a Dropbox-like seamless background update system for complex platform-level components. I kept watch on error reports and instability statistics, investigated incidents, and backed testers and managers in finding causes and deciding releases. Using GIMP, I prepared icon and control raster art, so they worked well on every platform. I broke down the requirements, shaped them into a task plan, and drove them to completion, discussing details directly with clients and the business.<br />
+<br />
+<strong>Links</strong><br />
+MiMedia: <a href="https://mimedia.com/">https://mimedia.com/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>SANmp</h3>
+<div class="project-images">
+<img src="sanmp.jpg" alt="sanmp" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">February 2012</span><br />
+<br />
+<strong>Client</strong><br />
+SANmp<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://learn.microsoft.com/dotnet/csharp/">C</a>, <a href="https://learn.microsoft.com/dotnet/csharp/">C++</a>, <a href="https://learn.microsoft.com/dotnet/csharp/">C#</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://www.microsoft.com/windows/">Windows</a>, <a href="https://www.kernel.org/">Linux</a>, <a href="https://en.wikipedia.org/wiki/Network-attached_storage">NAS</a>, <a href="https://en.wikipedia.org/wiki/Command-line_interface">CLI</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C (ObjC)</a>, <a href="https://www.gnu.org/software/bash/">Shell Scripting (Bash/Zsh)</a>, <a href="https://cmake.org/">Cmake</a>, <a href="https://sourceware.org/gdb/">GDB</a>, <a href="https://git-scm.com/">Git/GitHub/GitLab</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.boost.org/">Boost</a>, <a href="https://en.wikipedia.org/wiki/C%2B%2B">STL</a>, <a href="https://boostorg.github.io/asio/">Boost.Asio</a>, <a href="https://valgrind.org/">Valgrind</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://conan.io/">Conan</a>, <a href="https://www.openssl.org/">OpenSSL</a>, <a href="https://en.wikipedia.org/wiki/Network_File_System">NFS</a>, <a href="https://en.wikipedia.org/wiki/Server_Message_Block">SMB</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/SOAP">SOAP</a>, <a href="https://www.w3.org/XML/">XML</a>, <a href="https://en.wikipedia.org/wiki/Web_Services_Description_Language">WSDL</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+SANmp is a cross-platform application for managing NAS devices: connection, mounting, administration, and access control.<br />
+<br />
+<strong>My Role</strong><br />
+Developed the NAS system driver, OS X client features, server web interface, and cross-platform CLI for Windows, OS X, and Linux. I used GIMP to prepare icon and control raster art, keeping them sharp on every platform. I followed user complaints and failure data, investigated incidents, and worked with QA and leadership to locate causes and schedule releases. I analyzed input from the business, shaped them into a task plan, and followed them through, discussing details directly with clients and the business. Also helped with the backend API in Objective-C and Java, implemented parts of the UI in C#, and fixed issues in the Windows version.<br />
+<br />
+<strong>Links</strong><br />
+sanmp: <a href="https://www.studionetworksolutions.com/sanmp/">https://www.studionetworksolutions.com/sanmp/</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Playboy Cover2Cover</h3>
+<div class="project-images">
+<img src="playboycover2cover.jpg" alt="playboycover2cover" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">November 2011</span><br />
+<br />
+<strong>Client</strong><br />
+Playboy Cover2Cover<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://developer.apple.com/documentation/coredata">CoreData</a>, <a href="https://www.sqlite.org/">SQLite</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://developer.apple.com/documentation/quartzcore">Core Animation</a>, <a href="https://sparkle-project.org/">Sparkle</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://developer.apple.com/documentation/pdfkit">PDFKit</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Playboy Cover2Cover is a macOS archive application for all Playboy journals.<br />
+<br />
+<strong>My Role</strong><br />
+Migrated the app to a new macOS version, adapted the codebase and APIs, and preserved archive functionality. I reviewed crash analytics and user error reports, investigated incidents, and joined testers and managers in diagnosing causes and scoping releases. With GIMP I prepared icon and control raster art, so they matched every platform. I interpreted the requests, shaped them into a task plan, and executed them, discussing details directly with clients and the business. I produced new screens and interactive widgets, drawing on mockups from the design tools (Photoshop).<br />
+<br />
+<strong>Links</strong><br />
+Playboy Cover to Cover: <a href="https://www.amazon.com/dp/0979526116/ref=tsm_1_fb_lk">https://www.amazon.com/dp/0979526116/ref=tsm_1_fb_lk</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Blabr</h3>
+<div class="project-images">
+<img src="blabr.jpg" alt="Blabr" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">October 2011</span><br />
+<br />
+<strong>Client</strong><br />
+Blabr<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://developer.apple.com/documentation/uikit">UIKit</a>, <a href="https://www.apple.com/ios/">iOS</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/">Autolayout</a>, <a href="https://cocoapods.org/">CocoaPods</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://developer.apple.com/av-foundation/">AVFoundation</a>, <a href="https://developer.apple.com/documentation/coreaudio">Core Audio</a>, <a href="https://webrtc.org/">WebRTC</a>, <a href="https://fastlane.tools/">Fastlane</a>, <a href="https://firebase.google.com/docs/crashlytics">Crashlytics</a>, <a href="https://clang.llvm.org/">Clang</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Blabr is an iOS social voice-communication startup with a Twitter-like concept.<br />
+<br />
+<strong>My Role</strong><br />
+Adapted the app for iOS 5 and new iPhone models, updated the codebase, and verified core voice-communication flows. I observed stability metrics and reported errors, investigated incidents, and helped QA and management identify root causes and plan releases. I collected and clarified requirements, shaped them into a task plan, and brought them to delivery, discussing details directly with clients and the business. I got icon and control raster art ready in GIMP, so they adapted to every platform. I coded interface screens and controls, drawing on mockups from the design tools (Photoshop).<br />
+<br />
+</div>
+</div>
+<div class="project-item">
+<h3>NXPowerLite</h3>
+<div class="project-images">
+<img src="nxpowerlite.jpg" alt="nxpowerlite" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">September 2011</span><br />
+<br />
+<strong>Client</strong><br />
+NXPowerLite<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Objective-C">Objective-C</a>, <a href="https://www.apple.com/macos/">macOS</a>, <a href="https://developer.apple.com/documentation/findersync">Finder Extension</a>, <a href="https://developer.apple.com/xcode/">Xcode</a>, <a href="https://en.wikipedia.org/wiki/Command-line_interface">CLI</a>, <a href="https://www.gnu.org/software/bash/">Shell Scripting (Bash/Zsh)</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://learn.microsoft.com/dotnet/csharp/">C++</a>, <a href="https://sparkle-project.org/">Sparkle</a>, <a href="https://developer.apple.com/documentation/pdfkit">PDFKit</a>, <a href="https://developer.apple.com/documentation/coregraphics">Core Graphics</a>, <a href="https://gcc.gnu.org/">GCC</a>, <a href="https://lld.llvm.org/">LLD</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+NXPowerLite is a macOS desktop application that compresses office documents, with Finder integration.<br />
+<br />
+<strong>My Role</strong><br />
+Implemented a Finder context-menu extension, upgraded the keygen generator, and fixed the macOS version. I refined icon and control raster art in GIMP, so they fit every platform. I analyzed incoming error reports and crash data, investigated incidents, and supported testers and leads in cause analysis and release decisions. I worked through the incoming requirements, shaped them into a task plan, and completed them, discussing details directly with clients and the business.<br />
+<br />
+<strong>Links</strong><br />
+NXPowerLite Desktop: <a href="https://neuxpower.com/nxpowerlite-desktop">https://neuxpower.com/nxpowerlite-desktop</a><br />
+</div>
+</div>
+<h2 class="section-start">Notable Projects</h2>
+
+<div class="project-item project-item-first">
+<h3>Ferral</h3>
+<div class="project-images">
+<img src="ferral.jpg" alt="ferral" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">December 2025</span><br />
+<br />
+<strong>Client</strong><br />
+Individual Entrepreneur Ilia Prokhorov<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Programming_language_design">Language Design</a>, <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a>, <a href="https://en.wikipedia.org/wiki/Automated_reasoning">AI Reasoning</a>, <a href="https://en.wikipedia.org/wiki/Tokenization_(lexical_analysis)">Tokenization</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://en.wikipedia.org/wiki/Functional_programming">Functional Programming</a>, <a href="https://en.wikipedia.org/wiki/Clean_Code">Clean Code</a>, <a href="https://en.wikipedia.org/wiki/SOLID">SOLID</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.langchain.com/">LangChain</a>, <a href="https://www.langchain.com/langgraph">LangGraph</a>, <a href="https://www.python.org/">Python</a>, <a href="https://www.sqlalchemy.org/">SQLAlchemy</a>, <a href="https://www.rust-lang.org/">Rust</a>, <a href="https://huggingface.co/docs/transformers">Transformers</a>, <a href="https://platform.openai.com/">OpenAI API</a>, <a href="https://huggingface.co/docs/transformers">Hugging Face</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Ferral is a multi-paradigm programming language designed to optimize tokenization and logical inference for Large Language Models.<br />
+<br />
+<strong>My Role</strong><br />
+Designed the language syntax and semantics to minimize generation errors and keep AI-generated programs predictable and easier to validate. I evaluated user error feedback and failure statistics, investigated incidents, and assisted QA engineers and managers with root-cause analysis and release planning. I worked on icon and control raster art in GIMP, keeping them consistent on every platform. I reviewed requirements with the stakeholders, shaped them into a task plan, and delivered them, discussing details directly with clients and the business. I assembled new screens and controls, drawing on mockups from the design tools (Figma and Illustrator). I used agentic coding to produce code and verify it as I went. I examined the agents' real output and made sure it was correct before use.<br />
+<br />
+<strong>Links</strong><br />
+GitHub: <a href="https://github.com/zefir1990/ferral">https://github.com/zefir1990/ferral</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>DoryChat</h3>
+<div class="project-images">
+<img src="dorychat.jpg" alt="dorychat" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">December 2025</span><br />
+<br />
+<strong>Client</strong><br />
+Individual Entrepreneur Ilia Prokhorov<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/Optimal_asymmetric_encryption_padding">RSA-OAEP</a>, <a href="https://en.wikipedia.org/wiki/Galois/Counter_Mode">AES-GCM</a>, <a href="https://en.wikipedia.org/wiki/End-to-end_encryption">End-to-End Encryption</a>, <a href="https://en.wikipedia.org/wiki/Burn_after_reading">Zero Persistence</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://en.wikipedia.org/wiki/Transport_Layer_Security">SSL</a>, <a href="https://en.wikipedia.org/wiki/Zero_trust_architecture">Zero Trust</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.openssl.org/">OpenSSL</a>, <a href="https://signal.org/docs/">Signal Protocol</a>, <a href="https://webrtc.org/">WebRTC</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://nodejs.org/">Node.js</a>, <a href="https://nestjs.com/">NestJS</a>, <a href="https://redis.io/">Redis</a>, <a href="https://docs.bullmq.io/">BullMQ</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://kafka.apache.org/">Kafka</a>, <a href="https://martinfowler.com/eaaDev/EventSourcing.html">Event-driven (CQRS / Event Sourcing)</a>, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a>, <a href="https://grpc.io/">gRPC</a>, <a href="https://www.rabbitmq.com/">RabbitMQ</a>, <a href="https://prometheus.io/">Prometheus</a>, <a href="https://grafana.com/">Grafana</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://www.terraform.io/">Terraform</a>, <a href="https://helm.sh/">Helm</a>, <a href="https://argo-cd.readthedocs.io/">Argo CD</a>, <a href="https://opentelemetry.io/">OpenTelemetry</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://graphql.org/">GraphQL</a>, <a href="https://developer.hashicorp.com/consul">Consul</a>, <a href="https://istio.io/">Istio</a>, <a href="https://nginx.org/">Nginx</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+DoryChat is a secure instant messaging platform built on a zero-persistence architecture with automatic message expiration.<br />
+<br />
+<strong>My Role</strong><br />
+Implemented RSA-OAEP key exchange with AES-GCM content encryption and 60-second zero-persistence expiration logic for end-to-end privacy. I tracked user error reports and crash analytics, processed and prioritized reported problems, and helped the QA team and managers trace causes and set release priorities. I brought in coding agents for code generation and ongoing validation. I reviewed and validated the actual work performed by the coding agents. I gathered requirements, split them into work items, and saw them through, with no intermediaries between me and clients or the business. I prepared bitmap images for icons and controls in GIMP, adapting each of them to every platform. I developed new screens and controls, working from mockups in the design applications (Figma and Illustrator).<br />
+<br />
+<strong>Links</strong><br />
+GitHub: <a href="https://github.com/zefir1990/DoryChat">https://github.com/zefir1990/DoryChat</a><br />
+</div>
+</div>
+<div class="project-item">
+<h3>Noski</h3>
+<div class="project-images">
+<img src="noski.jpg" alt="noski" />
+</div>
+<div class="project-details">
+<strong>Release Date</strong><br />
+<span class="date-text">November 2025</span><br />
+<br />
+<strong>Client</strong><br />
+Individual Entrepreneur Ilia Prokhorov<br />
+<br />
+<strong>Related Techs</strong><br />
+<a href="https://en.wikipedia.org/wiki/Web_API">WebAPI</a>, <a href="https://en.wikipedia.org/wiki/WebSocket">WebSocket</a>, <a href="https://www.rust-lang.org/">Rust</a>, <a href="https://tokio.rs/">Tokio</a>, <a href="https://en.wikipedia.org/wiki/SOCKS">SOCKS5</a>, <a href="https://en.wikipedia.org/wiki/ChaCha20-Poly1305">ChaCha20-Poly1305</a>, <a href="https://en.wikipedia.org/wiki/Transmission_Control_Protocol">TCP</a>, <a href="https://en.wikipedia.org/wiki/User_Datagram_Protocol">UDP</a>, <a href="https://en.wikipedia.org/wiki/IP_address">IPv4/IPv6</a>, <a href="https://en.wikipedia.org/wiki/Systems_design">System Design</a>, <a href="https://www.wireguard.com/">WireGuard</a>, <a href="https://en.wikipedia.org/wiki/QUIC">QUIC</a>, <a href="https://www.php.net/">PHP</a>, <a href="https://www.docker.com/">Docker</a>, <a href="https://kubernetes.io/">Kubernetes</a>, <a href="https://en.wikipedia.org/wiki/CI/CD">CI/CD</a>, <a href="https://github.com/rustls/rustls">Rustls</a>, <a href="https://shadowsocks.org/">Shadowsocks</a>, <a href="https://github.com/features/actions">GitHub Actions</a>, <a href="https://kafka.apache.org/">Kafka</a>, <a href="https://martinfowler.com/eaaDev/EventSourcing.html">Event-driven (CQRS / Event Sourcing)</a>, <a href="https://redis.io/">Redis</a>, <a href="https://en.wikipedia.org/wiki/Microservices">Microservices Architecture</a>, <a href="https://grpc.io/">gRPC</a>, <a href="https://www.rabbitmq.com/">RabbitMQ</a>, <a href="https://prometheus.io/">Prometheus</a>, <a href="https://grafana.com/">Grafana</a>, <a href="https://www.terraform.io/">Terraform</a>, <a href="https://helm.sh/">Helm</a>, <a href="https://argo-cd.readthedocs.io/">Argo CD</a>, <a href="https://opentelemetry.io/">OpenTelemetry</a>, <a href="https://en.wikipedia.org/wiki/Domain-driven_design">DDD</a>, <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a>, <a href="https://graphql.org/">GraphQL</a>, <a href="https://developer.hashicorp.com/consul">Consul</a>, <a href="https://istio.io/">Istio</a>, <a href="https://nginx.org/">Nginx</a>, <a href="https://en.wikipedia.org/wiki/Remote_procedure_call">RPC</a>, <a href="https://en.wikipedia.org/wiki/API">API</a>, <a href="https://en.wikipedia.org/wiki/REST">REST API</a>, <a href="https://www.gimp.org/">GIMP</a><br />
+<br />
+<strong>Description</strong><br />
+Noski is a high-performance asynchronous SOCKS5 proxy server built with Rust and Tokio, supporting TCP and UDP with DPI evasion.<br />
+<br />
+<strong>My Role</strong><br />
+Built the async SOCKS5 server on Rust/Tokio, added ChaCha20-Poly1305 encryption, DPI evasion, and TCP/UDP IPv4/IPv6 support. I made use of coding agents to generate code and validate the results. I checked the coding agents' real changes carefully rather than taking them at face value. In GIMP I prepared bitmap images for icons and controls, so they worked well on every platform. I monitored failure metrics and incoming crash reports, processed and prioritized reported problems, and backed testers and managers in finding causes and deciding releases. I processed business requirements, split them into work items, and carried them out, with no intermediaries between me and clients or the business. I built interface screens and widgets, working from mockups in the design applications (Figma and Illustrator).<br />
+<br />
+<strong>Links</strong><br />
+GitHub: <a href="https://github.com/zefir1990/Noski">https://github.com/zefir1990/Noski</a><br />
+</div>
+</div>
+</section>
+<section data-cv-hide-flag="nr">
+<hr class="section-divider" />
+<h3>Recommendations</h3>
+<div class="job-item">
+<strong>Ivan Zlotnikov</strong> - Senior Android Developer at Gettransfer<br />
+I worked with Ilia in the same department. I remember him as a very responsible iOS developer who found non-standard solutions for many problems, which allowed us to speed up development. He also implemented new frameworks and technologies that improved the results of his work.
+<br />Author URL: <a href="https://www.linkedin.com/in/zlotiv/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/zlotiv/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Aleksander Skorotkin</strong> - Senior iOS Developer at Decathlon<br />
+Ilia and I developed the main E-commerce application for Decathlon iOS from the very beginning. Ilia's professionalism is at a very high level, and his knowledge of object-oriented programming is simply incredible. Moreover, he always strives to learn new technologies and apply them in practice. Every idea of his was fundamental and solved many problems with all necessary functionality. His motto "Bring on new technologies" helped us jointly create a complex and fully functional e-commerce application with a full set of necessary features. Ilia is a very useful team player with extensive experience in iOS. Working with him was a great stroke of luck. I highly recommend him as a team player.
+<br />Author URL: <a href="https://www.linkedin.com/in/aleksandr-skorotkin-b239a092/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/aleksandr-skorotkin-b239a092/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Veronika Bespechalnaya</strong> - Product Manager at Decathlon<br />
+Professionalism is, without a doubt, about Ilia. He has an excellent ability to understand complex and vaguely described requirements. Ilia has his own opinion and convincing arguments to defend it. He has out-of-the-box thinking and a drive to find the best solution. Rest assured, he maintains the ability to complete tasks in a timely manner. Despite his individual merits, he is also a wonderful team player. I was lucky to work with him in the same team, and I am confident in the result of the product he is working on.
+<br />Author URL: <a href="https://www.linkedin.com/in/veronika-bespechalnaya/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/veronika-bespechalnaya/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Dmitry Petlin</strong> - Team Lead at Decathlon<br />
+I managed Ilia as a technical lead for two years on the Decathlon Russia mobile app project, and I can confidently say that he is an excellent Senior Specialist in iOS development with fullstack skills. While working at Decathlon Russia, Ilia was an iOS development lead and a mentor for other iOS developers. Thanks to Ilia, we were able to ensure smooth development of native Decathlon iOS apps in accordance with business requirements and roadmaps. Furthermore, Ilia is a great teammate, as he could help with any development issues, not just iOS. His passion for programming from an early age was reflected in the many problems solved during the mobile app project implementation. His deep knowledge of various architectures and patterns allowed us to make quick and correct decisions in complex integrations with other services.
+<br />Author URL: <a href="https://www.linkedin.com/in/dmitry-petlin-600a97234/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/dmitry-petlin-600a97234/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Valery Blagodarny</strong> - Head of Mobile Development Team at Decathlon<br />
+Ilia proved himself as a professional developer, easily solving complex problems. He brought his experience to the team and shared it. He suggested better solutions for current tasks. Being motivated, he charged the team with energy and positive emotions.
+<br />Author URL: <a href="https://www.linkedin.com/in/valery-blagodarny/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/valery-blagodarny/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Xenia Kristina Lipin</strong> - Senior Designer at GetTransfer<br />
+Ilia was a reliable and qualified colleague on several projects we worked on together. We created multiple applications, often under tight deadlines, and he consistently delivered excellent results on time. Ilia worked quickly and paid close attention to every detail, ensuring the final product looked and functioned exactly as intended-without compromises or surprises.
+<br />Author URL: <a href="https://www.linkedin.com/in/lipinkris/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/lipinkris/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+<div class="job-item">
+<strong>Svetlana Chekunova</strong> - Senior QA at GetTransfer<br />
+I worked with Ilia on the GetTransfer project. The application required significant effort to improve its stability-it had a legacy codebase, unpredictable crashes, and almost no documentation. In this context, Ilia proved himself to be a reliable and skilled iOS developer. He approached technical problems methodically, helped identify root causes of errors, and contributed to improving the application's stability and maintainability. His experience in iOS development was very valuable to the team. Ilia also took on team lead responsibilities, supporting junior developers and helping them settle into the project. He provided guidance when needed and shared his knowledge clearly and accessibly. In daily collaboration, Ilia communicated effectively, was open to discussion, and always ready to help with complex tasks. He became a stable and constructive member of the team. Thanks to our joint efforts, we managed to get the application into a working state-it became stable, predictable, and started providing a positive user experience.
+<br />Author URL: <a href="https://www.linkedin.com/in/svetlana-c-97134321b/en/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D">https://www.linkedin.com/in/svetlana-c-97134321b/en/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recommendations_details%3BvSmu7zCaRvqSPlWSXWqZdQ%3D%3D</a>
+</div>
+</section>
+</div>
+<script>
+  (() => {
+    const DEFAULT_JOB_TITLE = "Lead AI Full-Stack Developer";
+    const JOB_TITLE_PARAMETER_NAME = "jt";
+    const JOB_TITLE_ELEMENT_ID = "job-title";
+    const FLAGS_PARAMETER_NAME = "f";
+    const FLAG_SEPARATOR = ",";
+    const SECTION_FLAG_ATTRIBUTE_NAME = "data-cv-hide-flag";
+    const FLAG_CONTROL_ATTRIBUTE_NAME = "data-cv-flag-control";
+    const FLAG_CONTROLS_ELEMENT_ID = "flag-controls";
+    const FLAG_CONTROLS_TOGGLE_SELECTOR = ".flag-controls-toggle";
+    const SECTION_SELECTOR = `[${SECTION_FLAG_ATTRIBUTE_NAME}]`;
+    const FLAG_CONTROL_SELECTOR = `[${FLAG_CONTROL_ATTRIBUTE_NAME}]`;
+
+    const readFlagsFromQuery = () => {
+      const rawFlags = new URLSearchParams(window.location.search).get(FLAGS_PARAMETER_NAME);
+      if (!rawFlags) {
+        return new Set();
+      }
+
+      const flags = rawFlags
+        .split(FLAG_SEPARATOR)
+        .map((flag) => flag.trim().toLowerCase())
+        .filter((flag) => flag.length > 0);
+
+      return new Set(flags);
+    };
+
+    const applyFlagsToSections = (activeFlags) => {
+      document.querySelectorAll(SECTION_SELECTOR).forEach((sectionElement) => {
+        sectionElement.hidden = activeFlags.has(sectionElement.getAttribute(SECTION_FLAG_ATTRIBUTE_NAME));
+      });
+    };
+
+    const applyFlagsToControls = (activeFlags) => {
+      document.querySelectorAll(FLAG_CONTROL_SELECTOR).forEach((controlElement) => {
+        controlElement.checked = !activeFlags.has(controlElement.getAttribute(FLAG_CONTROL_ATTRIBUTE_NAME));
+      });
+    };
+
+    const collectFlagsFromControls = () => {
+      const activeFlags = new Set();
+      document.querySelectorAll(FLAG_CONTROL_SELECTOR).forEach((controlElement) => {
+        if (!controlElement.checked) {
+          activeFlags.add(controlElement.getAttribute(FLAG_CONTROL_ATTRIBUTE_NAME));
+        }
+      });
+
+      return activeFlags;
+    };
+
+    const writeFlagsToQuery = (activeFlags) => {
+      const url = new URL(window.location.href);
+      const serializedFlags = Array.from(activeFlags).join(FLAG_SEPARATOR);
+      if (serializedFlags.length > 0) {
+        url.searchParams.set(FLAGS_PARAMETER_NAME, serializedFlags);
+        url.search = url.search.replace(/%2C/g, FLAG_SEPARATOR);
+      } else {
+        url.searchParams.delete(FLAGS_PARAMETER_NAME);
+      }
+
+      window.history.replaceState(null, "", url);
+    };
+
+    const applyFlags = (activeFlags) => {
+      applyFlagsToSections(activeFlags);
+      applyFlagsToControls(activeFlags);
+    };
+
+    const syncFlagsFromControls = () => {
+      const activeFlags = collectFlagsFromControls();
+      applyFlags(activeFlags);
+      writeFlagsToQuery(activeFlags);
+    };
+
+    const applyFlagsFromQuery = () => {
+      applyFlags(readFlagsFromQuery());
+      writeFlagsToQuery(collectFlagsFromControls());
+    };
+
+    const bindFlagControls = () => {
+      document.querySelectorAll(FLAG_CONTROL_SELECTOR).forEach((controlElement) => {
+        controlElement.addEventListener("change", syncFlagsFromControls);
+      });
+    };
+
+    const bindFlagControlsPanel = () => {
+      const panelElement = document.getElementById(FLAG_CONTROLS_ELEMENT_ID);
+      const toggleElement = document.querySelector(FLAG_CONTROLS_TOGGLE_SELECTOR);
+      if (!panelElement || !toggleElement) {
+        return;
+      }
+
+      const setPanelOpen = (isOpen) => {
+        panelElement.hidden = !isOpen;
+        toggleElement.setAttribute("aria-expanded", String(isOpen));
+      };
+
+      toggleElement.addEventListener("click", () => {
+        setPanelOpen(panelElement.hidden);
+      });
+
+      document.addEventListener("click", (event) => {
+        if (panelElement.hidden) {
+          return;
+        }
+
+        if (panelElement.contains(event.target) || toggleElement.contains(event.target)) {
+          return;
+        }
+
+        setPanelOpen(false);
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key !== "Escape" || panelElement.hidden) {
+          return;
+        }
+
+        setPanelOpen(false);
+        toggleElement.focus();
+      });
+    };
+
+    const applyJobTitleFromQuery = () => {
+      const requestedJobTitle = new URLSearchParams(window.location.search).get(JOB_TITLE_PARAMETER_NAME);
+      const jobTitle = requestedJobTitle ? requestedJobTitle.trim() : "";
+      if (!jobTitle) {
+        return;
+      }
+
+      const jobTitleElement = document.getElementById(JOB_TITLE_ELEMENT_ID);
+      if (jobTitleElement) {
+        jobTitleElement.textContent = jobTitle;
+      }
+
+      document.title = document.title.replace(DEFAULT_JOB_TITLE, jobTitle);
+    };
+
+    applyJobTitleFromQuery();
+    applyFlagsFromQuery();
+    bindFlagControls();
+    bindFlagControlsPanel();
+  })();
+</script>
